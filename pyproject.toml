@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=69.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cholon-nlp-legacy"
+version = "0.3.0"
+description = "Reproducible computational linguistics corpus, versioned historical orthography normalizer, gold morphological segmentation benchmark, and tokenization baselines (MBA & fertility) for Cholón / Seeptsá (ISO 639-3: cht, Glottocode: chol1284)."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "CC-BY-4.0" }
+authors = [
+    { name = "Disentangle Lab / Cholón NLP Legacy Contributors" }
+]
+keywords = [
+    "cholon",
+    "seeptsa",
+    "hibito-cholon",
+    "andean-languages",
+    "amazonian-languages",
+    "low-resource-nlp",
+    "morphological-segmentation",
+    "tokenization",
+    "huggingface-datasets",
+]
+dependencies = [
+    "pydantic>=2.7.0",
+    "pyarrow>=16.0.0",
+    "pymupdf>=1.24.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.2.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-v"

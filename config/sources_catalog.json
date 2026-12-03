@@ -1,0 +1,46 @@
+{
+  "catalog_version": "1.0.0",
+  "language": {
+    "name": "Cholón",
+    "autonym": "Seeptsá",
+    "iso_639_3": "cht",
+    "glottocode": "chol1284",
+    "family": "Hibito-Cholon",
+    "status": "Extinct (last speakers documented early-to-mid 20th century in the Huallaga valley, San Martín / Huánuco, Peru)"
+  },
+  "sources": {
+    "mata_1748": {
+      "source_id": "mata_1748",
+      "citation": "Mata, Pedro de la. 1748 [copied 1772 by Fr. Gerónimo Clota]. Arte de la lengua cholona. Trujillo / San Buenaventura del Valle, Peru. British Library Add. MS 25,322 (photocopy: Biblioteca Nacional del Perú, call no. 2000022230).",
+      "year": 1748,
+      "copy_year": 1772,
+      "license": "Public Domain (pre-1900 manuscript)",
+      "orthography_system": "mata_1748",
+      "local_files": [
+        "data/raw/pdfs/2000022230_Parte1.pdf",
+        "data/raw/pdfs/2000022230_Parte2.pdf"
+      ],
+      "notes": "Primary colonial grammatical treatise (250 numbered manuscript pages + 9 preliminary folios). Every Cholón form is underlined in the manuscript. Book I §1 and Book V §2-§4 explicitly describe phonology, stress, guttural velar nasal (ng), and colonial orthography."
+    },
+    "martinez_companon_1790": {
+      "source_id": "martinez_companon_1790",
+      "citation": "Martínez Compañón, Baltasar Jaime. c. 1782–1790. Plan que contiene 43 vozes castellanas traducidas a las ocho lenguas que hablan los Yndios de la costa, sierras y montañas del Obispado de Trugillo del Perú. Trujillo del Perú, Vol. II, Estampa IV.",
+      "year": 1790,
+      "license": "Public Domain (pre-1900 manuscript)",
+      "orthography_system": "martinez_companon_1790",
+      "reference_url": "https://es.wikipedia.org/wiki/Anexo:Plan_de_Mart%C3%ADnez_Compa%C3%B1%C3%B3n",
+      "notes": "43-item comparative wordlist including Spanish, Quechua, Yunga (Mochica), Sechura, Colán, Catacaos, Culli, Hivito, and Cholón. Transcribed from the canonical table reproduced in Torero (2002: 206–212)."
+    },
+    "tessmann_1930": {
+      "source_id": "tessmann_1930",
+      "citation": "Tessmann, Günter. 1930. Die Indianer Nordost-Perus: Grundlegende Forschungen für eine systematische Kulturkunde. Hamburg: Friederichsen, de Gruyter & Co. [Spanish ed.: Los indígenas del Perú Nororiental, Quito: Ediciones Abya-Yala, 1999, pp. 300–301].",
+      "year": 1930,
+      "license": "Factual lexical wordlist extracted for academic/non-commercial research (original fieldwork collected c. 1920s via J. W. Harmston & Harvey Bassler from an elderly speaker in Pachiza).",
+      "orthography_system": "tessmann_1930",
+      "local_files": [
+        "data/raw/pdfs/B_PI_11701+.pdf"
+      ],
+      "notes": "33-item wordlist (31 attested Cholón forms + 2 missing '?' + 1 missing '– [lagarto]') plus autonym 'seeptsá'. Visually verified 100% against PDF page 312 (book p. 301) to correct 12 ABBYY OCR errors (macrons, háčeks, acute accents, and l/I confusions)."
+    }
+  }
+}

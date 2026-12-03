@@ -1,0 +1,5751 @@
+{
+  "strategy": "fixed_stem_grouped_test_fold4",
+  "train_words": [
+    {
+      "id": "CHT-MC1790-0038",
+      "source": "martinez_companon_1790",
+      "word_norm": "kot",
+      "morph_seg": "kot",
+      "n_morphemes": "1",
+      "gloss": "water",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0058",
+      "source": "mata_1748",
+      "word_norm": "akot",
+      "morph_seg": "a-kot",
+      "n_morphemes": "2",
+      "gloss": "1SG-water",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0059",
+      "source": "mata_1748",
+      "word_norm": "mikot",
+      "morph_seg": "mi-kot",
+      "n_morphemes": "2",
+      "gloss": "2SG.M-water",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0061",
+      "source": "mata_1748",
+      "word_norm": "kikot",
+      "morph_seg": "ki-kot",
+      "n_morphemes": "2",
+      "gloss": "1PL-water",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0062",
+      "source": "mata_1748",
+      "word_norm": "mikotha",
+      "morph_seg": "mi-kot-ha",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-water-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0063",
+      "source": "mata_1748",
+      "word_norm": "chikot",
+      "morph_seg": "chi-kot",
+      "n_morphemes": "2",
+      "gloss": "3PL-water",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0378",
+      "source": "mata_1748",
+      "word_norm": "akotte",
+      "morph_seg": "a-kot-te",
+      "n_morphemes": "3",
+      "gloss": "1SG-be-FUT/IMP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0379",
+      "source": "mata_1748",
+      "word_norm": "mikotte",
+      "morph_seg": "mi-kot-te",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-be-FUT/IMP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0380",
+      "source": "mata_1748",
+      "word_norm": "akottoke",
+      "morph_seg": "a-kot-toke",
+      "n_morphemes": "3",
+      "gloss": "1SG-be-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0381",
+      "source": "mata_1748",
+      "word_norm": "akotteke",
+      "morph_seg": "a-kot-teke",
+      "n_morphemes": "3",
+      "gloss": "1SG-be-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0401",
+      "source": "mata_1748",
+      "word_norm": "aktan",
+      "morph_seg": "a-kt-an",
+      "n_morphemes": "3",
+      "gloss": "1SG-be-PRS",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0402",
+      "source": "mata_1748",
+      "word_norm": "mektan",
+      "morph_seg": "me-kt-an",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-be-PRS",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0403",
+      "source": "mata_1748",
+      "word_norm": "pektan",
+      "morph_seg": "pe-kt-an",
+      "n_morphemes": "3",
+      "gloss": "2SG.F-be-PRS",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0404",
+      "source": "mata_1748",
+      "word_norm": "kotan",
+      "morph_seg": "kot-an",
+      "n_morphemes": "2",
+      "gloss": "3SG.be-PRS",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0405",
+      "source": "mata_1748",
+      "word_norm": "kektan",
+      "morph_seg": "ke-kt-an",
+      "n_morphemes": "3",
+      "gloss": "1PL-be-PRS",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0406",
+      "source": "mata_1748",
+      "word_norm": "mektihan",
+      "morph_seg": "me-kt-ih-an",
+      "n_morphemes": "4",
+      "gloss": "2PL-be-PL-PRS",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0407",
+      "source": "mata_1748",
+      "word_norm": "chektan",
+      "morph_seg": "che-kt-an",
+      "n_morphemes": "3",
+      "gloss": "3PL-be-PRS",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0408",
+      "source": "mata_1748",
+      "word_norm": "akti",
+      "morph_seg": "a-kt-i",
+      "n_morphemes": "3",
+      "gloss": "1SG-be-PST",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0409",
+      "source": "mata_1748",
+      "word_norm": "akten",
+      "morph_seg": "a-kt-en",
+      "n_morphemes": "3",
+      "gloss": "1SG-be-PST",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0410",
+      "source": "mata_1748",
+      "word_norm": "mekti",
+      "morph_seg": "me-kt-i",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-be-PST",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0411",
+      "source": "mata_1748",
+      "word_norm": "mekten",
+      "morph_seg": "me-kt-en",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-be-PST",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0412",
+      "source": "mata_1748",
+      "word_norm": "koti",
+      "morph_seg": "kot-i",
+      "n_morphemes": "2",
+      "gloss": "3SG.be-PST",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0413",
+      "source": "mata_1748",
+      "word_norm": "koten",
+      "morph_seg": "kot-en",
+      "n_morphemes": "2",
+      "gloss": "3SG.be-PST",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0414",
+      "source": "mata_1748",
+      "word_norm": "kekti",
+      "morph_seg": "ke-kt-i",
+      "n_morphemes": "3",
+      "gloss": "1PL-be-PST",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0415",
+      "source": "mata_1748",
+      "word_norm": "kekten",
+      "morph_seg": "ke-kt-en",
+      "n_morphemes": "3",
+      "gloss": "1PL-be-PST",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0416",
+      "source": "mata_1748",
+      "word_norm": "mektiha",
+      "morph_seg": "me-kt-iha",
+      "n_morphemes": "3",
+      "gloss": "2PL-be-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0417",
+      "source": "mata_1748",
+      "word_norm": "chekti",
+      "morph_seg": "che-kt-i",
+      "n_morphemes": "3",
+      "gloss": "3PL-be-PST",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0418",
+      "source": "mata_1748",
+      "word_norm": "chekten",
+      "morph_seg": "che-kt-en",
+      "n_morphemes": "3",
+      "gloss": "3PL-be-PST",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0419",
+      "source": "mata_1748",
+      "word_norm": "aktiye",
+      "morph_seg": "a-kt-iye",
+      "n_morphemes": "3",
+      "gloss": "1SG-be-PLUP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0420",
+      "source": "mata_1748",
+      "word_norm": "aktiate",
+      "morph_seg": "a-kt-iate",
+      "n_morphemes": "3",
+      "gloss": "1SG-be-PLUP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0421",
+      "source": "mata_1748",
+      "word_norm": "mektiye",
+      "morph_seg": "me-kt-iye",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-be-PLUP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0422",
+      "source": "mata_1748",
+      "word_norm": "pektiye",
+      "morph_seg": "pe-kt-iye",
+      "n_morphemes": "3",
+      "gloss": "2SG.F-be-PLUP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0423",
+      "source": "mata_1748",
+      "word_norm": "kotiye",
+      "morph_seg": "kot-iye",
+      "n_morphemes": "2",
+      "gloss": "3SG.be-PLUP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0424",
+      "source": "mata_1748",
+      "word_norm": "kotiate",
+      "morph_seg": "kot-iate",
+      "n_morphemes": "2",
+      "gloss": "3SG.be-PLUP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0425",
+      "source": "mata_1748",
+      "word_norm": "kektiye",
+      "morph_seg": "ke-kt-iye",
+      "n_morphemes": "3",
+      "gloss": "1PL-be-PLUP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0426",
+      "source": "mata_1748",
+      "word_norm": "kektiate",
+      "morph_seg": "ke-kt-iate",
+      "n_morphemes": "3",
+      "gloss": "1PL-be-PLUP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0427",
+      "source": "mata_1748",
+      "word_norm": "mektihake",
+      "morph_seg": "me-kt-ihake",
+      "n_morphemes": "3",
+      "gloss": "2PL-be-PL-PLUP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0428",
+      "source": "mata_1748",
+      "word_norm": "chektiye",
+      "morph_seg": "che-kt-iye",
+      "n_morphemes": "3",
+      "gloss": "3PL-be-PLUP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0429",
+      "source": "mata_1748",
+      "word_norm": "chektiate",
+      "morph_seg": "che-kt-iate",
+      "n_morphemes": "3",
+      "gloss": "3PL-be-PLUP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0430",
+      "source": "mata_1748",
+      "word_norm": "akottan",
+      "morph_seg": "a-kot-tan",
+      "n_morphemes": "3",
+      "gloss": "1SG-be-FUT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0431",
+      "source": "mata_1748",
+      "word_norm": "mikottan",
+      "morph_seg": "mi-kot-tan",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-be-FUT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0432",
+      "source": "mata_1748",
+      "word_norm": "pikottan",
+      "morph_seg": "pi-kot-tan",
+      "n_morphemes": "3",
+      "gloss": "2SG.F-be-FUT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0433",
+      "source": "mata_1748",
+      "word_norm": "kottan",
+      "morph_seg": "kot-tan",
+      "n_morphemes": "2",
+      "gloss": "3SG.be-FUT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0434",
+      "source": "mata_1748",
+      "word_norm": "kikottan",
+      "morph_seg": "ki-kot-tan",
+      "n_morphemes": "3",
+      "gloss": "1PL-be-FUT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0435",
+      "source": "mata_1748",
+      "word_norm": "mikothaktan",
+      "morph_seg": "mi-kot-haktan",
+      "n_morphemes": "3",
+      "gloss": "2PL-be-PL-FUT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0436",
+      "source": "mata_1748",
+      "word_norm": "chikottan",
+      "morph_seg": "chi-kot-tan",
+      "n_morphemes": "3",
+      "gloss": "3PL-be-FUT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0437",
+      "source": "mata_1748",
+      "word_norm": "mikotti",
+      "morph_seg": "mi-kot-ti",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-be-IMP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0438",
+      "source": "mata_1748",
+      "word_norm": "kothe",
+      "morph_seg": "kot-he",
+      "n_morphemes": "2",
+      "gloss": "3SG.be-IMP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0439",
+      "source": "mata_1748",
+      "word_norm": "kikotte",
+      "morph_seg": "ki-kot-te",
+      "n_morphemes": "3",
+      "gloss": "1PL-be-IMP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0440",
+      "source": "mata_1748",
+      "word_norm": "mikothak",
+      "morph_seg": "mi-kot-hak",
+      "n_morphemes": "3",
+      "gloss": "2PL-be-PL.IMP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0441",
+      "source": "mata_1748",
+      "word_norm": "mikothakki",
+      "morph_seg": "mi-kot-hakki",
+      "n_morphemes": "3",
+      "gloss": "2PL-be-PL-IMP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0442",
+      "source": "mata_1748",
+      "word_norm": "chikothe",
+      "morph_seg": "chi-kot-he",
+      "n_morphemes": "3",
+      "gloss": "3PL-be-IMP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0444",
+      "source": "mata_1748",
+      "word_norm": "kotte",
+      "morph_seg": "kot-te",
+      "n_morphemes": "2",
+      "gloss": "3SG.be-FUT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0445",
+      "source": "mata_1748",
+      "word_norm": "mikothakte",
+      "morph_seg": "mi-kot-hakte",
+      "n_morphemes": "3",
+      "gloss": "2PL-be-PL-FUT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0446",
+      "source": "mata_1748",
+      "word_norm": "chikotte",
+      "morph_seg": "chi-kot-te",
+      "n_morphemes": "3",
+      "gloss": "3PL-be-FUT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0447",
+      "source": "mata_1748",
+      "word_norm": "mikottoke",
+      "morph_seg": "mi-kot-toke",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-be-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0448",
+      "source": "mata_1748",
+      "word_norm": "mikotteke",
+      "morph_seg": "mi-kot-teke",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-be-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0449",
+      "source": "mata_1748",
+      "word_norm": "kottoke",
+      "morph_seg": "kot-toke",
+      "n_morphemes": "2",
+      "gloss": "3SG.be-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0450",
+      "source": "mata_1748",
+      "word_norm": "kotteke",
+      "morph_seg": "kot-teke",
+      "n_morphemes": "2",
+      "gloss": "3SG.be-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0451",
+      "source": "mata_1748",
+      "word_norm": "kikottoke",
+      "morph_seg": "ki-kot-toke",
+      "n_morphemes": "3",
+      "gloss": "1PL-be-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0452",
+      "source": "mata_1748",
+      "word_norm": "kikotteke",
+      "morph_seg": "ki-kot-teke",
+      "n_morphemes": "3",
+      "gloss": "1PL-be-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0453",
+      "source": "mata_1748",
+      "word_norm": "mikothangoke",
+      "morph_seg": "mi-kot-hangoke",
+      "n_morphemes": "3",
+      "gloss": "2PL-be-PL-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0454",
+      "source": "mata_1748",
+      "word_norm": "mikothakteke",
+      "morph_seg": "mi-kot-hakteke",
+      "n_morphemes": "3",
+      "gloss": "2PL-be-PL-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0455",
+      "source": "mata_1748",
+      "word_norm": "chikottoke",
+      "morph_seg": "chi-kot-toke",
+      "n_morphemes": "3",
+      "gloss": "3PL-be-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0456",
+      "source": "mata_1748",
+      "word_norm": "chikotteke",
+      "morph_seg": "chi-kot-teke",
+      "n_morphemes": "3",
+      "gloss": "3PL-be-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0461",
+      "source": "mata_1748",
+      "word_norm": "kotenap",
+      "morph_seg": "kot-enap",
+      "n_morphemes": "2",
+      "gloss": "be-PTCP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0462",
+      "source": "mata_1748",
+      "word_norm": "akotlamhe",
+      "morph_seg": "a-kot-lamhe",
+      "n_morphemes": "3",
+      "gloss": "1SG-be-PURP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0463",
+      "source": "mata_1748",
+      "word_norm": "akottehe",
+      "morph_seg": "a-kot-tehe",
+      "n_morphemes": "3",
+      "gloss": "1SG-be-PURP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0465",
+      "source": "mata_1748",
+      "word_norm": "akotto",
+      "morph_seg": "a-kot-to",
+      "n_morphemes": "3",
+      "gloss": "1SG-be-GER",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0466",
+      "source": "mata_1748",
+      "word_norm": "mikotto",
+      "morph_seg": "mi-kot-to",
+      "n_morphemes": "3",
+      "gloss": "2SG-be-GER",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0467",
+      "source": "mata_1748",
+      "word_norm": "kotto",
+      "morph_seg": "kot-to",
+      "n_morphemes": "2",
+      "gloss": "3SG.be-GER",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0468",
+      "source": "mata_1748",
+      "word_norm": "kikotto",
+      "morph_seg": "ki-kot-to",
+      "n_morphemes": "3",
+      "gloss": "1PL-be-GER",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0469",
+      "source": "mata_1748",
+      "word_norm": "chikotto",
+      "morph_seg": "chi-kot-to",
+      "n_morphemes": "3",
+      "gloss": "3PL-be-GER",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0473",
+      "source": "mata_1748",
+      "word_norm": "akotpan",
+      "morph_seg": "a-kot-pan",
+      "n_morphemes": "3",
+      "gloss": "1SG-be-NEG-PRS",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0474",
+      "source": "mata_1748",
+      "word_norm": "akotpanko",
+      "morph_seg": "a-kot-panko",
+      "n_morphemes": "3",
+      "gloss": "1SG-be-NEG-IND",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0182",
+      "source": "mata_1748",
+      "word_norm": "llaka",
+      "morph_seg": "llaka",
+      "n_morphemes": "1",
+      "gloss": "red",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0183",
+      "source": "mata_1748",
+      "word_norm": "allaka",
+      "morph_seg": "a-llaka",
+      "n_morphemes": "2",
+      "gloss": "1SG-red",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0184",
+      "source": "mata_1748",
+      "word_norm": "millaka",
+      "morph_seg": "mi-llaka",
+      "n_morphemes": "2",
+      "gloss": "2SG.M-red",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0185",
+      "source": "mata_1748",
+      "word_norm": "killaka",
+      "morph_seg": "ki-llaka",
+      "n_morphemes": "2",
+      "gloss": "1PL-red",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0186",
+      "source": "mata_1748",
+      "word_norm": "millakaha",
+      "morph_seg": "mi-llaka-ha",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-red-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0187",
+      "source": "mata_1748",
+      "word_norm": "illaka",
+      "morph_seg": "i-llaka",
+      "n_morphemes": "2",
+      "gloss": "3PL-red",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0064",
+      "source": "mata_1748",
+      "word_norm": "kochue",
+      "morph_seg": "kochue",
+      "n_morphemes": "1",
+      "gloss": "black.monkey",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0065",
+      "source": "mata_1748",
+      "word_norm": "akochue",
+      "morph_seg": "a-kochue",
+      "n_morphemes": "2",
+      "gloss": "1SG-black.monkey",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0066",
+      "source": "mata_1748",
+      "word_norm": "mikochue",
+      "morph_seg": "mi-kochue",
+      "n_morphemes": "2",
+      "gloss": "2SG.M-black.monkey",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0068",
+      "source": "mata_1748",
+      "word_norm": "kikochue",
+      "morph_seg": "ki-kochue",
+      "n_morphemes": "2",
+      "gloss": "1PL-black.monkey",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0069",
+      "source": "mata_1748",
+      "word_norm": "mikochueha",
+      "morph_seg": "mi-kochue-ha",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-black.monkey-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0070",
+      "source": "mata_1748",
+      "word_norm": "chikochue",
+      "morph_seg": "chi-kochue",
+      "n_morphemes": "2",
+      "gloss": "3PL-black.monkey",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0085",
+      "source": "mata_1748",
+      "word_norm": "keshum",
+      "morph_seg": "keshum",
+      "n_morphemes": "1",
+      "gloss": "nose",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0086",
+      "source": "mata_1748",
+      "word_norm": "akeshum",
+      "morph_seg": "a-keshum",
+      "n_morphemes": "2",
+      "gloss": "1SG-nose",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0087",
+      "source": "mata_1748",
+      "word_norm": "mikeshum",
+      "morph_seg": "mi-keshum",
+      "n_morphemes": "2",
+      "gloss": "2SG.M-nose",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0089",
+      "source": "mata_1748",
+      "word_norm": "kikeshum",
+      "morph_seg": "ki-keshum",
+      "n_morphemes": "2",
+      "gloss": "1PL-nose",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0090",
+      "source": "mata_1748",
+      "word_norm": "mikeshumha",
+      "morph_seg": "mi-keshum-ha",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-nose-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0091",
+      "source": "mata_1748",
+      "word_norm": "chikeshum",
+      "morph_seg": "chi-keshum",
+      "n_morphemes": "2",
+      "gloss": "3PL-nose",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0210",
+      "source": "mata_1748",
+      "word_norm": "amna",
+      "morph_seg": "a-mna",
+      "n_morphemes": "2",
+      "gloss": "1SG-road",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0211",
+      "source": "mata_1748",
+      "word_norm": "mimna",
+      "morph_seg": "mi-mna",
+      "n_morphemes": "2",
+      "gloss": "2SG.M-road",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0213",
+      "source": "mata_1748",
+      "word_norm": "kimna",
+      "morph_seg": "ki-mna",
+      "n_morphemes": "2",
+      "gloss": "1PL-road",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0214",
+      "source": "mata_1748",
+      "word_norm": "mimnaha",
+      "morph_seg": "mi-mna-ha",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-road-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0215",
+      "source": "mata_1748",
+      "word_norm": "chimna",
+      "morph_seg": "chi-mna",
+      "n_morphemes": "2",
+      "gloss": "3PL-road",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0481",
+      "source": "mata_1748",
+      "word_norm": "angi",
+      "morph_seg": "a-ng-i",
+      "n_morphemes": "3",
+      "gloss": "1SG-be.at-PST",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0482",
+      "source": "mata_1748",
+      "word_norm": "mengi",
+      "morph_seg": "me-ng-i",
+      "n_morphemes": "3",
+      "gloss": "2SG-be.at-PST",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0484",
+      "source": "mata_1748",
+      "word_norm": "kengi",
+      "morph_seg": "ke-ng-i",
+      "n_morphemes": "3",
+      "gloss": "1PL-be.at-PST",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0388",
+      "source": "mata_1748",
+      "word_norm": "paktan",
+      "morph_seg": "pakt-an",
+      "n_morphemes": "2",
+      "gloss": "COP.IMPERS",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0392",
+      "source": "mata_1748",
+      "word_norm": "apaktan",
+      "morph_seg": "a-pakt-an",
+      "n_morphemes": "3",
+      "gloss": "1SG-have",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0326",
+      "source": "mata_1748",
+      "word_norm": "kihakilou",
+      "morph_seg": "kiha-ki-lou",
+      "n_morphemes": "3",
+      "gloss": "1PL-GEN",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0352",
+      "source": "mata_1748",
+      "word_norm": "kihanik",
+      "morph_seg": "kiha-nik",
+      "n_morphemes": "2",
+      "gloss": "1PL-COM",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MC1790-0003",
+      "source": "martinez_companon_1790",
+      "word_norm": "ila",
+      "morph_seg": "ila",
+      "n_morphemes": "1",
+      "gloss": "woman",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0367",
+      "source": "mata_1748",
+      "word_norm": "ilahayu",
+      "morph_seg": "ila-hayu",
+      "n_morphemes": "2",
+      "gloss": "female-person",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-TESS1930-0025",
+      "source": "tessmann_1930",
+      "word_norm": "kash",
+      "morph_seg": "kash",
+      "n_morphemes": "1",
+      "gloss": "maize",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MC1790-0028",
+      "source": "martinez_companon_1790",
+      "word_norm": "mam",
+      "morph_seg": "mam",
+      "n_morphemes": "1",
+      "gloss": "wind",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0067",
+      "source": "mata_1748",
+      "word_norm": "ngochue",
+      "morph_seg": "ng-ochue",
+      "n_morphemes": "2",
+      "gloss": "3SG-black.monkey",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-TESS1930-0018",
+      "source": "tessmann_1930",
+      "word_norm": "hila",
+      "morph_seg": "hila",
+      "n_morphemes": "1",
+      "gloss": "woman",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0332",
+      "source": "mata_1748",
+      "word_norm": "hin",
+      "morph_seg": "hin",
+      "n_morphemes": "1",
+      "gloss": "green.thing",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-TESS1930-0007",
+      "source": "tessmann_1930",
+      "word_norm": "kinen",
+      "morph_seg": "ki-nen",
+      "n_morphemes": "2",
+      "gloss": "1PL.hand",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0195",
+      "source": "mata_1748",
+      "word_norm": "pangala",
+      "morph_seg": "pangala",
+      "n_morphemes": "1",
+      "gloss": "guan",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MC1790-0012",
+      "source": "martinez_companon_1790",
+      "word_norm": "añu",
+      "morph_seg": "a-ñu",
+      "n_morphemes": "2",
+      "gloss": "1SG.daughter",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0324",
+      "source": "mata_1748",
+      "word_norm": "mimilou",
+      "morph_seg": "mi-mi-lou",
+      "n_morphemes": "3",
+      "gloss": "2SG-GEN",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-TESS1930-0013",
+      "source": "tessmann_1930",
+      "word_norm": "ta",
+      "morph_seg": "ta",
+      "n_morphemes": "1",
+      "gloss": "stone",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MC1790-0026",
+      "source": "martinez_companon_1790",
+      "word_norm": "kenak",
+      "morph_seg": "kenak",
+      "n_morphemes": "1",
+      "gloss": "stars",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0344",
+      "source": "mata_1748",
+      "word_norm": "shengimal",
+      "morph_seg": "shengimal",
+      "n_morphemes": "1",
+      "gloss": "toponym: Xenguimal",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0479",
+      "source": "mata_1748",
+      "word_norm": "mengihan",
+      "morph_seg": "me-ng-ihan",
+      "n_morphemes": "3",
+      "gloss": "2PL-be.at-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-TESS1930-0031",
+      "source": "tessmann_1930",
+      "word_norm": "llagaull",
+      "morph_seg": "llagaull",
+      "n_morphemes": "1",
+      "gloss": "red",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0335",
+      "source": "mata_1748",
+      "word_norm": "ngapiptoken",
+      "morph_seg": "ng-apiptok-en",
+      "n_morphemes": "3",
+      "gloss": "3SG.1SG-remove-PST",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MC1790-0001",
+      "source": "martinez_companon_1790",
+      "word_norm": "dios",
+      "morph_seg": "dios",
+      "n_morphemes": "1",
+      "gloss": "God (Spanish loan)",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-TESS1930-0016",
+      "source": "tessmann_1930",
+      "word_norm": "melies",
+      "morph_seg": "melies",
+      "n_morphemes": "1",
+      "gloss": "canoe",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0342",
+      "source": "mata_1748",
+      "word_norm": "chalamui",
+      "morph_seg": "chalamui",
+      "n_morphemes": "1",
+      "gloss": "toponym: Chalamuy",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0345",
+      "source": "mata_1748",
+      "word_norm": "hallipñatch",
+      "morph_seg": "hallipñatch",
+      "n_morphemes": "1",
+      "gloss": "toponym: Jallipñatch",
+      "confidence": "medium"
+    },
+    {
+      "id": "CHT-TESS1930-0028",
+      "source": "tessmann_1930",
+      "word_norm": "answul",
+      "morph_seg": "an-swul",
+      "n_morphemes": "2",
+      "gloss": "one",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MC1790-0005",
+      "source": "martinez_companon_1790",
+      "word_norm": "achokes",
+      "morph_seg": "acho-kes",
+      "n_morphemes": "2",
+      "gloss": "body",
+      "confidence": "medium"
+    },
+    {
+      "id": "CHT-MATA1748-0382",
+      "source": "mata_1748",
+      "word_norm": "agolengoke",
+      "morph_seg": "a-goleng-oke",
+      "n_morphemes": "3",
+      "gloss": "1SG-love-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0383",
+      "source": "mata_1748",
+      "word_norm": "agolekteke",
+      "morph_seg": "a-golek-teke",
+      "n_morphemes": "3",
+      "gloss": "1SG-love-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0566",
+      "source": "mata_1748",
+      "word_norm": "agollan",
+      "morph_seg": "a-goll-an",
+      "n_morphemes": "3",
+      "gloss": "1SG-love-PRS",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0567",
+      "source": "mata_1748",
+      "word_norm": "migollan",
+      "morph_seg": "mi-goll-an",
+      "n_morphemes": "3",
+      "gloss": "2SG-love-PRS",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0568",
+      "source": "mata_1748",
+      "word_norm": "igollan",
+      "morph_seg": "i-goll-an",
+      "n_morphemes": "3",
+      "gloss": "3SG-love-PRS",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0569",
+      "source": "mata_1748",
+      "word_norm": "kigollan",
+      "morph_seg": "ki-goll-an",
+      "n_morphemes": "3",
+      "gloss": "1PL-love-PRS",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0570",
+      "source": "mata_1748",
+      "word_norm": "migollihan",
+      "morph_seg": "mi-goll-ihan",
+      "n_morphemes": "3",
+      "gloss": "2PL-love-PL-PRS",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0571",
+      "source": "mata_1748",
+      "word_norm": "gollilan",
+      "morph_seg": "golli-lan",
+      "n_morphemes": "2",
+      "gloss": "3PL.love-PL-PRS",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0572",
+      "source": "mata_1748",
+      "word_norm": "agolli",
+      "morph_seg": "a-goll-i",
+      "n_morphemes": "3",
+      "gloss": "1SG-love-PST",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0573",
+      "source": "mata_1748",
+      "word_norm": "agollen",
+      "morph_seg": "a-goll-en",
+      "n_morphemes": "3",
+      "gloss": "1SG-love-PST",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0574",
+      "source": "mata_1748",
+      "word_norm": "migolli",
+      "morph_seg": "mi-goll-i",
+      "n_morphemes": "3",
+      "gloss": "2SG-love-PST",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0575",
+      "source": "mata_1748",
+      "word_norm": "migollen",
+      "morph_seg": "mi-goll-en",
+      "n_morphemes": "3",
+      "gloss": "2SG-love-PST",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0576",
+      "source": "mata_1748",
+      "word_norm": "igolli",
+      "morph_seg": "i-goll-i",
+      "n_morphemes": "3",
+      "gloss": "3SG-love-PST",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0577",
+      "source": "mata_1748",
+      "word_norm": "igollen",
+      "morph_seg": "i-goll-en",
+      "n_morphemes": "3",
+      "gloss": "3SG-love-PST",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0578",
+      "source": "mata_1748",
+      "word_norm": "kigolli",
+      "morph_seg": "ki-goll-i",
+      "n_morphemes": "3",
+      "gloss": "1PL-love-PST",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0579",
+      "source": "mata_1748",
+      "word_norm": "kigollen",
+      "morph_seg": "ki-goll-en",
+      "n_morphemes": "3",
+      "gloss": "1PL-love-PST",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0580",
+      "source": "mata_1748",
+      "word_norm": "migolliha",
+      "morph_seg": "mi-goll-iha",
+      "n_morphemes": "3",
+      "gloss": "2PL-love-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0581",
+      "source": "mata_1748",
+      "word_norm": "gollila",
+      "morph_seg": "golli-la",
+      "n_morphemes": "2",
+      "gloss": "3PL.love-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0582",
+      "source": "mata_1748",
+      "word_norm": "agolliye",
+      "morph_seg": "a-goll-iye",
+      "n_morphemes": "3",
+      "gloss": "1SG-love-PLUP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0583",
+      "source": "mata_1748",
+      "word_norm": "migolliye",
+      "morph_seg": "mi-goll-iye",
+      "n_morphemes": "3",
+      "gloss": "2SG-love-PLUP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0584",
+      "source": "mata_1748",
+      "word_norm": "igolliye",
+      "morph_seg": "i-goll-iye",
+      "n_morphemes": "3",
+      "gloss": "3SG-love-PLUP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0585",
+      "source": "mata_1748",
+      "word_norm": "kigolliye",
+      "morph_seg": "ki-goll-iye",
+      "n_morphemes": "3",
+      "gloss": "1PL-love-PLUP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0586",
+      "source": "mata_1748",
+      "word_norm": "migollihake",
+      "morph_seg": "mi-goll-ihake",
+      "n_morphemes": "3",
+      "gloss": "2PL-love-PL-PLUP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0587",
+      "source": "mata_1748",
+      "word_norm": "gollilake",
+      "morph_seg": "golli-lake",
+      "n_morphemes": "2",
+      "gloss": "3PL.love-PL-PLUP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0588",
+      "source": "mata_1748",
+      "word_norm": "agolektan",
+      "morph_seg": "a-golek-tan",
+      "n_morphemes": "3",
+      "gloss": "1SG-love-FUT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0589",
+      "source": "mata_1748",
+      "word_norm": "migolektan",
+      "morph_seg": "mi-golek-tan",
+      "n_morphemes": "3",
+      "gloss": "2SG-love-FUT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0590",
+      "source": "mata_1748",
+      "word_norm": "igolektan",
+      "morph_seg": "i-golek-tan",
+      "n_morphemes": "3",
+      "gloss": "3SG-love-FUT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0591",
+      "source": "mata_1748",
+      "word_norm": "kigolektan",
+      "morph_seg": "ki-golek-tan",
+      "n_morphemes": "3",
+      "gloss": "1PL-love-FUT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0592",
+      "source": "mata_1748",
+      "word_norm": "migolehaktan",
+      "morph_seg": "mi-gole-haktan",
+      "n_morphemes": "3",
+      "gloss": "2PL-love-PL-FUT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0593",
+      "source": "mata_1748",
+      "word_norm": "golelaktan",
+      "morph_seg": "golel-aktan",
+      "n_morphemes": "2",
+      "gloss": "3PL.love-PL-FUT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0594",
+      "source": "mata_1748",
+      "word_norm": "golek",
+      "morph_seg": "golek",
+      "n_morphemes": "1",
+      "gloss": "2SG.love-IMP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0595",
+      "source": "mata_1748",
+      "word_norm": "migoleki",
+      "morph_seg": "mi-gole-ki",
+      "n_morphemes": "3",
+      "gloss": "2SG-love-IMP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0597",
+      "source": "mata_1748",
+      "word_norm": "kigolekte",
+      "morph_seg": "ki-golek-te",
+      "n_morphemes": "3",
+      "gloss": "1PL-love-IMP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0598",
+      "source": "mata_1748",
+      "word_norm": "migolehaki",
+      "morph_seg": "mi-gole-haki",
+      "n_morphemes": "3",
+      "gloss": "2PL-love-PL-IMP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0600",
+      "source": "mata_1748",
+      "word_norm": "amkolekte",
+      "morph_seg": "a-m-kolek-te",
+      "n_morphemes": "4",
+      "gloss": "1SG.2SG-love-FUT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0601",
+      "source": "mata_1748",
+      "word_norm": "ikolekte",
+      "morph_seg": "i-kolek-te",
+      "n_morphemes": "3",
+      "gloss": "3SG.2SG-love-FUT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0602",
+      "source": "mata_1748",
+      "word_norm": "ngakolekte",
+      "morph_seg": "ng-a-kolek-te",
+      "n_morphemes": "4",
+      "gloss": "3SG.1SG-love-FUT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0607",
+      "source": "mata_1748",
+      "word_norm": "migoleknik",
+      "morph_seg": "mi-golek-nik",
+      "n_morphemes": "3",
+      "gloss": "2SG-love-PROH",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0608",
+      "source": "mata_1748",
+      "word_norm": "migolengoke",
+      "morph_seg": "mi-goleng-oke",
+      "n_morphemes": "3",
+      "gloss": "2SG-love-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0609",
+      "source": "mata_1748",
+      "word_norm": "migolekteke",
+      "morph_seg": "mi-golek-teke",
+      "n_morphemes": "3",
+      "gloss": "2SG-love-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0610",
+      "source": "mata_1748",
+      "word_norm": "igolengoke",
+      "morph_seg": "i-goleng-oke",
+      "n_morphemes": "3",
+      "gloss": "3SG-love-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0611",
+      "source": "mata_1748",
+      "word_norm": "igolekteke",
+      "morph_seg": "i-golek-teke",
+      "n_morphemes": "3",
+      "gloss": "3SG-love-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0612",
+      "source": "mata_1748",
+      "word_norm": "kigolengoke",
+      "morph_seg": "ki-goleng-oke",
+      "n_morphemes": "3",
+      "gloss": "1PL-love-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0613",
+      "source": "mata_1748",
+      "word_norm": "kigolekteke",
+      "morph_seg": "ki-golek-teke",
+      "n_morphemes": "3",
+      "gloss": "1PL-love-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0614",
+      "source": "mata_1748",
+      "word_norm": "migolehangoke",
+      "morph_seg": "mi-gole-hangoke",
+      "n_morphemes": "3",
+      "gloss": "2PL-love-PL-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0615",
+      "source": "mata_1748",
+      "word_norm": "migolehakteke",
+      "morph_seg": "mi-gole-hakteke",
+      "n_morphemes": "3",
+      "gloss": "2PL-love-PL-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0616",
+      "source": "mata_1748",
+      "word_norm": "golelangoke",
+      "morph_seg": "golel-angoke",
+      "n_morphemes": "2",
+      "gloss": "3PL.love-PL-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0617",
+      "source": "mata_1748",
+      "word_norm": "golelakteke",
+      "morph_seg": "golel-akteke",
+      "n_morphemes": "2",
+      "gloss": "3PL.love-PL-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0627",
+      "source": "mata_1748",
+      "word_norm": "agolekan",
+      "morph_seg": "a-gole-kan",
+      "n_morphemes": "3",
+      "gloss": "1SG-love-CAUS-PRS",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0259",
+      "source": "mata_1748",
+      "word_norm": "atusham",
+      "morph_seg": "a-tusham",
+      "n_morphemes": "2",
+      "gloss": "1SG-land.armadillo",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0260",
+      "source": "mata_1748",
+      "word_norm": "mutusham",
+      "morph_seg": "mu-tusham",
+      "n_morphemes": "2",
+      "gloss": "2SG.M-land.armadillo",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0261",
+      "source": "mata_1748",
+      "word_norm": "tusham",
+      "morph_seg": "tusham",
+      "n_morphemes": "1",
+      "gloss": "3SG.land.armadillo",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0262",
+      "source": "mata_1748",
+      "word_norm": "kutusham",
+      "morph_seg": "ku-tusham",
+      "n_morphemes": "2",
+      "gloss": "1PL-land.armadillo",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0263",
+      "source": "mata_1748",
+      "word_norm": "mutushamha",
+      "morph_seg": "mu-tusham-ha",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-land.armadillo-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0264",
+      "source": "mata_1748",
+      "word_norm": "utusham",
+      "morph_seg": "u-tusham",
+      "n_morphemes": "2",
+      "gloss": "3PL-land.armadillo",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0092",
+      "source": "mata_1748",
+      "word_norm": "tsaluch",
+      "morph_seg": "tsaluch",
+      "n_morphemes": "1",
+      "gloss": "black.person",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0093",
+      "source": "mata_1748",
+      "word_norm": "atsaluch",
+      "morph_seg": "a-tsaluch",
+      "n_morphemes": "2",
+      "gloss": "1SG-black.person",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0094",
+      "source": "mata_1748",
+      "word_norm": "mitsaluch",
+      "morph_seg": "mi-tsaluch",
+      "n_morphemes": "2",
+      "gloss": "2SG.M-black.person",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0095",
+      "source": "mata_1748",
+      "word_norm": "kitsaluch",
+      "morph_seg": "ki-tsaluch",
+      "n_morphemes": "2",
+      "gloss": "1PL-black.person",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0096",
+      "source": "mata_1748",
+      "word_norm": "mitsaluchha",
+      "morph_seg": "mi-tsaluch-ha",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-black.person-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0097",
+      "source": "mata_1748",
+      "word_norm": "itsaluch",
+      "morph_seg": "i-tsaluch",
+      "n_morphemes": "2",
+      "gloss": "3PL-black.person",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0050",
+      "source": "mata_1748",
+      "word_norm": "kolol",
+      "morph_seg": "kolol",
+      "n_morphemes": "1",
+      "gloss": "almond",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0051",
+      "source": "mata_1748",
+      "word_norm": "akolol",
+      "morph_seg": "a-kolol",
+      "n_morphemes": "2",
+      "gloss": "1SG-almond",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0052",
+      "source": "mata_1748",
+      "word_norm": "mikolol",
+      "morph_seg": "mi-kolol",
+      "n_morphemes": "2",
+      "gloss": "2SG.M-almond",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0054",
+      "source": "mata_1748",
+      "word_norm": "kikolol",
+      "morph_seg": "ki-kolol",
+      "n_morphemes": "2",
+      "gloss": "1PL-almond",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0055",
+      "source": "mata_1748",
+      "word_norm": "mikololha",
+      "morph_seg": "mi-kolol-ha",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-almond-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0056",
+      "source": "mata_1748",
+      "word_norm": "chikolol",
+      "morph_seg": "chi-kolol",
+      "n_morphemes": "2",
+      "gloss": "3PL-almond",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0146",
+      "source": "mata_1748",
+      "word_norm": "taka",
+      "morph_seg": "taka",
+      "n_morphemes": "1",
+      "gloss": "hip.bone",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0147",
+      "source": "mata_1748",
+      "word_norm": "ataka",
+      "morph_seg": "a-taka",
+      "n_morphemes": "2",
+      "gloss": "1SG-hip.bone",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0148",
+      "source": "mata_1748",
+      "word_norm": "mitaka",
+      "morph_seg": "mi-taka",
+      "n_morphemes": "2",
+      "gloss": "2SG.M-hip.bone",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0149",
+      "source": "mata_1748",
+      "word_norm": "kitaka",
+      "morph_seg": "ki-taka",
+      "n_morphemes": "2",
+      "gloss": "1PL-hip.bone",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0150",
+      "source": "mata_1748",
+      "word_norm": "mitakaha",
+      "morph_seg": "mi-taka-ha",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-hip.bone-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0151",
+      "source": "mata_1748",
+      "word_norm": "itaka",
+      "morph_seg": "i-taka",
+      "n_morphemes": "2",
+      "gloss": "3PL-hip.bone",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0164",
+      "source": "mata_1748",
+      "word_norm": "llip",
+      "morph_seg": "llip",
+      "n_morphemes": "1",
+      "gloss": "small.monkey",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0165",
+      "source": "mata_1748",
+      "word_norm": "allip",
+      "morph_seg": "a-llip",
+      "n_morphemes": "2",
+      "gloss": "1SG-small.monkey",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0166",
+      "source": "mata_1748",
+      "word_norm": "millip",
+      "morph_seg": "mi-llip",
+      "n_morphemes": "2",
+      "gloss": "2SG.M-small.monkey",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0167",
+      "source": "mata_1748",
+      "word_norm": "killip",
+      "morph_seg": "ki-llip",
+      "n_morphemes": "2",
+      "gloss": "1PL-small.monkey",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0168",
+      "source": "mata_1748",
+      "word_norm": "millipha",
+      "morph_seg": "mi-llip-ha",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-small.monkey-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0169",
+      "source": "mata_1748",
+      "word_norm": "illip",
+      "morph_seg": "i-llip",
+      "n_morphemes": "2",
+      "gloss": "3PL-small.monkey",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0140",
+      "source": "mata_1748",
+      "word_norm": "takla",
+      "morph_seg": "takla",
+      "n_morphemes": "1",
+      "gloss": "armadillo",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0141",
+      "source": "mata_1748",
+      "word_norm": "atakla",
+      "morph_seg": "a-takla",
+      "n_morphemes": "2",
+      "gloss": "1SG-armadillo",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0142",
+      "source": "mata_1748",
+      "word_norm": "mitakla",
+      "morph_seg": "mi-takla",
+      "n_morphemes": "2",
+      "gloss": "2SG.M-armadillo",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0143",
+      "source": "mata_1748",
+      "word_norm": "kitakla",
+      "morph_seg": "ki-takla",
+      "n_morphemes": "2",
+      "gloss": "1PL-armadillo",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0144",
+      "source": "mata_1748",
+      "word_norm": "mitaklaha",
+      "morph_seg": "mi-takla-ha",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-armadillo-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0145",
+      "source": "mata_1748",
+      "word_norm": "itakla",
+      "morph_seg": "i-takla",
+      "n_morphemes": "2",
+      "gloss": "3PL-armadillo",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0098",
+      "source": "mata_1748",
+      "word_norm": "chetsmin",
+      "morph_seg": "chetsmin",
+      "n_morphemes": "1",
+      "gloss": "cedar",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0099",
+      "source": "mata_1748",
+      "word_norm": "achetsmin",
+      "morph_seg": "a-chetsmin",
+      "n_morphemes": "2",
+      "gloss": "1SG-cedar",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0100",
+      "source": "mata_1748",
+      "word_norm": "mechetsmin",
+      "morph_seg": "me-chetsmin",
+      "n_morphemes": "2",
+      "gloss": "2SG.M-cedar",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0101",
+      "source": "mata_1748",
+      "word_norm": "kechetsmin",
+      "morph_seg": "ke-chetsmin",
+      "n_morphemes": "2",
+      "gloss": "1PL-cedar",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0102",
+      "source": "mata_1748",
+      "word_norm": "mechetsminha",
+      "morph_seg": "me-chetsmin-ha",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-cedar-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0103",
+      "source": "mata_1748",
+      "word_norm": "echetsmin",
+      "morph_seg": "e-chetsmin",
+      "n_morphemes": "2",
+      "gloss": "3PL-cedar",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0357",
+      "source": "mata_1748",
+      "word_norm": "atu",
+      "morph_seg": "a-tu",
+      "n_morphemes": "2",
+      "gloss": "1SG-ALL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0358",
+      "source": "mata_1748",
+      "word_norm": "mutu",
+      "morph_seg": "mu-tu",
+      "n_morphemes": "2",
+      "gloss": "2SG-ALL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0359",
+      "source": "mata_1748",
+      "word_norm": "satu",
+      "morph_seg": "sa-tu",
+      "n_morphemes": "2",
+      "gloss": "3SG-ALL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0360",
+      "source": "mata_1748",
+      "word_norm": "kutu",
+      "morph_seg": "ku-tu",
+      "n_morphemes": "2",
+      "gloss": "1PL-ALL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0362",
+      "source": "mata_1748",
+      "word_norm": "utu",
+      "morph_seg": "u-tu",
+      "n_morphemes": "2",
+      "gloss": "3PL-ALL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0228",
+      "source": "mata_1748",
+      "word_norm": "mipanha",
+      "morph_seg": "mi-pan-ha",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-mother-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0327",
+      "source": "mata_1748",
+      "word_norm": "mimilouha",
+      "morph_seg": "mi-mi-lou-ha",
+      "n_morphemes": "4",
+      "gloss": "2PL-GEN-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0355",
+      "source": "mata_1748",
+      "word_norm": "minekha",
+      "morph_seg": "mi-nek-ha",
+      "n_morphemes": "3",
+      "gloss": "2PL-COM-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0361",
+      "source": "mata_1748",
+      "word_norm": "mutuha",
+      "morph_seg": "mu-tu-ha",
+      "n_morphemes": "3",
+      "gloss": "2PL-ALL-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0313",
+      "source": "mata_1748",
+      "word_norm": "nem",
+      "morph_seg": "nem",
+      "n_morphemes": "1",
+      "gloss": "hand",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0314",
+      "source": "mata_1748",
+      "word_norm": "anem",
+      "morph_seg": "a-nem",
+      "n_morphemes": "2",
+      "gloss": "1SG-hand",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-TESS1930-0024",
+      "source": "tessmann_1930",
+      "word_norm": "ul",
+      "morph_seg": "ul",
+      "n_morphemes": "1",
+      "gloss": "manioc",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0233",
+      "source": "mata_1748",
+      "word_norm": "mul",
+      "morph_seg": "m-ul",
+      "n_morphemes": "2",
+      "gloss": "3SG-son",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0309",
+      "source": "mata_1748",
+      "word_norm": "pe",
+      "morph_seg": "pe",
+      "n_morphemes": "1",
+      "gloss": "hair/feather",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0310",
+      "source": "mata_1748",
+      "word_norm": "ape",
+      "morph_seg": "a-pe",
+      "n_morphemes": "2",
+      "gloss": "1SG-hair",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-TESS1930-0005",
+      "source": "tessmann_1930",
+      "word_norm": "mikitiu",
+      "morph_seg": "mi-kitiu",
+      "n_morphemes": "2",
+      "gloss": "2SG.ear",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MC1790-0039",
+      "source": "martinez_companon_1790",
+      "word_norm": "sokotlol",
+      "morph_seg": "sokot-lol",
+      "n_morphemes": "2",
+      "gloss": "sea",
+      "confidence": "medium"
+    },
+    {
+      "id": "CHT-MATA1748-0212",
+      "source": "mata_1748",
+      "word_norm": "mana",
+      "morph_seg": "m-ana",
+      "n_morphemes": "2",
+      "gloss": "3SG-road",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-TESS1930-0009",
+      "source": "tessmann_1930",
+      "word_norm": "utmo",
+      "morph_seg": "utmo",
+      "n_morphemes": "1",
+      "gloss": "fire",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0088",
+      "source": "mata_1748",
+      "word_norm": "ngeshum",
+      "morph_seg": "ng-eshum",
+      "n_morphemes": "2",
+      "gloss": "3SG-nose",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MC1790-0023",
+      "source": "martinez_companon_1790",
+      "word_norm": "senia",
+      "morph_seg": "senia",
+      "n_morphemes": "1",
+      "gloss": "sky/heaven",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MC1790-0006",
+      "source": "martinez_companon_1790",
+      "word_norm": "aluñach",
+      "morph_seg": "a-luñach",
+      "n_morphemes": "2",
+      "gloss": "heart",
+      "confidence": "medium"
+    },
+    {
+      "id": "CHT-MATA1748-0491",
+      "source": "mata_1748",
+      "word_norm": "mengihake",
+      "morph_seg": "me-ng-ihake",
+      "n_morphemes": "3",
+      "gloss": "2PL-be.at-PL-PLUP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MC1790-0015",
+      "source": "martinez_companon_1790",
+      "word_norm": "amok",
+      "morph_seg": "a-mok",
+      "n_morphemes": "2",
+      "gloss": "eat",
+      "confidence": "medium"
+    },
+    {
+      "id": "CHT-MC1790-0024",
+      "source": "martinez_companon_1790",
+      "word_norm": "musak",
+      "morph_seg": "musak",
+      "n_morphemes": "1",
+      "gloss": "sun",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-TESS1930-0027",
+      "source": "tessmann_1930",
+      "word_norm": "masuu",
+      "morph_seg": "masuu",
+      "n_morphemes": "1",
+      "gloss": "tobacco",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0265",
+      "source": "mata_1748",
+      "word_norm": "ngaan",
+      "morph_seg": "ng-aan",
+      "n_morphemes": "2",
+      "gloss": "3SG.1SG-do",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-TESS1930-0026",
+      "source": "tessmann_1930",
+      "word_norm": "panatu",
+      "morph_seg": "panatu",
+      "n_morphemes": "1",
+      "gloss": "plantain (Spanish loan)",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0386",
+      "source": "mata_1748",
+      "word_norm": "atachoke",
+      "morph_seg": "a-tach-oke",
+      "n_morphemes": "3",
+      "gloss": "1SG-see-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-TESS1930-0001",
+      "source": "tessmann_1930",
+      "word_norm": "septsa",
+      "morph_seg": "septs-a",
+      "n_morphemes": "2",
+      "gloss": "Cholón.language (autonym)",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0387",
+      "source": "mata_1748",
+      "word_norm": "atasteke",
+      "morph_seg": "a-tas-teke",
+      "n_morphemes": "3",
+      "gloss": "1SG-see-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0081",
+      "source": "mata_1748",
+      "word_norm": "ngill",
+      "morph_seg": "ng-ill",
+      "n_morphemes": "2",
+      "gloss": "3SG-wall",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-TESS1930-0020",
+      "source": "tessmann_1930",
+      "word_norm": "allgo",
+      "morph_seg": "allgo",
+      "n_morphemes": "1",
+      "gloss": "dog (Quechua loan)",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0226",
+      "source": "mata_1748",
+      "word_norm": "ngech",
+      "morph_seg": "ngech",
+      "n_morphemes": "1",
+      "gloss": "3SG.mother",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MC1790-0042",
+      "source": "martinez_companon_1790",
+      "word_norm": "llisiak",
+      "morph_seg": "llisiak",
+      "n_morphemes": "1",
+      "gloss": "rain",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MC1790-0022",
+      "source": "martinez_companon_1790",
+      "word_norm": "mikol",
+      "morph_seg": "mi-kol",
+      "n_morphemes": "2",
+      "gloss": "death",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0267",
+      "source": "mata_1748",
+      "word_norm": "milongoke",
+      "morph_seg": "mi-long-oke",
+      "n_morphemes": "3",
+      "gloss": "2SG-do-COND",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0337",
+      "source": "mata_1748",
+      "word_norm": "angan",
+      "morph_seg": "a-ngan",
+      "n_morphemes": "2",
+      "gloss": "1SG-be",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0396",
+      "source": "mata_1748",
+      "word_norm": "aton",
+      "morph_seg": "a-ton",
+      "n_morphemes": "2",
+      "gloss": "1SG-have",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0397",
+      "source": "mata_1748",
+      "word_norm": "maton",
+      "morph_seg": "ma-ton",
+      "n_morphemes": "2",
+      "gloss": "2SG-have",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0398",
+      "source": "mata_1748",
+      "word_norm": "taton",
+      "morph_seg": "ta-ton",
+      "n_morphemes": "2",
+      "gloss": "3SG-have",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0399",
+      "source": "mata_1748",
+      "word_norm": "katon",
+      "morph_seg": "ka-ton",
+      "n_morphemes": "2",
+      "gloss": "1PL-have",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0477",
+      "source": "mata_1748",
+      "word_norm": "mengan",
+      "morph_seg": "me-ngan",
+      "n_morphemes": "2",
+      "gloss": "2SG-be.at",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0478",
+      "source": "mata_1748",
+      "word_norm": "kengan",
+      "morph_seg": "ke-ngan",
+      "n_morphemes": "2",
+      "gloss": "1PL-be.at",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0480",
+      "source": "mata_1748",
+      "word_norm": "iton",
+      "morph_seg": "i-ton",
+      "n_morphemes": "2",
+      "gloss": "3PL-be.at",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0483",
+      "source": "mata_1748",
+      "word_norm": "tongi",
+      "morph_seg": "tong-i",
+      "n_morphemes": "2",
+      "gloss": "3SG.be.at-PST",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0486",
+      "source": "mata_1748",
+      "word_norm": "itongi",
+      "morph_seg": "i-tong-i",
+      "n_morphemes": "3",
+      "gloss": "3PL-be.at-PST",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0489",
+      "source": "mata_1748",
+      "word_norm": "tongiye",
+      "morph_seg": "tong-iye",
+      "n_morphemes": "2",
+      "gloss": "3SG.be.at-PLUP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0492",
+      "source": "mata_1748",
+      "word_norm": "itongiye",
+      "morph_seg": "i-tong-iye",
+      "n_morphemes": "3",
+      "gloss": "3PL-be.at-PLUP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0493",
+      "source": "mata_1748",
+      "word_norm": "atontan",
+      "morph_seg": "a-ton-tan",
+      "n_morphemes": "3",
+      "gloss": "1SG-be.at-FUT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0494",
+      "source": "mata_1748",
+      "word_norm": "mitontan",
+      "morph_seg": "mi-ton-tan",
+      "n_morphemes": "3",
+      "gloss": "2SG-be.at-FUT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0495",
+      "source": "mata_1748",
+      "word_norm": "tontan",
+      "morph_seg": "ton-tan",
+      "n_morphemes": "2",
+      "gloss": "3SG.be.at-FUT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0496",
+      "source": "mata_1748",
+      "word_norm": "kitontan",
+      "morph_seg": "ki-ton-tan",
+      "n_morphemes": "3",
+      "gloss": "1PL-be.at-FUT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0497",
+      "source": "mata_1748",
+      "word_norm": "mitonhaktan",
+      "morph_seg": "mi-ton-haktan",
+      "n_morphemes": "3",
+      "gloss": "2PL-be.at-PL-FUT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0498",
+      "source": "mata_1748",
+      "word_norm": "itontan",
+      "morph_seg": "i-ton-tan",
+      "n_morphemes": "3",
+      "gloss": "3PL-be.at-FUT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0499",
+      "source": "mata_1748",
+      "word_norm": "mitonki",
+      "morph_seg": "mi-ton-ki",
+      "n_morphemes": "3",
+      "gloss": "2SG-be.at-IMP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0500",
+      "source": "mata_1748",
+      "word_norm": "tonhe",
+      "morph_seg": "ton-he",
+      "n_morphemes": "2",
+      "gloss": "3SG.be.at-IMP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0501",
+      "source": "mata_1748",
+      "word_norm": "kitonte",
+      "morph_seg": "ki-ton-te",
+      "n_morphemes": "3",
+      "gloss": "1PL-be.at-IMP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0502",
+      "source": "mata_1748",
+      "word_norm": "mitonhakki",
+      "morph_seg": "mi-ton-hakki",
+      "n_morphemes": "3",
+      "gloss": "2PL-be.at-PL-IMP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0503",
+      "source": "mata_1748",
+      "word_norm": "itonhe",
+      "morph_seg": "i-ton-he",
+      "n_morphemes": "3",
+      "gloss": "3PL-be.at-IMP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0504",
+      "source": "mata_1748",
+      "word_norm": "atongoke",
+      "morph_seg": "a-tong-oke",
+      "n_morphemes": "3",
+      "gloss": "1SG-be.at-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0505",
+      "source": "mata_1748",
+      "word_norm": "atonteke",
+      "morph_seg": "a-ton-teke",
+      "n_morphemes": "3",
+      "gloss": "1SG-be.at-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0506",
+      "source": "mata_1748",
+      "word_norm": "mitongoke",
+      "morph_seg": "mi-tong-oke",
+      "n_morphemes": "3",
+      "gloss": "2SG-be.at-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0507",
+      "source": "mata_1748",
+      "word_norm": "mitonteke",
+      "morph_seg": "mi-ton-teke",
+      "n_morphemes": "3",
+      "gloss": "2SG-be.at-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0508",
+      "source": "mata_1748",
+      "word_norm": "tongoke",
+      "morph_seg": "tong-oke",
+      "n_morphemes": "2",
+      "gloss": "3SG.be.at-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0509",
+      "source": "mata_1748",
+      "word_norm": "tonteke",
+      "morph_seg": "ton-teke",
+      "n_morphemes": "2",
+      "gloss": "3SG.be.at-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0510",
+      "source": "mata_1748",
+      "word_norm": "kitongoke",
+      "morph_seg": "ki-tong-oke",
+      "n_morphemes": "3",
+      "gloss": "1PL-be.at-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0511",
+      "source": "mata_1748",
+      "word_norm": "kitonteke",
+      "morph_seg": "ki-ton-teke",
+      "n_morphemes": "3",
+      "gloss": "1PL-be.at-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0512",
+      "source": "mata_1748",
+      "word_norm": "mitonhangoke",
+      "morph_seg": "mi-ton-hangoke",
+      "n_morphemes": "3",
+      "gloss": "2PL-be.at-PL-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0513",
+      "source": "mata_1748",
+      "word_norm": "mitonhakteke",
+      "morph_seg": "mi-ton-hakteke",
+      "n_morphemes": "3",
+      "gloss": "2PL-be.at-PL-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0514",
+      "source": "mata_1748",
+      "word_norm": "itongoke",
+      "morph_seg": "i-tong-oke",
+      "n_morphemes": "3",
+      "gloss": "3PL-be.at-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0515",
+      "source": "mata_1748",
+      "word_norm": "itonteke",
+      "morph_seg": "i-ton-teke",
+      "n_morphemes": "3",
+      "gloss": "3PL-be.at-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0516",
+      "source": "mata_1748",
+      "word_norm": "atonhu",
+      "morph_seg": "a-ton-hu",
+      "n_morphemes": "3",
+      "gloss": "1SG-be.at-SUBJ",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0518",
+      "source": "mata_1748",
+      "word_norm": "mitonhu",
+      "morph_seg": "mi-ton-hu",
+      "n_morphemes": "3",
+      "gloss": "2SG-be.at-SUBJ",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0520",
+      "source": "mata_1748",
+      "word_norm": "tonhu",
+      "morph_seg": "ton-hu",
+      "n_morphemes": "2",
+      "gloss": "3SG.be.at-SUBJ",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0521",
+      "source": "mata_1748",
+      "word_norm": "kitonhu",
+      "morph_seg": "ki-ton-hu",
+      "n_morphemes": "3",
+      "gloss": "1PL-be.at-SUBJ",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0522",
+      "source": "mata_1748",
+      "word_norm": "mitonhach",
+      "morph_seg": "mi-ton-hach",
+      "n_morphemes": "3",
+      "gloss": "2PL-be.at-PL.SUBJ",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0022",
+      "source": "mata_1748",
+      "word_norm": "olle",
+      "morph_seg": "olle",
+      "n_morphemes": "1",
+      "gloss": "saliva",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0023",
+      "source": "mata_1748",
+      "word_norm": "anolle",
+      "morph_seg": "a-n-olle",
+      "n_morphemes": "3",
+      "gloss": "1SG-EP-saliva",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0024",
+      "source": "mata_1748",
+      "word_norm": "minolle",
+      "morph_seg": "mi-n-olle",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-EP-saliva",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0025",
+      "source": "mata_1748",
+      "word_norm": "nolle",
+      "morph_seg": "n-olle",
+      "n_morphemes": "2",
+      "gloss": "3SG.EP-saliva",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0026",
+      "source": "mata_1748",
+      "word_norm": "kinolle",
+      "morph_seg": "ki-n-olle",
+      "n_morphemes": "3",
+      "gloss": "1PL-EP-saliva",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0027",
+      "source": "mata_1748",
+      "word_norm": "minolleha",
+      "morph_seg": "mi-n-olle-ha",
+      "n_morphemes": "4",
+      "gloss": "2SG.M-EP-saliva-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0028",
+      "source": "mata_1748",
+      "word_norm": "inolle",
+      "morph_seg": "i-n-olle",
+      "n_morphemes": "3",
+      "gloss": "3PL-EP-saliva",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0029",
+      "source": "mata_1748",
+      "word_norm": "ulluk",
+      "morph_seg": "ulluk",
+      "n_morphemes": "1",
+      "gloss": "spear",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0030",
+      "source": "mata_1748",
+      "word_norm": "anulluk",
+      "morph_seg": "a-n-ulluk",
+      "n_morphemes": "3",
+      "gloss": "1SG-EP-spear",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0031",
+      "source": "mata_1748",
+      "word_norm": "munulluk",
+      "morph_seg": "mu-n-ulluk",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-EP-spear",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0032",
+      "source": "mata_1748",
+      "word_norm": "nulluk",
+      "morph_seg": "n-ulluk",
+      "n_morphemes": "2",
+      "gloss": "3SG.EP-spear",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0033",
+      "source": "mata_1748",
+      "word_norm": "kunulluk",
+      "morph_seg": "ku-n-ulluk",
+      "n_morphemes": "3",
+      "gloss": "1PL-EP-spear",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0034",
+      "source": "mata_1748",
+      "word_norm": "munullukha",
+      "morph_seg": "mu-n-ulluk-ha",
+      "n_morphemes": "4",
+      "gloss": "2SG.M-EP-spear-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0035",
+      "source": "mata_1748",
+      "word_norm": "unulluk",
+      "morph_seg": "u-n-ulluk",
+      "n_morphemes": "3",
+      "gloss": "3PL-EP-spear",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0122",
+      "source": "mata_1748",
+      "word_norm": "sall",
+      "morph_seg": "sall",
+      "n_morphemes": "1",
+      "gloss": "soul",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0123",
+      "source": "mata_1748",
+      "word_norm": "asall",
+      "morph_seg": "a-sall",
+      "n_morphemes": "2",
+      "gloss": "1SG-soul",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0124",
+      "source": "mata_1748",
+      "word_norm": "misall",
+      "morph_seg": "mi-sall",
+      "n_morphemes": "2",
+      "gloss": "2SG.M-soul",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0125",
+      "source": "mata_1748",
+      "word_norm": "kisall",
+      "morph_seg": "ki-sall",
+      "n_morphemes": "2",
+      "gloss": "1PL-soul",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0126",
+      "source": "mata_1748",
+      "word_norm": "misallha",
+      "morph_seg": "mi-sall-ha",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-soul-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0127",
+      "source": "mata_1748",
+      "word_norm": "isall",
+      "morph_seg": "i-sall",
+      "n_morphemes": "2",
+      "gloss": "3PL-soul",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0078",
+      "source": "mata_1748",
+      "word_norm": "kill",
+      "morph_seg": "kill",
+      "n_morphemes": "1",
+      "gloss": "wall",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0079",
+      "source": "mata_1748",
+      "word_norm": "akill",
+      "morph_seg": "a-kill",
+      "n_morphemes": "2",
+      "gloss": "1SG-wall",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0080",
+      "source": "mata_1748",
+      "word_norm": "mikill",
+      "morph_seg": "mi-kill",
+      "n_morphemes": "2",
+      "gloss": "2SG.M-wall",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0082",
+      "source": "mata_1748",
+      "word_norm": "kikill",
+      "morph_seg": "ki-kill",
+      "n_morphemes": "2",
+      "gloss": "1PL-wall",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0083",
+      "source": "mata_1748",
+      "word_norm": "mikillha",
+      "morph_seg": "mi-kill-ha",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-wall-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0084",
+      "source": "mata_1748",
+      "word_norm": "chikill",
+      "morph_seg": "chi-kill",
+      "n_morphemes": "2",
+      "gloss": "3PL-wall",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0170",
+      "source": "mata_1748",
+      "word_norm": "llollo",
+      "morph_seg": "llollo",
+      "n_morphemes": "1",
+      "gloss": "rattle",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0171",
+      "source": "mata_1748",
+      "word_norm": "allollo",
+      "morph_seg": "a-llollo",
+      "n_morphemes": "2",
+      "gloss": "1SG-rattle",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0172",
+      "source": "mata_1748",
+      "word_norm": "millollo",
+      "morph_seg": "mi-llollo",
+      "n_morphemes": "2",
+      "gloss": "2SG.M-rattle",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0173",
+      "source": "mata_1748",
+      "word_norm": "killollo",
+      "morph_seg": "ki-llollo",
+      "n_morphemes": "2",
+      "gloss": "1PL-rattle",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0174",
+      "source": "mata_1748",
+      "word_norm": "millolloha",
+      "morph_seg": "mi-llollo-ha",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-rattle-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0175",
+      "source": "mata_1748",
+      "word_norm": "illollo",
+      "morph_seg": "i-llollo",
+      "n_morphemes": "2",
+      "gloss": "3PL-rattle",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0252",
+      "source": "mata_1748",
+      "word_norm": "atsuch",
+      "morph_seg": "a-tsuch",
+      "n_morphemes": "2",
+      "gloss": "1SG-arracacha",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0253",
+      "source": "mata_1748",
+      "word_norm": "mutsuch",
+      "morph_seg": "mu-tsuch",
+      "n_morphemes": "2",
+      "gloss": "2SG.M-arracacha",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0254",
+      "source": "mata_1748",
+      "word_norm": "tsuch",
+      "morph_seg": "tsuch",
+      "n_morphemes": "1",
+      "gloss": "3SG.arracacha",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0255",
+      "source": "mata_1748",
+      "word_norm": "kutsuch",
+      "morph_seg": "ku-tsuch",
+      "n_morphemes": "2",
+      "gloss": "1PL-arracacha",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0256",
+      "source": "mata_1748",
+      "word_norm": "mutsuchha",
+      "morph_seg": "mu-tsuch-ha",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-arracacha-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0257",
+      "source": "mata_1748",
+      "word_norm": "utsuch",
+      "morph_seg": "u-tsuch",
+      "n_morphemes": "2",
+      "gloss": "3PL-arracacha",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0104",
+      "source": "mata_1748",
+      "word_norm": "chipiou",
+      "morph_seg": "chipiou",
+      "n_morphemes": "1",
+      "gloss": "fruit.tree",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0105",
+      "source": "mata_1748",
+      "word_norm": "achipiou",
+      "morph_seg": "a-chipiou",
+      "n_morphemes": "2",
+      "gloss": "1SG-fruit.tree",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0106",
+      "source": "mata_1748",
+      "word_norm": "michipiou",
+      "morph_seg": "mi-chipiou",
+      "n_morphemes": "2",
+      "gloss": "2SG.M-fruit.tree",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0107",
+      "source": "mata_1748",
+      "word_norm": "kichipiou",
+      "morph_seg": "ki-chipiou",
+      "n_morphemes": "2",
+      "gloss": "1PL-fruit.tree",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0108",
+      "source": "mata_1748",
+      "word_norm": "michipiouha",
+      "morph_seg": "mi-chipiou-ha",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-fruit.tree-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0109",
+      "source": "mata_1748",
+      "word_norm": "ichipiou",
+      "morph_seg": "i-chipiou",
+      "n_morphemes": "2",
+      "gloss": "3PL-fruit.tree",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0110",
+      "source": "mata_1748",
+      "word_norm": "tsochok",
+      "morph_seg": "tsochok",
+      "n_morphemes": "1",
+      "gloss": "trousers",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0111",
+      "source": "mata_1748",
+      "word_norm": "atsochok",
+      "morph_seg": "a-tsochok",
+      "n_morphemes": "2",
+      "gloss": "1SG-trousers",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0112",
+      "source": "mata_1748",
+      "word_norm": "mitsochok",
+      "morph_seg": "mi-tsochok",
+      "n_morphemes": "2",
+      "gloss": "2SG.M-trousers",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0113",
+      "source": "mata_1748",
+      "word_norm": "kitsochok",
+      "morph_seg": "ki-tsochok",
+      "n_morphemes": "2",
+      "gloss": "1PL-trousers",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0114",
+      "source": "mata_1748",
+      "word_norm": "mitsochokha",
+      "morph_seg": "mi-tsochok-ha",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-trousers-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0115",
+      "source": "mata_1748",
+      "word_norm": "itsochok",
+      "morph_seg": "i-tsochok",
+      "n_morphemes": "2",
+      "gloss": "3PL-trousers",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MC1790-0010",
+      "source": "martinez_companon_1790",
+      "word_norm": "apan",
+      "morph_seg": "a-pan",
+      "n_morphemes": "2",
+      "gloss": "1SG.mother",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0223",
+      "source": "mata_1748",
+      "word_norm": "pan",
+      "morph_seg": "pan",
+      "n_morphemes": "1",
+      "gloss": "mother",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0225",
+      "source": "mata_1748",
+      "word_norm": "mipan",
+      "morph_seg": "mi-pan",
+      "n_morphemes": "2",
+      "gloss": "2SG.M-mother",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0227",
+      "source": "mata_1748",
+      "word_norm": "kipan",
+      "morph_seg": "ki-pan",
+      "n_morphemes": "2",
+      "gloss": "1PL-mother",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0229",
+      "source": "mata_1748",
+      "word_norm": "chipan",
+      "morph_seg": "chi-pan",
+      "n_morphemes": "2",
+      "gloss": "3PL-mother",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0196",
+      "source": "mata_1748",
+      "word_norm": "amangala",
+      "morph_seg": "a-mangala",
+      "n_morphemes": "2",
+      "gloss": "1SG-guan",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0197",
+      "source": "mata_1748",
+      "word_norm": "mimangala",
+      "morph_seg": "mi-mangala",
+      "n_morphemes": "2",
+      "gloss": "2SG.M-guan",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0199",
+      "source": "mata_1748",
+      "word_norm": "kimangala",
+      "morph_seg": "ki-mangala",
+      "n_morphemes": "2",
+      "gloss": "1PL-guan",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0200",
+      "source": "mata_1748",
+      "word_norm": "mimangalaha",
+      "morph_seg": "mi-mangala-ha",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-guan-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0201",
+      "source": "mata_1748",
+      "word_norm": "chimangala",
+      "morph_seg": "chi-mangala",
+      "n_morphemes": "2",
+      "gloss": "3PL-guan",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0311",
+      "source": "mata_1748",
+      "word_norm": "ñache",
+      "morph_seg": "ñache",
+      "n_morphemes": "1",
+      "gloss": "eye",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0312",
+      "source": "mata_1748",
+      "word_norm": "añache",
+      "morph_seg": "a-ñache",
+      "n_morphemes": "2",
+      "gloss": "1SG-eye",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0350",
+      "source": "mata_1748",
+      "word_norm": "minik",
+      "morph_seg": "mi-nik",
+      "n_morphemes": "2",
+      "gloss": "2SG-COM",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0351",
+      "source": "mata_1748",
+      "word_norm": "sanik",
+      "morph_seg": "sa-nik",
+      "n_morphemes": "2",
+      "gloss": "3SG-COM",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-TESS1930-0014",
+      "source": "tessmann_1930",
+      "word_norm": "hip",
+      "morph_seg": "hip",
+      "n_morphemes": "1",
+      "gloss": "house",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-TESS1930-0029",
+      "source": "tessmann_1930",
+      "word_norm": "hipswul",
+      "morph_seg": "hip-swul",
+      "n_morphemes": "2",
+      "gloss": "two",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0060",
+      "source": "mata_1748",
+      "word_norm": "ngot",
+      "morph_seg": "ng-ot",
+      "n_morphemes": "2",
+      "gloss": "3SG-water",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0244",
+      "source": "mata_1748",
+      "word_norm": "yoch",
+      "morph_seg": "yoch",
+      "n_morphemes": "1",
+      "gloss": "guinea.pig",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0281",
+      "source": "mata_1748",
+      "word_norm": "shokatlolte",
+      "morph_seg": "shokat-lol-te",
+      "n_morphemes": "3",
+      "gloss": "river-bank-LOC",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-TESS1930-0030",
+      "source": "tessmann_1930",
+      "word_norm": "hieswul",
+      "morph_seg": "hie-swul",
+      "n_morphemes": "2",
+      "gloss": "three",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MC1790-0014",
+      "source": "martinez_companon_1790",
+      "word_norm": "akiñiu",
+      "morph_seg": "a-kiñiu",
+      "n_morphemes": "2",
+      "gloss": "1SG.sister",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MC1790-0036",
+      "source": "martinez_companon_1790",
+      "word_norm": "keniya",
+      "morph_seg": "keniya",
+      "n_morphemes": "1",
+      "gloss": "fruit",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0343",
+      "source": "mata_1748",
+      "word_norm": "chillankui",
+      "morph_seg": "chillankui",
+      "n_morphemes": "1",
+      "gloss": "toponym: Chillancuy",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MC1790-0008",
+      "source": "martinez_companon_1790",
+      "word_norm": "chel",
+      "morph_seg": "chel",
+      "n_morphemes": "1",
+      "gloss": "bone",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0341",
+      "source": "mata_1748",
+      "word_norm": "utchinaman",
+      "morph_seg": "utchinaman",
+      "n_morphemes": "1",
+      "gloss": "toponym: Utchinaman",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-TESS1930-0015",
+      "source": "tessmann_1930",
+      "word_norm": "chapliong",
+      "morph_seg": "chapliong",
+      "n_morphemes": "1",
+      "gloss": "cooking.pot",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MC1790-0007",
+      "source": "martinez_companon_1790",
+      "word_norm": "chep",
+      "morph_seg": "chep",
+      "n_morphemes": "1",
+      "gloss": "flesh/meat",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0198",
+      "source": "mata_1748",
+      "word_norm": "mangala",
+      "morph_seg": "m-angala",
+      "n_morphemes": "2",
+      "gloss": "3SG-guan",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-TESS1930-0008",
+      "source": "tessmann_1930",
+      "word_norm": "kota",
+      "morph_seg": "kota",
+      "n_morphemes": "1",
+      "gloss": "water",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MC1790-0017",
+      "source": "martinez_companon_1790",
+      "word_norm": "chasam",
+      "morph_seg": "chas-am",
+      "n_morphemes": "2",
+      "gloss": "laugh",
+      "confidence": "medium"
+    },
+    {
+      "id": "CHT-MC1790-0013",
+      "source": "martinez_companon_1790",
+      "word_norm": "asot",
+      "morph_seg": "a-sot",
+      "n_morphemes": "2",
+      "gloss": "1SG.brother",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0191",
+      "source": "mata_1748",
+      "word_norm": "makuplleu",
+      "morph_seg": "m-akuplleu",
+      "n_morphemes": "2",
+      "gloss": "3SG-passionfruit",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-TESS1930-0003",
+      "source": "tessmann_1930",
+      "word_norm": "kulu",
+      "morph_seg": "kulu",
+      "n_morphemes": "1",
+      "gloss": "tooth",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0251",
+      "source": "mata_1748",
+      "word_norm": "yuch",
+      "morph_seg": "yuch",
+      "n_morphemes": "1",
+      "gloss": "arracacha",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-TESS1930-0002",
+      "source": "tessmann_1930",
+      "word_norm": "kimonshei",
+      "morph_seg": "ki-monshei",
+      "n_morphemes": "2",
+      "gloss": "1PL.tongue",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MC1790-0032",
+      "source": "martinez_companon_1790",
+      "word_norm": "mesngup",
+      "morph_seg": "mes-ngup",
+      "n_morphemes": "2",
+      "gloss": "tree",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0188",
+      "source": "mata_1748",
+      "word_norm": "pakuplleu",
+      "morph_seg": "pakuplleu",
+      "n_morphemes": "1",
+      "gloss": "passionfruit",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0347",
+      "source": "mata_1748",
+      "word_norm": "salkot",
+      "morph_seg": "sal-kot",
+      "n_morphemes": "2",
+      "gloss": "toponym: Zalcot",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0620",
+      "source": "mata_1748",
+      "word_norm": "ameñolam",
+      "morph_seg": "a-meño-lam",
+      "n_morphemes": "3",
+      "gloss": "1SG-want-FUT.INF",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0621",
+      "source": "mata_1748",
+      "word_norm": "ameñanko",
+      "morph_seg": "a-meñan-ko",
+      "n_morphemes": "3",
+      "gloss": "1SG-want-PTCP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0622",
+      "source": "mata_1748",
+      "word_norm": "ameñolamhe",
+      "morph_seg": "a-meño-lamhe",
+      "n_morphemes": "3",
+      "gloss": "1SG-want-PURP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0623",
+      "source": "mata_1748",
+      "word_norm": "ameñoktehe",
+      "morph_seg": "a-meñok-tehe",
+      "n_morphemes": "3",
+      "gloss": "1SG-want-PURP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0624",
+      "source": "mata_1748",
+      "word_norm": "meñonap",
+      "morph_seg": "meñon-ap",
+      "n_morphemes": "2",
+      "gloss": "want-PTCP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0625",
+      "source": "mata_1748",
+      "word_norm": "kimeñolamhe",
+      "morph_seg": "ki-meño-lamhe",
+      "n_morphemes": "3",
+      "gloss": "1PL-want-PURP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0626",
+      "source": "mata_1748",
+      "word_norm": "kimeñoktehe",
+      "morph_seg": "ki-meñok-tehe",
+      "n_morphemes": "3",
+      "gloss": "1PL-want-PURP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0628",
+      "source": "mata_1748",
+      "word_norm": "ameñokan",
+      "morph_seg": "a-meño-kan",
+      "n_morphemes": "3",
+      "gloss": "1SG-want-CAUS-PRS",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0629",
+      "source": "mata_1748",
+      "word_norm": "mimeñokan",
+      "morph_seg": "mi-meño-kan",
+      "n_morphemes": "3",
+      "gloss": "2SG-want-CAUS-PRS",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0630",
+      "source": "mata_1748",
+      "word_norm": "imeñokan",
+      "morph_seg": "i-meño-kan",
+      "n_morphemes": "3",
+      "gloss": "3SG-want-CAUS-PRS",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0631",
+      "source": "mata_1748",
+      "word_norm": "kimeñokan",
+      "morph_seg": "ki-meño-kan",
+      "n_morphemes": "3",
+      "gloss": "1PL-want-CAUS-PRS",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0634",
+      "source": "mata_1748",
+      "word_norm": "ameñokai",
+      "morph_seg": "a-meño-kai",
+      "n_morphemes": "3",
+      "gloss": "1SG-want-CAUS-PST",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0635",
+      "source": "mata_1748",
+      "word_norm": "mimeñokai",
+      "morph_seg": "mi-meño-kai",
+      "n_morphemes": "3",
+      "gloss": "2SG-want-CAUS-PST",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0636",
+      "source": "mata_1748",
+      "word_norm": "imeñokai",
+      "morph_seg": "i-meño-kai",
+      "n_morphemes": "3",
+      "gloss": "3SG-want-CAUS-PST",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0637",
+      "source": "mata_1748",
+      "word_norm": "kimeñokai",
+      "morph_seg": "ki-meño-kai",
+      "n_morphemes": "3",
+      "gloss": "1PL-want-CAUS-PST",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0646",
+      "source": "mata_1748",
+      "word_norm": "ameñokastan",
+      "morph_seg": "a-meño-kastan",
+      "n_morphemes": "3",
+      "gloss": "1SG-want-CAUS-FUT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0647",
+      "source": "mata_1748",
+      "word_norm": "mimeñokastan",
+      "morph_seg": "mi-meño-kastan",
+      "n_morphemes": "3",
+      "gloss": "2SG-want-CAUS-FUT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0648",
+      "source": "mata_1748",
+      "word_norm": "imeñokastan",
+      "morph_seg": "i-meño-kastan",
+      "n_morphemes": "3",
+      "gloss": "3SG-want-CAUS-FUT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0649",
+      "source": "mata_1748",
+      "word_norm": "kimeñokastan",
+      "morph_seg": "ki-meño-kastan",
+      "n_morphemes": "3",
+      "gloss": "1PL-want-CAUS-FUT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0650",
+      "source": "mata_1748",
+      "word_norm": "mimeñokashaktan",
+      "morph_seg": "mi-meño-kashaktan",
+      "n_morphemes": "3",
+      "gloss": "2PL-want-CAUS-PL-FUT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0651",
+      "source": "mata_1748",
+      "word_norm": "meñokalastan",
+      "morph_seg": "meño-kalastan",
+      "n_morphemes": "2",
+      "gloss": "3PL.want-CAUS-PL-FUT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0652",
+      "source": "mata_1748",
+      "word_norm": "meñokas",
+      "morph_seg": "meño-kas",
+      "n_morphemes": "2",
+      "gloss": "2SG.want-CAUS-IMP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0653",
+      "source": "mata_1748",
+      "word_norm": "mimeñokasi",
+      "morph_seg": "mi-meño-kasi",
+      "n_morphemes": "3",
+      "gloss": "2SG-want-CAUS-IMP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0654",
+      "source": "mata_1748",
+      "word_norm": "meñokashe",
+      "morph_seg": "meño-kashe",
+      "n_morphemes": "2",
+      "gloss": "3SG.want-CAUS-IMP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0655",
+      "source": "mata_1748",
+      "word_norm": "ameñokassoke",
+      "morph_seg": "a-meño-kassoke",
+      "n_morphemes": "3",
+      "gloss": "1SG-want-CAUS-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0656",
+      "source": "mata_1748",
+      "word_norm": "ameñokasteke",
+      "morph_seg": "a-meño-kasteke",
+      "n_morphemes": "3",
+      "gloss": "1SG-want-CAUS-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0268",
+      "source": "mata_1748",
+      "word_norm": "hayu",
+      "morph_seg": "hayu",
+      "n_morphemes": "1",
+      "gloss": "person",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0269",
+      "source": "mata_1748",
+      "word_norm": "hayutup",
+      "morph_seg": "hayu-tup",
+      "n_morphemes": "2",
+      "gloss": "person-ERG",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0270",
+      "source": "mata_1748",
+      "word_norm": "hayulou",
+      "morph_seg": "hayu-lou",
+      "n_morphemes": "2",
+      "gloss": "person-GEN",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0271",
+      "source": "mata_1748",
+      "word_norm": "hayuhe",
+      "morph_seg": "hayu-he",
+      "n_morphemes": "2",
+      "gloss": "person-BEN",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0272",
+      "source": "mata_1748",
+      "word_norm": "hayuge",
+      "morph_seg": "hayu-ge",
+      "n_morphemes": "2",
+      "gloss": "person-BEN",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0273",
+      "source": "mata_1748",
+      "word_norm": "hayute",
+      "morph_seg": "hayu-te",
+      "n_morphemes": "2",
+      "gloss": "person-LOC",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0274",
+      "source": "mata_1748",
+      "word_norm": "hayutu",
+      "morph_seg": "hayu-tu",
+      "n_morphemes": "2",
+      "gloss": "person-ALL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0275",
+      "source": "mata_1748",
+      "word_norm": "hayuei",
+      "morph_seg": "hayu-ei",
+      "n_morphemes": "2",
+      "gloss": "person-VOC.M",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0276",
+      "source": "mata_1748",
+      "word_norm": "hayupei",
+      "morph_seg": "hayu-pei",
+      "n_morphemes": "2",
+      "gloss": "person-VOC.F",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0278",
+      "source": "mata_1748",
+      "word_norm": "hayupat",
+      "morph_seg": "hayu-pat",
+      "n_morphemes": "2",
+      "gloss": "person-INS/CAUS",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0280",
+      "source": "mata_1748",
+      "word_norm": "hayunik",
+      "morph_seg": "hayu-nik",
+      "n_morphemes": "2",
+      "gloss": "person-COM",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0366",
+      "source": "mata_1748",
+      "word_norm": "hayunun",
+      "morph_seg": "hayu-nun",
+      "n_morphemes": "2",
+      "gloss": "person-male",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0277",
+      "source": "mata_1748",
+      "word_norm": "nuntep",
+      "morph_seg": "nun-tep",
+      "n_morphemes": "2",
+      "gloss": "man-ABL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0283",
+      "source": "mata_1748",
+      "word_norm": "nunlol",
+      "morph_seg": "nun-lol",
+      "n_morphemes": "2",
+      "gloss": "man-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0284",
+      "source": "mata_1748",
+      "word_norm": "nunlolloula",
+      "morph_seg": "nun-lol-loula",
+      "n_morphemes": "3",
+      "gloss": "man-PL-GEN",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0285",
+      "source": "mata_1748",
+      "word_norm": "nunlolge",
+      "morph_seg": "nun-lol-ge",
+      "n_morphemes": "3",
+      "gloss": "man-PL-BEN",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0286",
+      "source": "mata_1748",
+      "word_norm": "nunlolte",
+      "morph_seg": "nun-lol-te",
+      "n_morphemes": "3",
+      "gloss": "man-PL-LOC",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0288",
+      "source": "mata_1748",
+      "word_norm": "nunei",
+      "morph_seg": "nun-ei",
+      "n_morphemes": "2",
+      "gloss": "man-VOC.M",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0290",
+      "source": "mata_1748",
+      "word_norm": "nunloltep",
+      "morph_seg": "nun-lol-tep",
+      "n_morphemes": "3",
+      "gloss": "man-PL-CAUS",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0291",
+      "source": "mata_1748",
+      "word_norm": "nunlolmanap",
+      "morph_seg": "nun-lol-manap",
+      "n_morphemes": "3",
+      "gloss": "man-PL-ABL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0292",
+      "source": "mata_1748",
+      "word_norm": "nunlolmek",
+      "morph_seg": "nun-lol-mek",
+      "n_morphemes": "3",
+      "gloss": "man-PL-COM",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0365",
+      "source": "mata_1748",
+      "word_norm": "nunhayu",
+      "morph_seg": "nun-hayu",
+      "n_morphemes": "2",
+      "gloss": "male-person",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0008",
+      "source": "mata_1748",
+      "word_norm": "el",
+      "morph_seg": "el",
+      "n_morphemes": "1",
+      "gloss": "manioc",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0009",
+      "source": "mata_1748",
+      "word_norm": "anel",
+      "morph_seg": "a-n-el",
+      "n_morphemes": "3",
+      "gloss": "1SG-EP-manioc",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0010",
+      "source": "mata_1748",
+      "word_norm": "menel",
+      "morph_seg": "me-n-el",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-EP-manioc",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0011",
+      "source": "mata_1748",
+      "word_norm": "nel",
+      "morph_seg": "n-el",
+      "n_morphemes": "2",
+      "gloss": "3SG.EP-manioc",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0012",
+      "source": "mata_1748",
+      "word_norm": "kenel",
+      "morph_seg": "ke-n-el",
+      "n_morphemes": "3",
+      "gloss": "1PL-EP-manioc",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0013",
+      "source": "mata_1748",
+      "word_norm": "menelha",
+      "morph_seg": "me-n-el-ha",
+      "n_morphemes": "4",
+      "gloss": "2SG.M-EP-manioc-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0014",
+      "source": "mata_1748",
+      "word_norm": "enel",
+      "morph_seg": "e-n-el",
+      "n_morphemes": "3",
+      "gloss": "3PL-EP-manioc",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0036",
+      "source": "mata_1748",
+      "word_norm": "kama",
+      "morph_seg": "kama",
+      "n_morphemes": "1",
+      "gloss": "illness",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0037",
+      "source": "mata_1748",
+      "word_norm": "akama",
+      "morph_seg": "a-kama",
+      "n_morphemes": "2",
+      "gloss": "1SG-illness",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0038",
+      "source": "mata_1748",
+      "word_norm": "mikama",
+      "morph_seg": "mi-kama",
+      "n_morphemes": "2",
+      "gloss": "2SG.M-illness",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0040",
+      "source": "mata_1748",
+      "word_norm": "kikama",
+      "morph_seg": "ki-kama",
+      "n_morphemes": "2",
+      "gloss": "1PL-illness",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0041",
+      "source": "mata_1748",
+      "word_norm": "mikamaha",
+      "morph_seg": "mi-kama-ha",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-illness-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0042",
+      "source": "mata_1748",
+      "word_norm": "chikama",
+      "morph_seg": "chi-kama",
+      "n_morphemes": "2",
+      "gloss": "3PL-illness",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0176",
+      "source": "mata_1748",
+      "word_norm": "llu",
+      "morph_seg": "llu",
+      "n_morphemes": "1",
+      "gloss": "curassow",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0177",
+      "source": "mata_1748",
+      "word_norm": "allu",
+      "morph_seg": "a-llu",
+      "n_morphemes": "2",
+      "gloss": "1SG-curassow",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0178",
+      "source": "mata_1748",
+      "word_norm": "mullu",
+      "morph_seg": "mu-llu",
+      "n_morphemes": "2",
+      "gloss": "2SG.M-curassow",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0179",
+      "source": "mata_1748",
+      "word_norm": "kullu",
+      "morph_seg": "ku-llu",
+      "n_morphemes": "2",
+      "gloss": "1PL-curassow",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0180",
+      "source": "mata_1748",
+      "word_norm": "mulluha",
+      "morph_seg": "mu-llu-ha",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-curassow-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0181",
+      "source": "mata_1748",
+      "word_norm": "ullu",
+      "morph_seg": "u-llu",
+      "n_morphemes": "2",
+      "gloss": "3PL-curassow",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MC1790-0011",
+      "source": "martinez_companon_1790",
+      "word_norm": "apul",
+      "morph_seg": "a-pul",
+      "n_morphemes": "2",
+      "gloss": "1SG.son",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0230",
+      "source": "mata_1748",
+      "word_norm": "pul",
+      "morph_seg": "pul",
+      "n_morphemes": "1",
+      "gloss": "son",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0232",
+      "source": "mata_1748",
+      "word_norm": "mupul",
+      "morph_seg": "mu-pul",
+      "n_morphemes": "2",
+      "gloss": "2SG.M-son",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0234",
+      "source": "mata_1748",
+      "word_norm": "kupul",
+      "morph_seg": "ku-pul",
+      "n_morphemes": "2",
+      "gloss": "1PL-son",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0235",
+      "source": "mata_1748",
+      "word_norm": "mupulha",
+      "morph_seg": "mu-pul-ha",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-son-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0236",
+      "source": "mata_1748",
+      "word_norm": "chupul",
+      "morph_seg": "chu-pul",
+      "n_morphemes": "2",
+      "gloss": "3PL-son",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MC1790-0009",
+      "source": "martinez_companon_1790",
+      "word_norm": "apa",
+      "morph_seg": "a-pa",
+      "n_morphemes": "2",
+      "gloss": "1SG.father",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0216",
+      "source": "mata_1748",
+      "word_norm": "pa",
+      "morph_seg": "pa",
+      "n_morphemes": "1",
+      "gloss": "father",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0218",
+      "source": "mata_1748",
+      "word_norm": "mipa",
+      "morph_seg": "mi-pa",
+      "n_morphemes": "2",
+      "gloss": "2SG.M-father",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0220",
+      "source": "mata_1748",
+      "word_norm": "kipa",
+      "morph_seg": "ki-pa",
+      "n_morphemes": "2",
+      "gloss": "1PL-father",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0221",
+      "source": "mata_1748",
+      "word_norm": "mipaha",
+      "morph_seg": "mi-pa-ha",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-father-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0222",
+      "source": "mata_1748",
+      "word_norm": "chipa",
+      "morph_seg": "chi-pa",
+      "n_morphemes": "2",
+      "gloss": "3PL-father",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0071",
+      "source": "mata_1748",
+      "word_norm": "kulla",
+      "morph_seg": "kulla",
+      "n_morphemes": "1",
+      "gloss": "louse",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0072",
+      "source": "mata_1748",
+      "word_norm": "akulla",
+      "morph_seg": "a-kulla",
+      "n_morphemes": "2",
+      "gloss": "1SG-louse",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0073",
+      "source": "mata_1748",
+      "word_norm": "mukulla",
+      "morph_seg": "mu-kulla",
+      "n_morphemes": "2",
+      "gloss": "2SG.M-louse",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0075",
+      "source": "mata_1748",
+      "word_norm": "kukulla",
+      "morph_seg": "ku-kulla",
+      "n_morphemes": "2",
+      "gloss": "1PL-louse",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0076",
+      "source": "mata_1748",
+      "word_norm": "mukullaha",
+      "morph_seg": "mu-kulla-ha",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-louse-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0077",
+      "source": "mata_1748",
+      "word_norm": "chukulla",
+      "morph_seg": "chu-kulla",
+      "n_morphemes": "2",
+      "gloss": "3PL-louse",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0128",
+      "source": "mata_1748",
+      "word_norm": "shap",
+      "morph_seg": "shap",
+      "n_morphemes": "1",
+      "gloss": "armadillo.fish",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0129",
+      "source": "mata_1748",
+      "word_norm": "ashap",
+      "morph_seg": "a-shap",
+      "n_morphemes": "2",
+      "gloss": "1SG-armadillo.fish",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0130",
+      "source": "mata_1748",
+      "word_norm": "mishap",
+      "morph_seg": "mi-shap",
+      "n_morphemes": "2",
+      "gloss": "2SG.M-armadillo.fish",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0131",
+      "source": "mata_1748",
+      "word_norm": "kishap",
+      "morph_seg": "ki-shap",
+      "n_morphemes": "2",
+      "gloss": "1PL-armadillo.fish",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0132",
+      "source": "mata_1748",
+      "word_norm": "mishapha",
+      "morph_seg": "mi-shap-ha",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-armadillo.fish-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0133",
+      "source": "mata_1748",
+      "word_norm": "ishap",
+      "morph_seg": "i-shap",
+      "n_morphemes": "2",
+      "gloss": "3PL-armadillo.fish",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0189",
+      "source": "mata_1748",
+      "word_norm": "amkuplleu",
+      "morph_seg": "a-mkuplleu",
+      "n_morphemes": "2",
+      "gloss": "1SG-passionfruit",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0190",
+      "source": "mata_1748",
+      "word_norm": "mumkuplleu",
+      "morph_seg": "mu-mkuplleu",
+      "n_morphemes": "2",
+      "gloss": "2SG.M-passionfruit",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0192",
+      "source": "mata_1748",
+      "word_norm": "kumkuplleu",
+      "morph_seg": "ku-mkuplleu",
+      "n_morphemes": "2",
+      "gloss": "1PL-passionfruit",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0193",
+      "source": "mata_1748",
+      "word_norm": "mumkuplleuha",
+      "morph_seg": "mu-mkuplleu-ha",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-passionfruit-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0194",
+      "source": "mata_1748",
+      "word_norm": "chumkuplleu",
+      "morph_seg": "chu-mkuplleu",
+      "n_morphemes": "2",
+      "gloss": "3PL-passionfruit",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0487",
+      "source": "mata_1748",
+      "word_norm": "angiye",
+      "morph_seg": "a-ng-iye",
+      "n_morphemes": "3",
+      "gloss": "1SG-be.at-PLUP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0488",
+      "source": "mata_1748",
+      "word_norm": "mengiye",
+      "morph_seg": "me-ng-iye",
+      "n_morphemes": "3",
+      "gloss": "2SG-be.at-PLUP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0490",
+      "source": "mata_1748",
+      "word_norm": "kengiye",
+      "morph_seg": "ke-ng-iye",
+      "n_morphemes": "3",
+      "gloss": "1PL-be.at-PLUP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0374",
+      "source": "mata_1748",
+      "word_norm": "papayunun",
+      "morph_seg": "papayu-nun",
+      "n_morphemes": "2",
+      "gloss": "papaya-male",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0375",
+      "source": "mata_1748",
+      "word_norm": "papayuila",
+      "morph_seg": "papayu-ila",
+      "n_morphemes": "2",
+      "gloss": "papaya-female",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0282",
+      "source": "mata_1748",
+      "word_norm": "chihalol",
+      "morph_seg": "chiha-lol",
+      "n_morphemes": "2",
+      "gloss": "3PL-RECP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0328",
+      "source": "mata_1748",
+      "word_norm": "chihaloula",
+      "morph_seg": "chiha-loula",
+      "n_morphemes": "2",
+      "gloss": "3PL-GEN",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0517",
+      "source": "mata_1748",
+      "word_norm": "angech",
+      "morph_seg": "a-ng-ech",
+      "n_morphemes": "3",
+      "gloss": "1SG-be.at-SUBJ",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0519",
+      "source": "mata_1748",
+      "word_norm": "mengech",
+      "morph_seg": "me-ng-ech",
+      "n_morphemes": "3",
+      "gloss": "2SG-be.at-SUBJ",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0354",
+      "source": "mata_1748",
+      "word_norm": "minahanik",
+      "morph_seg": "minaha-nik",
+      "n_morphemes": "2",
+      "gloss": "2PL-COM",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0338",
+      "source": "mata_1748",
+      "word_norm": "angten",
+      "morph_seg": "a-ngten",
+      "n_morphemes": "2",
+      "gloss": "1SG-sustain",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MC1790-0002",
+      "source": "martinez_companon_1790",
+      "word_norm": "num",
+      "morph_seg": "num",
+      "n_morphemes": "1",
+      "gloss": "man",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-TESS1930-0032",
+      "source": "tessmann_1930",
+      "word_norm": "hipo",
+      "morph_seg": "hipo",
+      "n_morphemes": "1",
+      "gloss": "house (variant)",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MC1790-0037",
+      "source": "martinez_companon_1790",
+      "word_norm": "pullo",
+      "morph_seg": "pullo",
+      "n_morphemes": "1",
+      "gloss": "herb/grass",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0339",
+      "source": "mata_1748",
+      "word_norm": "apisoncho",
+      "morph_seg": "apisoncho",
+      "n_morphemes": "1",
+      "gloss": "toponym: Apizoncho",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0333",
+      "source": "mata_1748",
+      "word_norm": "patop",
+      "morph_seg": "patop",
+      "n_morphemes": "1",
+      "gloss": "straight/right",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MC1790-0021",
+      "source": "martinez_companon_1790",
+      "word_norm": "isiam",
+      "morph_seg": "isi-am",
+      "n_morphemes": "2",
+      "gloss": "pain",
+      "confidence": "medium"
+    },
+    {
+      "id": "CHT-MC1790-0033",
+      "source": "martinez_companon_1790",
+      "word_norm": "sangoch",
+      "morph_seg": "sangoch",
+      "n_morphemes": "1",
+      "gloss": "trunk",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-TESS1930-0010",
+      "source": "tessmann_1930",
+      "word_norm": "mushapo",
+      "morph_seg": "mushapo",
+      "n_morphemes": "1",
+      "gloss": "sun",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0205",
+      "source": "mata_1748",
+      "word_norm": "muyup",
+      "morph_seg": "m-uyup",
+      "n_morphemes": "2",
+      "gloss": "3SG-bridge",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MC1790-0016",
+      "source": "martinez_companon_1790",
+      "word_norm": "nig",
+      "morph_seg": "nig",
+      "n_morphemes": "1",
+      "gloss": "drink",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0046",
+      "source": "mata_1748",
+      "word_norm": "ngach",
+      "morph_seg": "ng-ach",
+      "n_morphemes": "2",
+      "gloss": "3SG-maize",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MC1790-0025",
+      "source": "martinez_companon_1790",
+      "word_norm": "pel",
+      "morph_seg": "pel",
+      "n_morphemes": "1",
+      "gloss": "moon",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MC1790-0004",
+      "source": "martinez_companon_1790",
+      "word_norm": "nall",
+      "morph_seg": "nall",
+      "n_morphemes": "1",
+      "gloss": "soul",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0053",
+      "source": "mata_1748",
+      "word_norm": "ngolol",
+      "morph_seg": "ng-olol",
+      "n_morphemes": "2",
+      "gloss": "3SG-almond",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0266",
+      "source": "mata_1748",
+      "word_norm": "ngip",
+      "morph_seg": "ngip",
+      "n_morphemes": "1",
+      "gloss": "dry.thing",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-TESS1930-0012",
+      "source": "tessmann_1930",
+      "word_norm": "peiy",
+      "morph_seg": "peiy",
+      "n_morphemes": "1",
+      "gloss": "earth/soil",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-TESS1930-0006",
+      "source": "tessmann_1930",
+      "word_norm": "muchiche",
+      "morph_seg": "mu-chiche",
+      "n_morphemes": "2",
+      "gloss": "2SG.head",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-TESS1930-0019",
+      "source": "tessmann_1930",
+      "word_norm": "atellwa",
+      "morph_seg": "atellwa",
+      "n_morphemes": "1",
+      "gloss": "hen/chicken (Quechua loan)",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0485",
+      "source": "mata_1748",
+      "word_norm": "mengiha",
+      "morph_seg": "me-ng-iha",
+      "n_morphemes": "3",
+      "gloss": "2PL-be.at-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-TESS1930-0021",
+      "source": "tessmann_1930",
+      "word_norm": "hou",
+      "morph_seg": "hou",
+      "n_morphemes": "1",
+      "gloss": "jaguar",
+      "confidence": "high"
+    }
+  ],
+  "test_words": [
+    {
+      "id": "CHT-MATA1748-0544",
+      "source": "mata_1748",
+      "word_norm": "atonlian",
+      "morph_seg": "a-tonli-an",
+      "n_morphemes": "3",
+      "gloss": "1SG-sit-PRS",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0545",
+      "source": "mata_1748",
+      "word_norm": "mitonlian",
+      "morph_seg": "mi-tonli-an",
+      "n_morphemes": "3",
+      "gloss": "2SG-sit-PRS",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0546",
+      "source": "mata_1748",
+      "word_norm": "tonlian",
+      "morph_seg": "tonli-an",
+      "n_morphemes": "2",
+      "gloss": "3SG.sit-PRS",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0547",
+      "source": "mata_1748",
+      "word_norm": "kitonlian",
+      "morph_seg": "ki-tonli-an",
+      "n_morphemes": "3",
+      "gloss": "1PL-sit-PRS",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0548",
+      "source": "mata_1748",
+      "word_norm": "mitonliihan",
+      "morph_seg": "mi-tonli-ihan",
+      "n_morphemes": "3",
+      "gloss": "2PL-sit-PL-PRS",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0549",
+      "source": "mata_1748",
+      "word_norm": "itonlian",
+      "morph_seg": "i-tonli-an",
+      "n_morphemes": "3",
+      "gloss": "3PL-sit-PRS",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0550",
+      "source": "mata_1748",
+      "word_norm": "atonlii",
+      "morph_seg": "a-tonli-i",
+      "n_morphemes": "3",
+      "gloss": "1SG-sit-PST",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0551",
+      "source": "mata_1748",
+      "word_norm": "atonlien",
+      "morph_seg": "a-tonli-en",
+      "n_morphemes": "3",
+      "gloss": "1SG-sit-PST",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0552",
+      "source": "mata_1748",
+      "word_norm": "atonliiye",
+      "morph_seg": "a-tonli-iye",
+      "n_morphemes": "3",
+      "gloss": "1SG-sit-PLUP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0553",
+      "source": "mata_1748",
+      "word_norm": "atonlektan",
+      "morph_seg": "a-tonlek-tan",
+      "n_morphemes": "3",
+      "gloss": "1SG-sit-FUT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0554",
+      "source": "mata_1748",
+      "word_norm": "tonlek",
+      "morph_seg": "tonlek",
+      "n_morphemes": "1",
+      "gloss": "2SG.sit-IMP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0555",
+      "source": "mata_1748",
+      "word_norm": "mitonlekki",
+      "morph_seg": "mi-tonlek-ki",
+      "n_morphemes": "3",
+      "gloss": "2SG-sit-IMP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0556",
+      "source": "mata_1748",
+      "word_norm": "atonlengoke",
+      "morph_seg": "a-tonleng-oke",
+      "n_morphemes": "3",
+      "gloss": "1SG-sit-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0557",
+      "source": "mata_1748",
+      "word_norm": "atonlekteke",
+      "morph_seg": "a-tonlek-teke",
+      "n_morphemes": "3",
+      "gloss": "1SG-sit-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0558",
+      "source": "mata_1748",
+      "word_norm": "atonlech",
+      "morph_seg": "a-tonl-ech",
+      "n_morphemes": "3",
+      "gloss": "1SG-sit-SUBJ",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0559",
+      "source": "mata_1748",
+      "word_norm": "atonlektech",
+      "morph_seg": "a-tonlek-tech",
+      "n_morphemes": "3",
+      "gloss": "1SG-sit-SUBJ",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0560",
+      "source": "mata_1748",
+      "word_norm": "atonlekte",
+      "morph_seg": "a-tonlek-te",
+      "n_morphemes": "3",
+      "gloss": "1SG-sit-INF",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0561",
+      "source": "mata_1748",
+      "word_norm": "mitonlekte",
+      "morph_seg": "mi-tonlek-te",
+      "n_morphemes": "3",
+      "gloss": "2SG-sit-INF",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0562",
+      "source": "mata_1748",
+      "word_norm": "atonlelamhe",
+      "morph_seg": "a-tonle-lamhe",
+      "n_morphemes": "3",
+      "gloss": "1SG-sit-PURP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0563",
+      "source": "mata_1748",
+      "word_norm": "atonlektehe",
+      "morph_seg": "a-tonlek-tehe",
+      "n_morphemes": "3",
+      "gloss": "1SG-sit-PURP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0564",
+      "source": "mata_1748",
+      "word_norm": "tonlenap",
+      "morph_seg": "tonl-enap",
+      "n_morphemes": "2",
+      "gloss": "sit-PTCP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0523",
+      "source": "mata_1748",
+      "word_norm": "atonchen",
+      "morph_seg": "a-tonch-en",
+      "n_morphemes": "3",
+      "gloss": "1SG-wander-PRS",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0524",
+      "source": "mata_1748",
+      "word_norm": "mitonchen",
+      "morph_seg": "mi-tonch-en",
+      "n_morphemes": "3",
+      "gloss": "2SG-wander-PRS",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0525",
+      "source": "mata_1748",
+      "word_norm": "tonchen",
+      "morph_seg": "tonch-en",
+      "n_morphemes": "2",
+      "gloss": "3SG.wander-PRS",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0526",
+      "source": "mata_1748",
+      "word_norm": "kitonchen",
+      "morph_seg": "ki-tonch-en",
+      "n_morphemes": "3",
+      "gloss": "1PL-wander-PRS",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0528",
+      "source": "mata_1748",
+      "word_norm": "itonchen",
+      "morph_seg": "i-tonch-en",
+      "n_morphemes": "3",
+      "gloss": "3PL-wander-PRS",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0529",
+      "source": "mata_1748",
+      "word_norm": "atonchei",
+      "morph_seg": "a-tonch-ei",
+      "n_morphemes": "3",
+      "gloss": "1SG-wander-PST",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0531",
+      "source": "mata_1748",
+      "word_norm": "atonchestan",
+      "morph_seg": "a-tonch-estan",
+      "n_morphemes": "3",
+      "gloss": "1SG-wander-FUT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0532",
+      "source": "mata_1748",
+      "word_norm": "mitonchestan",
+      "morph_seg": "mi-tonch-estan",
+      "n_morphemes": "3",
+      "gloss": "2SG-wander-FUT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0533",
+      "source": "mata_1748",
+      "word_norm": "tonchestan",
+      "morph_seg": "tonch-estan",
+      "n_morphemes": "2",
+      "gloss": "3SG.wander-FUT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0534",
+      "source": "mata_1748",
+      "word_norm": "kitonchestan",
+      "morph_seg": "ki-tonch-estan",
+      "n_morphemes": "3",
+      "gloss": "1PL-wander-FUT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0535",
+      "source": "mata_1748",
+      "word_norm": "itonchestan",
+      "morph_seg": "i-tonch-estan",
+      "n_morphemes": "3",
+      "gloss": "3PL-wander-FUT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0536",
+      "source": "mata_1748",
+      "word_norm": "tonches",
+      "morph_seg": "tonch-es",
+      "n_morphemes": "2",
+      "gloss": "2SG.wander-IMP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0537",
+      "source": "mata_1748",
+      "word_norm": "mitonchesi",
+      "morph_seg": "mi-tonch-esi",
+      "n_morphemes": "3",
+      "gloss": "2SG-wander-IMP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0538",
+      "source": "mata_1748",
+      "word_norm": "atonchesoke",
+      "morph_seg": "a-tonch-esoke",
+      "n_morphemes": "3",
+      "gloss": "1SG-wander-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0539",
+      "source": "mata_1748",
+      "word_norm": "tonchesteke",
+      "morph_seg": "tonch-esteke",
+      "n_morphemes": "2",
+      "gloss": "3SG.wander-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0540",
+      "source": "mata_1748",
+      "word_norm": "atoncheshu",
+      "morph_seg": "a-tonch-eshu",
+      "n_morphemes": "3",
+      "gloss": "1SG-wander-SUBJ",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0541",
+      "source": "mata_1748",
+      "word_norm": "atonchestech",
+      "morph_seg": "a-tonch-estech",
+      "n_morphemes": "3",
+      "gloss": "1SG-wander-SUBJ",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0542",
+      "source": "mata_1748",
+      "word_norm": "atoncheste",
+      "morph_seg": "a-tonch-este",
+      "n_morphemes": "3",
+      "gloss": "1SG-wander-INF",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0543",
+      "source": "mata_1748",
+      "word_norm": "atoncheslamhe",
+      "morph_seg": "a-tonch-eslamhe",
+      "n_morphemes": "3",
+      "gloss": "1SG-wander-PURP",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0001",
+      "source": "mata_1748",
+      "word_norm": "atallpa",
+      "morph_seg": "atallpa",
+      "n_morphemes": "1",
+      "gloss": "hen",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0002",
+      "source": "mata_1748",
+      "word_norm": "anatallpa",
+      "morph_seg": "a-n-atallpa",
+      "n_morphemes": "3",
+      "gloss": "1SG-EP-hen",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0003",
+      "source": "mata_1748",
+      "word_norm": "minatallpa",
+      "morph_seg": "mi-n-atallpa",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-EP-hen",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0004",
+      "source": "mata_1748",
+      "word_norm": "natallpa",
+      "morph_seg": "n-atallpa",
+      "n_morphemes": "2",
+      "gloss": "3SG.EP-hen",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0005",
+      "source": "mata_1748",
+      "word_norm": "kinatallpa",
+      "morph_seg": "ki-n-atallpa",
+      "n_morphemes": "3",
+      "gloss": "1PL-EP-hen",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0006",
+      "source": "mata_1748",
+      "word_norm": "minatallpaha",
+      "morph_seg": "mi-n-atallpa-ha",
+      "n_morphemes": "4",
+      "gloss": "2SG.M-EP-hen-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0007",
+      "source": "mata_1748",
+      "word_norm": "inatallpa",
+      "morph_seg": "i-n-atallpa",
+      "n_morphemes": "3",
+      "gloss": "3PL-EP-hen",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0015",
+      "source": "mata_1748",
+      "word_norm": "ip",
+      "morph_seg": "ip",
+      "n_morphemes": "1",
+      "gloss": "edible.root",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0016",
+      "source": "mata_1748",
+      "word_norm": "anip",
+      "morph_seg": "a-n-ip",
+      "n_morphemes": "3",
+      "gloss": "1SG-EP-edible.root",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0017",
+      "source": "mata_1748",
+      "word_norm": "minip",
+      "morph_seg": "mi-n-ip",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-EP-edible.root",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0018",
+      "source": "mata_1748",
+      "word_norm": "nip",
+      "morph_seg": "n-ip",
+      "n_morphemes": "2",
+      "gloss": "3SG.EP-edible.root",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0019",
+      "source": "mata_1748",
+      "word_norm": "kinip",
+      "morph_seg": "ki-n-ip",
+      "n_morphemes": "3",
+      "gloss": "1PL-EP-edible.root",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0020",
+      "source": "mata_1748",
+      "word_norm": "minipha",
+      "morph_seg": "mi-n-ip-ha",
+      "n_morphemes": "4",
+      "gloss": "2SG.M-EP-edible.root-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0021",
+      "source": "mata_1748",
+      "word_norm": "inip",
+      "morph_seg": "i-n-ip",
+      "n_morphemes": "3",
+      "gloss": "3PL-EP-edible.root",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0245",
+      "source": "mata_1748",
+      "word_norm": "atsoch",
+      "morph_seg": "a-tsoch",
+      "n_morphemes": "2",
+      "gloss": "1SG-guinea.pig",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0246",
+      "source": "mata_1748",
+      "word_norm": "mitsoch",
+      "morph_seg": "mi-tsoch",
+      "n_morphemes": "2",
+      "gloss": "2SG.M-guinea.pig",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0247",
+      "source": "mata_1748",
+      "word_norm": "tsoch",
+      "morph_seg": "tsoch",
+      "n_morphemes": "1",
+      "gloss": "3SG.guinea.pig",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0248",
+      "source": "mata_1748",
+      "word_norm": "kitsoch",
+      "morph_seg": "ki-tsoch",
+      "n_morphemes": "2",
+      "gloss": "1PL-guinea.pig",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0249",
+      "source": "mata_1748",
+      "word_norm": "mitsochha",
+      "morph_seg": "mi-tsoch-ha",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-guinea.pig-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0250",
+      "source": "mata_1748",
+      "word_norm": "itsoch",
+      "morph_seg": "i-tsoch",
+      "n_morphemes": "2",
+      "gloss": "3PL-guinea.pig",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0152",
+      "source": "mata_1748",
+      "word_norm": "tamshe",
+      "morph_seg": "tamshe",
+      "n_morphemes": "1",
+      "gloss": "grinding.board",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0153",
+      "source": "mata_1748",
+      "word_norm": "atamshe",
+      "morph_seg": "a-tamshe",
+      "n_morphemes": "2",
+      "gloss": "1SG-grinding.board",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0154",
+      "source": "mata_1748",
+      "word_norm": "mitamshe",
+      "morph_seg": "mi-tamshe",
+      "n_morphemes": "2",
+      "gloss": "2SG.M-grinding.board",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0155",
+      "source": "mata_1748",
+      "word_norm": "kitamshe",
+      "morph_seg": "ki-tamshe",
+      "n_morphemes": "2",
+      "gloss": "1PL-grinding.board",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0156",
+      "source": "mata_1748",
+      "word_norm": "mitamsheha",
+      "morph_seg": "mi-tamshe-ha",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-grinding.board-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0157",
+      "source": "mata_1748",
+      "word_norm": "itamshe",
+      "morph_seg": "i-tamshe",
+      "n_morphemes": "2",
+      "gloss": "3PL-grinding.board",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0158",
+      "source": "mata_1748",
+      "word_norm": "llep",
+      "morph_seg": "llep",
+      "n_morphemes": "1",
+      "gloss": "lamp",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0159",
+      "source": "mata_1748",
+      "word_norm": "allep",
+      "morph_seg": "a-llep",
+      "n_morphemes": "2",
+      "gloss": "1SG-lamp",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0160",
+      "source": "mata_1748",
+      "word_norm": "mellep",
+      "morph_seg": "me-llep",
+      "n_morphemes": "2",
+      "gloss": "2SG.M-lamp",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0161",
+      "source": "mata_1748",
+      "word_norm": "kellep",
+      "morph_seg": "ke-llep",
+      "n_morphemes": "2",
+      "gloss": "1PL-lamp",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0162",
+      "source": "mata_1748",
+      "word_norm": "mellepha",
+      "morph_seg": "me-llep-ha",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-lamp-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0163",
+      "source": "mata_1748",
+      "word_norm": "ellep",
+      "morph_seg": "e-llep",
+      "n_morphemes": "2",
+      "gloss": "3PL-lamp",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0043",
+      "source": "mata_1748",
+      "word_norm": "kach",
+      "morph_seg": "kach",
+      "n_morphemes": "1",
+      "gloss": "maize",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0044",
+      "source": "mata_1748",
+      "word_norm": "akach",
+      "morph_seg": "a-kach",
+      "n_morphemes": "2",
+      "gloss": "1SG-maize",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0045",
+      "source": "mata_1748",
+      "word_norm": "mikach",
+      "morph_seg": "mi-kach",
+      "n_morphemes": "2",
+      "gloss": "2SG.M-maize",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0047",
+      "source": "mata_1748",
+      "word_norm": "kikach",
+      "morph_seg": "ki-kach",
+      "n_morphemes": "2",
+      "gloss": "1PL-maize",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0048",
+      "source": "mata_1748",
+      "word_norm": "mikachha",
+      "morph_seg": "mi-kach-ha",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-maize-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0049",
+      "source": "mata_1748",
+      "word_norm": "chikach",
+      "morph_seg": "chi-kach",
+      "n_morphemes": "2",
+      "gloss": "3PL-maize",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0134",
+      "source": "mata_1748",
+      "word_norm": "sup",
+      "morph_seg": "sup",
+      "n_morphemes": "1",
+      "gloss": "deer",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0135",
+      "source": "mata_1748",
+      "word_norm": "asup",
+      "morph_seg": "a-sup",
+      "n_morphemes": "2",
+      "gloss": "1SG-deer",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0136",
+      "source": "mata_1748",
+      "word_norm": "musup",
+      "morph_seg": "mu-sup",
+      "n_morphemes": "2",
+      "gloss": "2SG.M-deer",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0137",
+      "source": "mata_1748",
+      "word_norm": "kusup",
+      "morph_seg": "ku-sup",
+      "n_morphemes": "2",
+      "gloss": "1PL-deer",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0138",
+      "source": "mata_1748",
+      "word_norm": "musupha",
+      "morph_seg": "mu-sup-ha",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-deer-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0139",
+      "source": "mata_1748",
+      "word_norm": "usup",
+      "morph_seg": "u-sup",
+      "n_morphemes": "2",
+      "gloss": "3PL-deer",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0238",
+      "source": "mata_1748",
+      "word_norm": "atsap",
+      "morph_seg": "a-tsap",
+      "n_morphemes": "2",
+      "gloss": "1SG-mammal",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0239",
+      "source": "mata_1748",
+      "word_norm": "mitsap",
+      "morph_seg": "mi-tsap",
+      "n_morphemes": "2",
+      "gloss": "2SG.M-mammal",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0240",
+      "source": "mata_1748",
+      "word_norm": "tsap",
+      "morph_seg": "tsap",
+      "n_morphemes": "1",
+      "gloss": "3SG.mammal",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0241",
+      "source": "mata_1748",
+      "word_norm": "kitsap",
+      "morph_seg": "ki-tsap",
+      "n_morphemes": "2",
+      "gloss": "1PL-mammal",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0242",
+      "source": "mata_1748",
+      "word_norm": "mitsapha",
+      "morph_seg": "mi-tsap-ha",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-mammal-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0243",
+      "source": "mata_1748",
+      "word_norm": "itsap",
+      "morph_seg": "i-tsap",
+      "n_morphemes": "2",
+      "gloss": "3PL-mammal",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0203",
+      "source": "mata_1748",
+      "word_norm": "amyup",
+      "morph_seg": "a-myup",
+      "n_morphemes": "2",
+      "gloss": "1SG-bridge",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0204",
+      "source": "mata_1748",
+      "word_norm": "mumyup",
+      "morph_seg": "mu-myup",
+      "n_morphemes": "2",
+      "gloss": "2SG.M-bridge",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0206",
+      "source": "mata_1748",
+      "word_norm": "kumyup",
+      "morph_seg": "ku-myup",
+      "n_morphemes": "2",
+      "gloss": "1PL-bridge",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0207",
+      "source": "mata_1748",
+      "word_norm": "mumyupha",
+      "morph_seg": "mu-myup-ha",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-bridge-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0208",
+      "source": "mata_1748",
+      "word_norm": "chumyup",
+      "morph_seg": "chu-myup",
+      "n_morphemes": "2",
+      "gloss": "3PL-bridge",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0117",
+      "source": "mata_1748",
+      "word_norm": "anllo",
+      "morph_seg": "a-nllo",
+      "n_morphemes": "2",
+      "gloss": "1SG-disciple",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0118",
+      "source": "mata_1748",
+      "word_norm": "minllo",
+      "morph_seg": "mi-nllo",
+      "n_morphemes": "2",
+      "gloss": "2SG.M-disciple",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0119",
+      "source": "mata_1748",
+      "word_norm": "kinllo",
+      "morph_seg": "ki-nllo",
+      "n_morphemes": "2",
+      "gloss": "1PL-disciple",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0120",
+      "source": "mata_1748",
+      "word_norm": "minlloha",
+      "morph_seg": "mi-nllo-ha",
+      "n_morphemes": "3",
+      "gloss": "2SG.M-disciple-PL",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0116",
+      "source": "mata_1748",
+      "word_norm": "ñallo",
+      "morph_seg": "ñallo",
+      "n_morphemes": "1",
+      "gloss": "disciple",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0121",
+      "source": "mata_1748",
+      "word_norm": "iñallo",
+      "morph_seg": "i-ñallo",
+      "n_morphemes": "2",
+      "gloss": "3PL-disciple",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0384",
+      "source": "mata_1748",
+      "word_norm": "asinahhoke",
+      "morph_seg": "a-sinah-hoke",
+      "n_morphemes": "3",
+      "gloss": "1SG-hear-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0385",
+      "source": "mata_1748",
+      "word_norm": "asinahteke",
+      "morph_seg": "a-sinah-teke",
+      "n_morphemes": "3",
+      "gloss": "1SG-hear-OPT",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0353",
+      "source": "mata_1748",
+      "word_norm": "kinek",
+      "morph_seg": "ki-nek",
+      "n_morphemes": "2",
+      "gloss": "1PL-COM",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0356",
+      "source": "mata_1748",
+      "word_norm": "inek",
+      "morph_seg": "i-nek",
+      "n_morphemes": "2",
+      "gloss": "3PL-COM",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0039",
+      "source": "mata_1748",
+      "word_norm": "ngama",
+      "morph_seg": "ng-ama",
+      "n_morphemes": "2",
+      "gloss": "3SG-illness",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0258",
+      "source": "mata_1748",
+      "word_norm": "yusham",
+      "morph_seg": "yusham",
+      "n_morphemes": "1",
+      "gloss": "land.armadillo",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0237",
+      "source": "mata_1748",
+      "word_norm": "yap",
+      "morph_seg": "yap",
+      "n_morphemes": "1",
+      "gloss": "mammal",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0331",
+      "source": "mata_1748",
+      "word_norm": "malla",
+      "morph_seg": "malla",
+      "n_morphemes": "1",
+      "gloss": "raw.thing",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-TESS1930-0022",
+      "source": "tessmann_1930",
+      "word_norm": "sash",
+      "morph_seg": "sash",
+      "n_morphemes": "1",
+      "gloss": "tapir",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MC1790-0043",
+      "source": "martinez_companon_1790",
+      "word_norm": "asua",
+      "morph_seg": "asua",
+      "n_morphemes": "1",
+      "gloss": "fish",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0202",
+      "source": "mata_1748",
+      "word_norm": "puyup",
+      "morph_seg": "puyup",
+      "n_morphemes": "1",
+      "gloss": "bridge",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-TESS1930-0004",
+      "source": "tessmann_1930",
+      "word_norm": "kiñelshe",
+      "morph_seg": "ki-ñelshe",
+      "n_morphemes": "2",
+      "gloss": "1PL.eye",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MC1790-0018",
+      "source": "martinez_companon_1790",
+      "word_norm": "yoyam",
+      "morph_seg": "yoy-am",
+      "n_morphemes": "2",
+      "gloss": "cry/weep",
+      "confidence": "medium"
+    },
+    {
+      "id": "CHT-MATA1748-0074",
+      "source": "mata_1748",
+      "word_norm": "ngulla",
+      "morph_seg": "ng-ulla",
+      "n_morphemes": "2",
+      "gloss": "3SG-louse",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0219",
+      "source": "mata_1748",
+      "word_norm": "nguch",
+      "morph_seg": "nguch",
+      "n_morphemes": "1",
+      "gloss": "3SG.father",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0209",
+      "source": "mata_1748",
+      "word_norm": "pana",
+      "morph_seg": "pana",
+      "n_morphemes": "1",
+      "gloss": "road",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0325",
+      "source": "mata_1748",
+      "word_norm": "sailou",
+      "morph_seg": "sai-lou",
+      "n_morphemes": "2",
+      "gloss": "3SG-GEN",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MC1790-0035",
+      "source": "martinez_companon_1790",
+      "word_norm": "ñuñap",
+      "morph_seg": "ñuñap",
+      "n_morphemes": "1",
+      "gloss": "flower",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-TESS1930-0017",
+      "source": "tessmann_1930",
+      "word_norm": "luno",
+      "morph_seg": "luno",
+      "n_morphemes": "1",
+      "gloss": "man",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MC1790-0031",
+      "source": "martinez_companon_1790",
+      "word_norm": "animal",
+      "morph_seg": "animal",
+      "n_morphemes": "1",
+      "gloss": "animal (Spanish loan)",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MC1790-0034",
+      "source": "martinez_companon_1790",
+      "word_norm": "puchup",
+      "morph_seg": "puchup",
+      "n_morphemes": "1",
+      "gloss": "branch",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-TESS1930-0023",
+      "source": "tessmann_1930",
+      "word_norm": "mesh",
+      "morph_seg": "mesh",
+      "n_morphemes": "1",
+      "gloss": "stick/wood",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0289",
+      "source": "mata_1748",
+      "word_norm": "illapei",
+      "morph_seg": "illa-pei",
+      "n_morphemes": "2",
+      "gloss": "woman-VOC.F",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0340",
+      "source": "mata_1748",
+      "word_norm": "shuñante",
+      "morph_seg": "shuñan-te",
+      "n_morphemes": "2",
+      "gloss": "toponym: Xuñante",
+      "confidence": "high"
+    },
+    {
+      "id": "CHT-MATA1748-0346",
+      "source": "mata_1748",
+      "word_norm": "itsiuat",
+      "morph_seg": "itsiuat",
+      "n_morphemes": "1",
+      "gloss": "toponym: Ytziuat",
+      "confidence": "medium"
+    },
+    {
+      "id": "CHT-MC1790-0029",
+      "source": "martinez_companon_1790",
+      "word_norm": "sukill",
+      "morph_seg": "sukill",
+      "n_morphemes": "1",
+      "gloss": "bird",
+      "confidence": "high"
+    }
+  ],
+  "train_size": 511,
+  "test_size": 127
+}

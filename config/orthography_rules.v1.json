@@ -1,0 +1,64 @@
+{
+  "version": "1.0.0",
+  "release_date": "2026-12-03",
+  "description": "Versioned deterministic orthography normalization rules for historical Cholón / Seeptsá (ISO 639-3: cht) sources. Preserves raw diplomatic text separately and maps colonial Spanish and 20th-century German phonetic spellings into a unified phonemic-practical orthography informed by Pedro de la Mata (1748, Book I §1 & Book V §2–§4) and Alexander-Bakkerus (2005).",
+  "target_inventory": {
+    "vowels": ["a", "e", "i", "o", "u"],
+    "consonants": ["p", "t", "k", "ts", "ch", "s", "sh", "h", "m", "n", "ñ", "ng", "l", "ll", "w", "y"],
+    "notes": "Cholón lacks voiced stops /b, d, g/, /f/, and /r/ in native vocabulary (Mata 1748, p. 1). Colonial 'c'/'qu' -> 'k'; 'gu'/'hu' before vowel -> 'w'; 'x'/'š' -> 'sh'; 'chz'/'tz'/'ts'/'z' -> 'ts'; 'ñg'/'ng' -> 'ng' (/ŋ/); 'y' (vocalic) -> 'i' where word-initial before consonant or word-final after consonant; diacritics (macrons, circumflexes, grave/acute stress marks) are stripped in normalized form because stress is predictable/final (Mata 1748, p. 247)."
+  },
+  "global_pre_rules": [
+    {"id": "G01", "pattern": "\\u00a0", "replacement": " ", "note": "Normalize non-breaking spaces"},
+    {"id": "G02", "pattern": "=", "replacement": "", "note": "Remove colonial line-break / compound equals sign (e.g. acho=ques, yo=yam, quôt=ysoquôt)"},
+    {"id": "G03", "pattern": "^\\(([^)]+)\\)$", "replacement": "\\1", "note": "Strip loanword parentheses in normalized form while preserving them in cholon_raw"}
+  ],
+  "source_rules": {
+    "mata_1748": [
+      {"id": "M01", "pattern": "chz", "replacement": "ts", "note": "Colonial superscript/digraph ch^z (alveolar affricate /ts/)"},
+      {"id": "M02", "pattern": "tz", "replacement": "ts", "note": "Colonial tz -> ts (/ts/)"},
+      {"id": "M03", "pattern": "thz", "replacement": "ts", "note": "Colonial th^z -> ts (/ts/)"},
+      {"id": "M04", "pattern": "ñg", "replacement": "ng", "note": "Velar nasal /ŋ/ written ñg or ng with tilde"},
+      {"id": "M05", "pattern": "ngu(?=[ei])", "replacement": "ng", "note": "Velar nasal + front vowel (e.g. nguech -> ngech, nguill -> ngill) per Mata p. 10 & p. 247"},
+      {"id": "M06", "pattern": "qu(?=[ei])", "replacement": "k", "note": "Spanish qu before e/i -> k (/k/)"},
+      {"id": "M07", "pattern": "c(?=[aou]|$|[^ehi])", "replacement": "k", "note": "Spanish c before a/o/u/consonant/word-end -> k (/k/), preserving ch"},
+      {"id": "M08", "pattern": "c(?=[ei])", "replacement": "s", "note": "Spanish soft c before e/i -> s (/s/)"},
+      {"id": "M09", "pattern": "z", "replacement": "s", "note": "Colonial z -> s (sibilant)"},
+      {"id": "M10", "pattern": "x", "replacement": "sh", "note": "Colonial x -> sh (/ʃ/, e.g. xap -> shap, quexum -> keshum)"},
+      {"id": "M11", "pattern": "j", "replacement": "h", "note": "Colonial j -> h (/h/, Mata p. 1: 'La H a veces como J'; e.g. micachja ~ micachha -> mikachha)"},
+      {"id": "M12", "pattern": "(?<!c)hu(?=[aeiou])", "replacement": "w", "note": "Colonial hu + vowel -> w (/w/), excluding digraph ch+u (e.g. cochue -> kochue)"},
+      {"id": "M13", "pattern": "\\by(?=[bcdfghklmnpqrstvwxzñ])", "replacement": "i", "note": "Word-initial vocalic y before consonant -> i (e.g. yton -> iton, ychip -> ichip, yllapey -> illapey)"},
+      {"id": "M14", "pattern": "([a-zñ])y\\b", "replacement": "\\1i", "note": "Post-vocalic/final y -> i in diphthongs (e.g. nuney -> nunei)"},
+      {"id": "M15", "pattern": "v(?=[aeiou])", "replacement": "w", "note": "Colonial v (e.g. va) -> w (/w/)"}
+    ],
+    "martinez_companon_1790": [
+      {"id": "MC01", "pattern": "ñg", "replacement": "ng", "note": "Velar nasal /ŋ/ (e.g. mees=ñgup -> mesngup)"},
+      {"id": "MC02", "pattern": "qu(?=[eiéèêēíìîī])", "replacement": "k", "note": "Spanish qu before e/i -> k (e.g. que=nac -> kenak, queniya -> keniya)"},
+      {"id": "MC03", "pattern": "qu(?=[oauôóòōáàâāúùûū])", "replacement": "k", "note": "Colonial qu before o/a/u (e.g. quôt -> kot)"},
+      {"id": "MC04", "pattern": "cc", "replacement": "k", "note": "Geminate cc -> k (e.g. zuccill -> sukill)"},
+      {"id": "MC05", "pattern": "c(?=[aou]|$|[^ehi])", "replacement": "k", "note": "Spanish hard c -> k (preserving ch)"},
+      {"id": "MC06", "pattern": "c(?=[ei])", "replacement": "s", "note": "Spanish soft c before e/i -> s (e.g. cenia -> senia)"},
+      {"id": "MC07", "pattern": "pp", "replacement": "p", "note": "Geminate pp -> p (e.g. appa -> apa, appan -> apan)"},
+      {"id": "MC08", "pattern": "ee", "replacement": "e", "note": "Doubled ee -> e (e.g. peel -> pel, mees -> mes)"},
+      {"id": "MC09", "pattern": "z", "replacement": "s", "note": "Colonial z -> s (e.g. azot -> asot, zuccill -> sukill)"},
+      {"id": "MC10", "pattern": "v(?=[aeiou])", "replacement": "w", "note": "Colonial v -> w (e.g. vêt -> wet)"},
+      {"id": "MC11", "pattern": "\\by(?=[bcdfghklmnpqrstvwxzñ])", "replacement": "i", "note": "Word-initial vocalic y before consonant -> i (e.g. yla -> ila, ysiam -> isiam, ygiocsimam -> igioksimam)"}
+    ],
+    "tessmann_1930": [
+      {"id": "T01", "pattern": "č", "replacement": "ch", "note": "German/Slavic č -> ch (/tʃ/, e.g. mučičé -> muchiche, čaplíóng -> chapliong)"},
+      {"id": "T02", "pattern": "š", "replacement": "sh", "note": "German/Slavic š -> sh (/ʃ/, e.g. mušāpo -> mushapo, kaš -> kash, meš -> mesh)"},
+      {"id": "T03", "pattern": "ž", "replacement": "sh", "note": "Voiced postalveolar ž -> sh (allophonic voicing after nasal, e.g. kimonžéi -> kimonshei)"},
+      {"id": "T04", "pattern": "lj", "replacement": "ll", "note": "Palatal lateral lj -> ll (/ʎ/, e.g. aljgó -> allgo, ljagaulj -> llagaull, ateljwá -> atellwa)"},
+      {"id": "T05", "pattern": "nj", "replacement": "ñ", "note": "Palatal nasal nj -> ñ (/ɲ/, e.g. kinjelšé -> kiñelshe)"},
+      {"id": "T06", "pattern": "j", "replacement": "y", "note": "German palatal glide j -> y (/j/, e.g. pēij -> peiy)"},
+      {"id": "T07", "pattern": "ee", "replacement": "e", "note": "Doubled ee -> e (e.g. seeptsá -> septsa)"}
+    ]
+  },
+  "global_post_rules": [
+    {"id": "P01", "pattern": "[áàâā]", "replacement": "a", "note": "Strip vowel diacritics (predictable stress)"},
+    {"id": "P02", "pattern": "[éèêē]", "replacement": "e", "note": "Strip vowel diacritics"},
+    {"id": "P03", "pattern": "[íìîī]", "replacement": "i", "note": "Strip vowel diacritics"},
+    {"id": "P04", "pattern": "[óòôō]", "replacement": "o", "note": "Strip vowel diacritics"},
+    {"id": "P05", "pattern": "[úùûū]", "replacement": "u", "note": "Strip vowel diacritics"},
+    {"id": "P06", "pattern": "\\s+", "replacement": " ", "note": "Collapse repeated whitespace"}
+  ]
+}

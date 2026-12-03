@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "Cholón / Seeptsá NLP Legacy (cht / chol1284): Traceable Historical Database, Versioned Orthography, Gold Morphological Segmentation, and Non-Circular OOD Tokenization Baselines"
+message: "If you use this corpus, orthography rules, gold morphological segmentations, or evaluation code, please cite it as below."
+type: dataset
+authors:
+  - family-names: Contreras
+    given-names: Maria
+    orcid: "https://orcid.org/0009-0003-0749-4971"
+    affiliation: "Disentangle Lab"
+version: 0.3.0
+date-released: 2026-12-03
+license: CC-BY-4.0
+repository-code: "https://github.com/Disentangle-Lab/cholon-nlp-legacy"
+url: "https://huggingface.co/datasets/makitty/cholon-nlp-legacy"
+keywords:
+  - cholon
+  - seeptsa
+  - hibito-cholon
+  - endangered-languages
+  - morphological-segmentation
+  - tokenization
+  - historical-linguistics

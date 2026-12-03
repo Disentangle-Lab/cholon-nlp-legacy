@@ -1,0 +1,74 @@
+{
+  "corpus_version": "0.3.0",
+  "total_units": 733,
+  "total_tokens": 854,
+  "unique_types": 766,
+  "unique_stems": 259,
+  "paradigm_expansion_ratio": 2.96,
+  "type_token_ratio": 0.897,
+  "hapax_legomena": 709,
+  "hapax_ratio_of_types": 0.9256,
+  "hapax_ratio_of_tokens": 0.8302,
+  "mean_token_length_chars": 6.75,
+  "units_by_source": {
+    "martinez_companon_1790": 43,
+    "tessmann_1930": 32,
+    "mata_1748": 658
+  },
+  "units_by_type": {
+    "word": 150,
+    "paradigm": 520,
+    "sentence": 36,
+    "phrase": 27
+  },
+  "units_by_confidence": {
+    "high": 714,
+    "medium": 16,
+    "low": 3
+  },
+  "units_by_gloss_status": {
+    "attested": 722,
+    "analysis": 11
+  },
+  "source_coverage": {
+    "martinez_companon_1790": {
+      "units": 43,
+      "tokens": 43,
+      "types": 43,
+      "unique_stems": 42,
+      "paradigm_expansion_ratio": 1.02,
+      "ttr": 1.0,
+      "hapax": 43,
+      "hapax_ratio_of_types": 1.0
+    },
+    "mata_1748": {
+      "units": 658,
+      "tokens": 779,
+      "types": 698,
+      "unique_stems": 198,
+      "paradigm_expansion_ratio": 3.53,
+      "ttr": 0.896,
+      "hapax": 646,
+      "hapax_ratio_of_types": 0.9255
+    },
+    "tessmann_1930": {
+      "units": 32,
+      "tokens": 32,
+      "types": 32,
+      "unique_stems": 31,
+      "paradigm_expansion_ratio": 1.03,
+      "ttr": 1.0,
+      "hapax": 32,
+      "hapax_ratio_of_types": 1.0
+    }
+  },
+  "gold_segmentation": {
+    "total_gold_words": 638,
+    "unique_gold_stems": 175,
+    "polymorphemic_words": 532,
+    "monomorphemic_words": 106,
+    "gold_mean_fertility": 2.2696,
+    "max_morphemes_per_word": 4,
+    "ood_words_mc_tessmann": 68
+  }
+}

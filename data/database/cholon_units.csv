@@ -1,0 +1,734 @@
+id,source,page,line,cholon_raw,cholon_norm,spanish,gloss,gloss_status,morph_seg,type,confidence
+CHT-MC1790-0001,martinez_companon_1790,Estampa IV,1,(dios),dios,Dios,God (Spanish loan),attested,dios,word,high
+CHT-MC1790-0002,martinez_companon_1790,Estampa IV,2,num,num,Hombre,man,attested,num,word,high
+CHT-MC1790-0003,martinez_companon_1790,Estampa IV,3,yla,ila,Muger,woman,attested,ila,word,high
+CHT-MC1790-0004,martinez_companon_1790,Estampa IV,4,nall,nall,Alma,soul,attested,nall,word,high
+CHT-MC1790-0005,martinez_companon_1790,Estampa IV,5,acho=ques,achokes,Cuerpo,body,attested,acho-kes,word,medium
+CHT-MC1790-0006,martinez_companon_1790,Estampa IV,6,aluñach,aluñach,Corazón,heart,attested,a-luñach,word,medium
+CHT-MC1790-0007,martinez_companon_1790,Estampa IV,7,chep,chep,Carne,flesh/meat,attested,chep,word,high
+CHT-MC1790-0008,martinez_companon_1790,Estampa IV,8,chel,chel,Hueso,bone,attested,chel,word,high
+CHT-MC1790-0009,martinez_companon_1790,Estampa IV,9,appa,apa,Padre,1SG.father,analysis,a-pa,word,high
+CHT-MC1790-0010,martinez_companon_1790,Estampa IV,10,appan,apan,Madre,1SG.mother,analysis,a-pan,word,high
+CHT-MC1790-0011,martinez_companon_1790,Estampa IV,11,apul,apul,Hijo,1SG.son,analysis,a-pul,word,high
+CHT-MC1790-0012,martinez_companon_1790,Estampa IV,12,añu,añu,Hija,1SG.daughter,analysis,a-ñu,word,high
+CHT-MC1790-0013,martinez_companon_1790,Estampa IV,13,azot,asot,Hermano,1SG.brother,analysis,a-sot,word,high
+CHT-MC1790-0014,martinez_companon_1790,Estampa IV,14,aquiñiu,akiñiu,Hermana,1SG.sister,analysis,a-kiñiu,word,high
+CHT-MC1790-0015,martinez_companon_1790,Estampa IV,15,amoc,amok,Comer,eat,attested,a-mok,word,medium
+CHT-MC1790-0016,martinez_companon_1790,Estampa IV,16,nig,nig,Beber,drink,attested,nig,word,high
+CHT-MC1790-0017,martinez_companon_1790,Estampa IV,17,chasam,chasam,Reír,laugh,attested,chas-am,word,medium
+CHT-MC1790-0018,martinez_companon_1790,Estampa IV,18,yo=yam,yoyam,Llorar,cry/weep,attested,yoy-am,word,medium
+CHT-MC1790-0019,martinez_companon_1790,Estampa IV,19,ñpoli=cho,ñpolicho,Morir,die,attested,ñpoli-cho,word,low
+CHT-MC1790-0020,martinez_companon_1790,Estampa IV,20,allgilubactam,allgilubaktam,Gozo,joy,attested,allgilubakt-am,word,low
+CHT-MC1790-0021,martinez_companon_1790,Estampa IV,21,ysiam,isiam,Dolor,pain,attested,isi-am,word,medium
+CHT-MC1790-0022,martinez_companon_1790,Estampa IV,22,micol,mikol,Muerte,death,attested,mi-kol,word,high
+CHT-MC1790-0023,martinez_companon_1790,Estampa IV,23,cenia,senia,Cielo,sky/heaven,attested,senia,word,high
+CHT-MC1790-0024,martinez_companon_1790,Estampa IV,24,musac,musak,Sol,sun,attested,musak,word,high
+CHT-MC1790-0025,martinez_companon_1790,Estampa IV,25,peel,pel,Luna,moon,attested,pel,word,high
+CHT-MC1790-0026,martinez_companon_1790,Estampa IV,26,que=nac,kenak,Estrellas,stars,attested,kenak,word,high
+CHT-MC1790-0027,martinez_companon_1790,Estampa IV,27,vêt,vet,Fuego,fire,attested,wet,word,high
+CHT-MC1790-0028,martinez_companon_1790,Estampa IV,28,mam,mam,Viento,wind,attested,mam,word,high
+CHT-MC1790-0029,martinez_companon_1790,Estampa IV,29,zuccill,sukill,Pájaro,bird,attested,sukill,word,high
+CHT-MC1790-0030,martinez_companon_1790,Estampa IV,30,lluspey,lluspey,Tierra,earth/land,attested,llus-pei,word,medium
+CHT-MC1790-0031,martinez_companon_1790,Estampa IV,31,(animal),animal,Animal,animal (Spanish loan),attested,animal,word,high
+CHT-MC1790-0032,martinez_companon_1790,Estampa IV,32,mees=ñgup,mesngup,Árbol,tree,attested,mes-ngup,word,high
+CHT-MC1790-0033,martinez_companon_1790,Estampa IV,33,sangoch,sangoch,Tronco,trunk,attested,sangoch,word,high
+CHT-MC1790-0034,martinez_companon_1790,Estampa IV,34,puchup,puchup,Rama,branch,attested,puchup,word,high
+CHT-MC1790-0035,martinez_companon_1790,Estampa IV,35,ñuñap,ñuñap,Flor,flower,attested,ñuñap,word,high
+CHT-MC1790-0036,martinez_companon_1790,Estampa IV,36,queniya,keniya,Fruto,fruit,attested,keniya,word,high
+CHT-MC1790-0037,martinez_companon_1790,Estampa IV,37,pullo,pullo,Yerba,herb/grass,attested,pullo,word,high
+CHT-MC1790-0038,martinez_companon_1790,Estampa IV,38,quôt,kot,Agua,water,attested,kot,word,high
+CHT-MC1790-0039,martinez_companon_1790,Estampa IV,39,socotlol,sokotlol,Mar,sea,attested,sokot-lol,word,medium
+CHT-MC1790-0040,martinez_companon_1790,Estampa IV,40,quôt=ysoquôt,kotysokot,Río,river,attested,kot-isokot,word,medium
+CHT-MC1790-0041,martinez_companon_1790,Estampa IV,41,ygiocsimam,igioksimam,Olas,waves,attested,igioksim-am,word,low
+CHT-MC1790-0042,martinez_companon_1790,Estampa IV,42,llisiac,llisiak,Lluvia,rain,attested,llisiak,word,high
+CHT-MC1790-0043,martinez_companon_1790,Estampa IV,43,asua,asua,"Pez, ó pescado",fish,attested,asua,word,high
+CHT-TESS1930-0001,tessmann_1930,p.300,1,seeptsá,septsa,lengua cholona (autónimo),Cholón.language (autonym),attested,septs-a,word,high
+CHT-TESS1930-0002,tessmann_1930,p.301,1,kimonžéi,kimonshei,Lengua,1PL.tongue,analysis,ki-monshei,word,high
+CHT-TESS1930-0003,tessmann_1930,p.301,2,kulu,kulu,Diente,tooth,attested,kulu,word,high
+CHT-TESS1930-0004,tessmann_1930,p.301,3,kinjelšé,kiñelshe,Ojo,1PL.eye,analysis,ki-ñelshe,word,high
+CHT-TESS1930-0005,tessmann_1930,p.301,4,mikitíu,mikitiu,Oreja,2SG.ear,analysis,mi-kitiu,word,high
+CHT-TESS1930-0006,tessmann_1930,p.301,5,mučičé,muchiche,Cabeza,2SG.head,analysis,mu-chiche,word,high
+CHT-TESS1930-0007,tessmann_1930,p.301,6,kinén,kinen,Mano,1PL.hand,analysis,ki-nen,word,high
+CHT-TESS1930-0008,tessmann_1930,p.301,7,kōta,kota,Agua,water,attested,kota,word,high
+CHT-TESS1930-0009,tessmann_1930,p.301,8,utmo,utmo,Fuego,fire,attested,utmo,word,high
+CHT-TESS1930-0010,tessmann_1930,p.301,9,mušāpo,mushapo,Sol,sun,attested,mushapo,word,high
+CHT-TESS1930-0011,tessmann_1930,p.301,10,pel,pel,Luna,moon,attested,pel,word,high
+CHT-TESS1930-0012,tessmann_1930,p.301,11,pēij,peiy,Tierra (suelo),earth/soil,attested,peiy,word,high
+CHT-TESS1930-0013,tessmann_1930,p.301,12,tā,ta,Piedra,stone,attested,ta,word,high
+CHT-TESS1930-0014,tessmann_1930,p.301,13,hīp,hip,Casa (vivienda),house,attested,hip,word,high
+CHT-TESS1930-0015,tessmann_1930,p.301,14,čaplíóng,chapliong,Olla (de cocinar),cooking.pot,attested,chapliong,word,high
+CHT-TESS1930-0016,tessmann_1930,p.301,15,melies,melies,Canoa,canoe,attested,melies,word,high
+CHT-TESS1930-0017,tessmann_1930,p.301,16,lúno,luno,Hombre,man,attested,luno,word,high
+CHT-TESS1930-0018,tessmann_1930,p.301,17,hilá,hila,Mujer,woman,attested,hila,word,high
+CHT-TESS1930-0019,tessmann_1930,p.301,18,ateljwá,atellwa,Gallina,hen/chicken (Quechua loan),attested,atellwa,word,high
+CHT-TESS1930-0020,tessmann_1930,p.301,19,aljgó,allgo,Perro,dog (Quechua loan),attested,allgo,word,high
+CHT-TESS1930-0021,tessmann_1930,p.301,20,hóu,hou,Tigre,jaguar,attested,hou,word,high
+CHT-TESS1930-0022,tessmann_1930,p.301,21,saš,sash,Danta,tapir,attested,sash,word,high
+CHT-TESS1930-0023,tessmann_1930,p.301,23,meš,mesh,"Palo, bastón",stick/wood,attested,mesh,word,high
+CHT-TESS1930-0024,tessmann_1930,p.301,24,ul,ul,Yuca,manioc,attested,ul,word,high
+CHT-TESS1930-0025,tessmann_1930,p.301,25,kaš,kash,Maíz,maize,attested,kash,word,high
+CHT-TESS1930-0026,tessmann_1930,p.301,26,panátu,panatu,Plátano,plantain (Spanish loan),attested,panatu,word,high
+CHT-TESS1930-0027,tessmann_1930,p.301,27,masuú,masuu,Tabaco,tobacco,attested,masuu,word,high
+CHT-TESS1930-0028,tessmann_1930,p.301,28,answul,answul,Uno,one,attested,an-swul,word,high
+CHT-TESS1930-0029,tessmann_1930,p.301,29,hipswul,hipswul,Dos,two,attested,hip-swul,word,high
+CHT-TESS1930-0030,tessmann_1930,p.301,30,hieswúl,hieswul,Tres,three,attested,hie-swul,word,high
+CHT-TESS1930-0031,tessmann_1930,p.301,33,ljagaulj,llagaull,Rojo,red,attested,llagaull,word,high
+CHT-TESS1930-0032,tessmann_1930,p.301,34,hīpo,hipo,Casa (variante entre paréntesis),house (variant),attested,hipo,word,high
+CHT-MATA1748-0001,mata_1748,p.9,1,Atallpa,atallpa,Gallina,hen,attested,atallpa,word,high
+CHT-MATA1748-0002,mata_1748,p.9,2,Anatallpa,anatallpa,Gallina (1SG-EP-hen),1SG-EP-hen,attested,a-n-atallpa,paradigm,high
+CHT-MATA1748-0003,mata_1748,p.9,3,Minatallpa,minatallpa,Gallina (2SG.M-EP-hen),2SG.M-EP-hen,attested,mi-n-atallpa,paradigm,high
+CHT-MATA1748-0004,mata_1748,p.9,4,Natallpa,natallpa,Gallina (3SG.EP-hen),3SG.EP-hen,attested,n-atallpa,paradigm,high
+CHT-MATA1748-0005,mata_1748,p.9,5,Quinatallpa,kinatallpa,Gallina (1PL-EP-hen),1PL-EP-hen,attested,ki-n-atallpa,paradigm,high
+CHT-MATA1748-0006,mata_1748,p.9,6,Minatallpaha,minatallpaha,Gallina (2SG.M-EP-hen-PL),2SG.M-EP-hen-PL,attested,mi-n-atallpa-ha,paradigm,high
+CHT-MATA1748-0007,mata_1748,p.9,7,Ynatallpa,inatallpa,Gallina (3PL-EP-hen),3PL-EP-hen,attested,i-n-atallpa,paradigm,high
+CHT-MATA1748-0008,mata_1748,p.9,8,El,el,Yuca,manioc,attested,el,word,high
+CHT-MATA1748-0009,mata_1748,p.9,9,Anel,anel,Yuca (1SG-EP-manioc),1SG-EP-manioc,attested,a-n-el,paradigm,high
+CHT-MATA1748-0010,mata_1748,p.9,10,Menel,menel,Yuca (2SG.M-EP-manioc),2SG.M-EP-manioc,attested,me-n-el,paradigm,high
+CHT-MATA1748-0011,mata_1748,p.9,11,Nel,nel,Yuca (3SG.EP-manioc),3SG.EP-manioc,attested,n-el,paradigm,high
+CHT-MATA1748-0012,mata_1748,p.9,12,Quenel,kenel,Yuca (1PL-EP-manioc),1PL-EP-manioc,attested,ke-n-el,paradigm,high
+CHT-MATA1748-0013,mata_1748,p.9,13,Menelha,menelha,Yuca (2SG.M-EP-manioc-PL),2SG.M-EP-manioc-PL,attested,me-n-el-ha,paradigm,high
+CHT-MATA1748-0014,mata_1748,p.9,14,Enel,enel,Yuca (3PL-EP-manioc),3PL-EP-manioc,attested,e-n-el,paradigm,high
+CHT-MATA1748-0015,mata_1748,p.9,15,Ip,ip,Cierta raíz comestible (papa del monte),edible.root,attested,ip,word,high
+CHT-MATA1748-0016,mata_1748,p.9,16,Anip,anip,Cierta raíz comestible (papa del monte) (1SG-EP-edible.root),1SG-EP-edible.root,attested,a-n-ip,paradigm,high
+CHT-MATA1748-0017,mata_1748,p.9,17,Minip,minip,Cierta raíz comestible (papa del monte) (2SG.M-EP-edible.root),2SG.M-EP-edible.root,attested,mi-n-ip,paradigm,high
+CHT-MATA1748-0018,mata_1748,p.9,18,Nip,nip,Cierta raíz comestible (papa del monte) (3SG.EP-edible.root),3SG.EP-edible.root,attested,n-ip,paradigm,high
+CHT-MATA1748-0019,mata_1748,p.9,19,Quinip,kinip,Cierta raíz comestible (papa del monte) (1PL-EP-edible.root),1PL-EP-edible.root,attested,ki-n-ip,paradigm,high
+CHT-MATA1748-0020,mata_1748,p.9,20,Minipha,minipha,Cierta raíz comestible (papa del monte) (2SG.M-EP-edible.root-PL),2SG.M-EP-edible.root-PL,attested,mi-n-ip-ha,paradigm,high
+CHT-MATA1748-0021,mata_1748,p.9,21,Ynip,inip,Cierta raíz comestible (papa del monte) (3PL-EP-edible.root),3PL-EP-edible.root,attested,i-n-ip,paradigm,high
+CHT-MATA1748-0022,mata_1748,p.9,22,Ollê,olle,Saliva,saliva,attested,olle,word,high
+CHT-MATA1748-0023,mata_1748,p.9,23,Anollê,anolle,Saliva (1SG-EP-saliva),1SG-EP-saliva,attested,a-n-olle,paradigm,high
+CHT-MATA1748-0024,mata_1748,p.9,24,Minollê,minolle,Saliva (2SG.M-EP-saliva),2SG.M-EP-saliva,attested,mi-n-olle,paradigm,high
+CHT-MATA1748-0025,mata_1748,p.9,25,Nollê,nolle,Saliva (3SG.EP-saliva),3SG.EP-saliva,attested,n-olle,paradigm,high
+CHT-MATA1748-0026,mata_1748,p.9,26,Quinollê,kinolle,Saliva (1PL-EP-saliva),1PL-EP-saliva,attested,ki-n-olle,paradigm,high
+CHT-MATA1748-0027,mata_1748,p.9,27,Minollêha,minolleha,Saliva (2SG.M-EP-saliva-PL),2SG.M-EP-saliva-PL,attested,mi-n-olle-ha,paradigm,high
+CHT-MATA1748-0028,mata_1748,p.9,28,Ynollê,inolle,Saliva (3PL-EP-saliva),3PL-EP-saliva,attested,i-n-olle,paradigm,high
+CHT-MATA1748-0029,mata_1748,p.9,29,Ulluc,ulluk,Chuzo o dardo (lanza),spear,attested,ulluk,word,high
+CHT-MATA1748-0030,mata_1748,p.9,30,Anullûc,anulluk,Chuzo o dardo (lanza) (1SG-EP-spear),1SG-EP-spear,attested,a-n-ulluk,paradigm,high
+CHT-MATA1748-0031,mata_1748,p.9,31,Munullûc,munulluk,Chuzo o dardo (lanza) (2SG.M-EP-spear),2SG.M-EP-spear,attested,mu-n-ulluk,paradigm,high
+CHT-MATA1748-0032,mata_1748,p.9,32,Nullûc,nulluk,Chuzo o dardo (lanza) (3SG.EP-spear),3SG.EP-spear,attested,n-ulluk,paradigm,high
+CHT-MATA1748-0033,mata_1748,p.9,33,Cunullûc,kunulluk,Chuzo o dardo (lanza) (1PL-EP-spear),1PL-EP-spear,attested,ku-n-ulluk,paradigm,high
+CHT-MATA1748-0034,mata_1748,p.9,34,Munullucja,munullukha,Chuzo o dardo (lanza) (2SG.M-EP-spear-PL),2SG.M-EP-spear-PL,attested,mu-n-ulluk-ha,paradigm,high
+CHT-MATA1748-0035,mata_1748,p.9,35,Unullûc,unulluk,Chuzo o dardo (lanza) (3PL-EP-spear),3PL-EP-spear,attested,u-n-ulluk,paradigm,high
+CHT-MATA1748-0036,mata_1748,p.10,1,Camà,kama,Enfermedad o enfermo,illness,attested,kama,word,high
+CHT-MATA1748-0037,mata_1748,p.10,2,Acamà,akama,Enfermedad o enfermo (1SG-illness),1SG-illness,attested,a-kama,paradigm,high
+CHT-MATA1748-0038,mata_1748,p.10,3,Micamà,mikama,Enfermedad o enfermo (2SG.M-illness),2SG.M-illness,attested,mi-kama,paradigm,high
+CHT-MATA1748-0039,mata_1748,p.10,4,Ngamà,ngama,Enfermedad o enfermo (3SG-illness),3SG-illness,attested,ng-ama,paradigm,high
+CHT-MATA1748-0040,mata_1748,p.10,5,Quicamà,kikama,Enfermedad o enfermo (1PL-illness),1PL-illness,attested,ki-kama,paradigm,high
+CHT-MATA1748-0041,mata_1748,p.10,6,Micamaha,mikamaha,Enfermedad o enfermo (2SG.M-illness-PL),2SG.M-illness-PL,attested,mi-kama-ha,paradigm,high
+CHT-MATA1748-0042,mata_1748,p.10,7,Chicamà,chikama,Enfermedad o enfermo (3PL-illness),3PL-illness,attested,chi-kama,paradigm,high
+CHT-MATA1748-0043,mata_1748,p.10,8,Cach,kach,Maíz,maize,attested,kach,word,high
+CHT-MATA1748-0044,mata_1748,p.10,9,Acach,akach,Maíz (1SG-maize),1SG-maize,attested,a-kach,paradigm,high
+CHT-MATA1748-0045,mata_1748,p.10,10,Micach,mikach,Maíz (2SG.M-maize),2SG.M-maize,attested,mi-kach,paradigm,high
+CHT-MATA1748-0046,mata_1748,p.10,11,Ngach,ngach,Maíz (3SG-maize),3SG-maize,attested,ng-ach,paradigm,high
+CHT-MATA1748-0047,mata_1748,p.10,12,Quicach,kikach,Maíz (1PL-maize),1PL-maize,attested,ki-kach,paradigm,high
+CHT-MATA1748-0048,mata_1748,p.10,13,Micachja,mikachha,Maíz (2SG.M-maize-PL),2SG.M-maize-PL,attested,mi-kach-ha,paradigm,high
+CHT-MATA1748-0049,mata_1748,p.10,14,Chicach,chikach,Maíz (3PL-maize),3PL-maize,attested,chi-kach,paradigm,high
+CHT-MATA1748-0050,mata_1748,p.10,15,Colol,kolol,Almendra,almond,attested,kolol,word,high
+CHT-MATA1748-0051,mata_1748,p.10,16,Acolol,akolol,Almendra (1SG-almond),1SG-almond,attested,a-kolol,paradigm,high
+CHT-MATA1748-0052,mata_1748,p.10,17,Micolol,mikolol,Almendra (2SG.M-almond),2SG.M-almond,attested,mi-kolol,paradigm,high
+CHT-MATA1748-0053,mata_1748,p.10,18,Ngolol,ngolol,Almendra (3SG-almond),3SG-almond,attested,ng-olol,paradigm,high
+CHT-MATA1748-0054,mata_1748,p.10,19,Quicolol,kikolol,Almendra (1PL-almond),1PL-almond,attested,ki-kolol,paradigm,high
+CHT-MATA1748-0055,mata_1748,p.10,20,Micololha,mikololha,Almendra (2SG.M-almond-PL),2SG.M-almond-PL,attested,mi-kolol-ha,paradigm,high
+CHT-MATA1748-0056,mata_1748,p.10,21,Chicolol,chikolol,Almendra (3PL-almond),3PL-almond,attested,chi-kolol,paradigm,high
+CHT-MATA1748-0057,mata_1748,p.11,1,Cot,kot,Agua,water,attested,kot,word,high
+CHT-MATA1748-0058,mata_1748,p.11,2,Acot,akot,Agua (1SG-water),1SG-water,attested,a-kot,paradigm,high
+CHT-MATA1748-0059,mata_1748,p.11,3,Micot,mikot,Agua (2SG.M-water),2SG.M-water,attested,mi-kot,paradigm,high
+CHT-MATA1748-0060,mata_1748,p.11,4,Ngot,ngot,Agua (3SG-water),3SG-water,attested,ng-ot,paradigm,high
+CHT-MATA1748-0061,mata_1748,p.11,5,Quicot,kikot,Agua (1PL-water),1PL-water,attested,ki-kot,paradigm,high
+CHT-MATA1748-0062,mata_1748,p.11,6,Micotha,mikotha,Agua (2SG.M-water-PL),2SG.M-water-PL,attested,mi-kot-ha,paradigm,high
+CHT-MATA1748-0063,mata_1748,p.11,7,Chicot,chikot,Agua (3PL-water),3PL-water,attested,chi-kot,paradigm,high
+CHT-MATA1748-0064,mata_1748,p.11,8,Cochue,kochue,Mono grande negro,black.monkey,attested,kochue,word,high
+CHT-MATA1748-0065,mata_1748,p.11,9,Acochue,akochue,Mono grande negro (1SG-black.monkey),1SG-black.monkey,attested,a-kochue,paradigm,high
+CHT-MATA1748-0066,mata_1748,p.11,10,Micochue,mikochue,Mono grande negro (2SG.M-black.monkey),2SG.M-black.monkey,attested,mi-kochue,paradigm,high
+CHT-MATA1748-0067,mata_1748,p.11,11,Ngochue,ngochue,Mono grande negro (3SG-black.monkey),3SG-black.monkey,attested,ng-ochue,paradigm,high
+CHT-MATA1748-0068,mata_1748,p.11,12,Quicochue,kikochue,Mono grande negro (1PL-black.monkey),1PL-black.monkey,attested,ki-kochue,paradigm,high
+CHT-MATA1748-0069,mata_1748,p.11,13,Micochueha,mikochueha,Mono grande negro (2SG.M-black.monkey-PL),2SG.M-black.monkey-PL,attested,mi-kochue-ha,paradigm,high
+CHT-MATA1748-0070,mata_1748,p.11,14,Chicochue,chikochue,Mono grande negro (3PL-black.monkey),3PL-black.monkey,attested,chi-kochue,paradigm,high
+CHT-MATA1748-0071,mata_1748,p.11,15,Cullà,kulla,Piojo del cuerpo,louse,attested,kulla,word,high
+CHT-MATA1748-0072,mata_1748,p.11,16,Acullà,akulla,Piojo del cuerpo (1SG-louse),1SG-louse,attested,a-kulla,paradigm,high
+CHT-MATA1748-0073,mata_1748,p.11,17,Mucullà,mukulla,Piojo del cuerpo (2SG.M-louse),2SG.M-louse,attested,mu-kulla,paradigm,high
+CHT-MATA1748-0074,mata_1748,p.11,18,Ngullà,ngulla,Piojo del cuerpo (3SG-louse),3SG-louse,attested,ng-ulla,paradigm,high
+CHT-MATA1748-0075,mata_1748,p.11,19,Cucullà,kukulla,Piojo del cuerpo (1PL-louse),1PL-louse,attested,ku-kulla,paradigm,high
+CHT-MATA1748-0076,mata_1748,p.11,20,Mucullahà,mukullaha,Piojo del cuerpo (2SG.M-louse-PL),2SG.M-louse-PL,attested,mu-kulla-ha,paradigm,high
+CHT-MATA1748-0077,mata_1748,p.11,21,Chucullà,chukulla,Piojo del cuerpo (3PL-louse),3PL-louse,attested,chu-kulla,paradigm,high
+CHT-MATA1748-0078,mata_1748,p.11,22,Quill,kill,"Quincha, pared",wall,attested,kill,word,high
+CHT-MATA1748-0079,mata_1748,p.11,23,Aquill,akill,"Quincha, pared (1SG-wall)",1SG-wall,attested,a-kill,paradigm,high
+CHT-MATA1748-0080,mata_1748,p.11,24,Miquill,mikill,"Quincha, pared (2SG.M-wall)",2SG.M-wall,attested,mi-kill,paradigm,high
+CHT-MATA1748-0081,mata_1748,p.11,25,Nguill,ngill,"Quincha, pared (3SG-wall)",3SG-wall,attested,ng-ill,paradigm,high
+CHT-MATA1748-0082,mata_1748,p.11,26,Quiquill,kikill,"Quincha, pared (1PL-wall)",1PL-wall,attested,ki-kill,paradigm,high
+CHT-MATA1748-0083,mata_1748,p.11,27,Miquillha,mikillha,"Quincha, pared (2SG.M-wall-PL)",2SG.M-wall-PL,attested,mi-kill-ha,paradigm,high
+CHT-MATA1748-0084,mata_1748,p.11,28,Chiquill,chikill,"Quincha, pared (3PL-wall)",3PL-wall,attested,chi-kill,paradigm,high
+CHT-MATA1748-0085,mata_1748,p.11,29,Quexùm,keshum,Nariz,nose,attested,keshum,word,high
+CHT-MATA1748-0086,mata_1748,p.11,30,Aquexùm,akeshum,Nariz (1SG-nose),1SG-nose,attested,a-keshum,paradigm,high
+CHT-MATA1748-0087,mata_1748,p.11,31,Miquexùm,mikeshum,Nariz (2SG.M-nose),2SG.M-nose,attested,mi-keshum,paradigm,high
+CHT-MATA1748-0088,mata_1748,p.11,32,Nguexùm,ngeshum,Nariz (3SG-nose),3SG-nose,attested,ng-eshum,paradigm,high
+CHT-MATA1748-0089,mata_1748,p.11,33,Quiquexùm,kikeshum,Nariz (1PL-nose),1PL-nose,attested,ki-keshum,paradigm,high
+CHT-MATA1748-0090,mata_1748,p.11,34,Miquexùmha,mikeshumha,Nariz (2SG.M-nose-PL),2SG.M-nose-PL,attested,mi-keshum-ha,paradigm,high
+CHT-MATA1748-0091,mata_1748,p.11,35,Chiquexùm,chikeshum,Nariz (3PL-nose),3PL-nose,attested,chi-keshum,paradigm,high
+CHT-MATA1748-0092,mata_1748,p.11,36,Chzaluch,tsaluch,Negro etíope,black.person,attested,tsaluch,word,high
+CHT-MATA1748-0093,mata_1748,p.11,37,Achzaluch,atsaluch,Negro etíope (1SG-black.person),1SG-black.person,attested,a-tsaluch,paradigm,high
+CHT-MATA1748-0094,mata_1748,p.11,38,Michzaluch,mitsaluch,Negro etíope (2SG.M-black.person),2SG.M-black.person,attested,mi-tsaluch,paradigm,high
+CHT-MATA1748-0095,mata_1748,p.11,39,Quichzaluch,kitsaluch,Negro etíope (1PL-black.person),1PL-black.person,attested,ki-tsaluch,paradigm,high
+CHT-MATA1748-0096,mata_1748,p.11,40,Michzaluchja,mitsaluchha,Negro etíope (2SG.M-black.person-PL),2SG.M-black.person-PL,attested,mi-tsaluch-ha,paradigm,high
+CHT-MATA1748-0097,mata_1748,p.11,41,Ychzaluch,itsaluch,Negro etíope (3PL-black.person),3PL-black.person,attested,i-tsaluch,paradigm,high
+CHT-MATA1748-0098,mata_1748,p.11,42,Chetzmin,chetsmin,Cedro,cedar,attested,chetsmin,word,high
+CHT-MATA1748-0099,mata_1748,p.11,43,Achetzmin,achetsmin,Cedro (1SG-cedar),1SG-cedar,attested,a-chetsmin,paradigm,high
+CHT-MATA1748-0100,mata_1748,p.11,44,Mechetzmin,mechetsmin,Cedro (2SG.M-cedar),2SG.M-cedar,attested,me-chetsmin,paradigm,high
+CHT-MATA1748-0101,mata_1748,p.11,45,Quechetzmin,kechetsmin,Cedro (1PL-cedar),1PL-cedar,attested,ke-chetsmin,paradigm,high
+CHT-MATA1748-0102,mata_1748,p.11,46,Mechetzminha,mechetsminha,Cedro (2SG.M-cedar-PL),2SG.M-cedar-PL,attested,me-chetsmin-ha,paradigm,high
+CHT-MATA1748-0103,mata_1748,p.11,47,Echetzmin,echetsmin,Cedro (3PL-cedar),3PL-cedar,attested,e-chetsmin,paradigm,high
+CHT-MATA1748-0104,mata_1748,p.12,1,Chipiou,chipiou,Una fruta y su árbol,fruit.tree,attested,chipiou,word,high
+CHT-MATA1748-0105,mata_1748,p.12,2,Achipiou,achipiou,Una fruta y su árbol (1SG-fruit.tree),1SG-fruit.tree,attested,a-chipiou,paradigm,high
+CHT-MATA1748-0106,mata_1748,p.12,3,Michipiou,michipiou,Una fruta y su árbol (2SG.M-fruit.tree),2SG.M-fruit.tree,attested,mi-chipiou,paradigm,high
+CHT-MATA1748-0107,mata_1748,p.12,4,Quichipiou,kichipiou,Una fruta y su árbol (1PL-fruit.tree),1PL-fruit.tree,attested,ki-chipiou,paradigm,high
+CHT-MATA1748-0108,mata_1748,p.12,5,Michipiouha,michipiouha,Una fruta y su árbol (2SG.M-fruit.tree-PL),2SG.M-fruit.tree-PL,attested,mi-chipiou-ha,paradigm,high
+CHT-MATA1748-0109,mata_1748,p.12,6,Ychipiou,ichipiou,Una fruta y su árbol (3PL-fruit.tree),3PL-fruit.tree,attested,i-chipiou,paradigm,high
+CHT-MATA1748-0110,mata_1748,p.12,7,Chzochoc,tsochok,Calzones,trousers,attested,tsochok,word,high
+CHT-MATA1748-0111,mata_1748,p.12,8,Achzochoc,atsochok,Calzones (1SG-trousers),1SG-trousers,attested,a-tsochok,paradigm,high
+CHT-MATA1748-0112,mata_1748,p.12,9,Michzochoc,mitsochok,Calzones (2SG.M-trousers),2SG.M-trousers,attested,mi-tsochok,paradigm,high
+CHT-MATA1748-0113,mata_1748,p.12,10,Quichzochoc,kitsochok,Calzones (1PL-trousers),1PL-trousers,attested,ki-tsochok,paradigm,high
+CHT-MATA1748-0114,mata_1748,p.12,11,Michzochocja,mitsochokha,Calzones (2SG.M-trousers-PL),2SG.M-trousers-PL,attested,mi-tsochok-ha,paradigm,high
+CHT-MATA1748-0115,mata_1748,p.12,12,Ychzochoc,itsochok,Calzones (3PL-trousers),3PL-trousers,attested,i-tsochok,paradigm,high
+CHT-MATA1748-0116,mata_1748,p.12,13,Ñallô,ñallo,"Discípulo, doméstico, feligrés",disciple,attested,ñallo,word,high
+CHT-MATA1748-0117,mata_1748,p.12,14,Anllô,anllo,"Discípulo, doméstico, feligrés (1SG-disciple)",1SG-disciple,attested,a-nllo,paradigm,high
+CHT-MATA1748-0118,mata_1748,p.12,15,Minllô,minllo,"Discípulo, doméstico, feligrés (2SG.M-disciple)",2SG.M-disciple,attested,mi-nllo,paradigm,high
+CHT-MATA1748-0119,mata_1748,p.12,16,Quinllô,kinllo,"Discípulo, doméstico, feligrés (1PL-disciple)",1PL-disciple,attested,ki-nllo,paradigm,high
+CHT-MATA1748-0120,mata_1748,p.12,17,Minllôha,minlloha,"Discípulo, doméstico, feligrés (2SG.M-disciple-PL)",2SG.M-disciple-PL,attested,mi-nllo-ha,paradigm,high
+CHT-MATA1748-0121,mata_1748,p.12,18,Yñallô,iñallo,"Discípulo, doméstico, feligrés (3PL-disciple)",3PL-disciple,attested,i-ñallo,paradigm,high
+CHT-MATA1748-0122,mata_1748,p.12,19,Sall,sall,Alma,soul,attested,sall,word,high
+CHT-MATA1748-0123,mata_1748,p.12,20,Asall,asall,Alma (1SG-soul),1SG-soul,attested,a-sall,paradigm,high
+CHT-MATA1748-0124,mata_1748,p.12,21,Misall,misall,Alma (2SG.M-soul),2SG.M-soul,attested,mi-sall,paradigm,high
+CHT-MATA1748-0125,mata_1748,p.12,22,Quisall,kisall,Alma (1PL-soul),1PL-soul,attested,ki-sall,paradigm,high
+CHT-MATA1748-0126,mata_1748,p.12,23,Misallha,misallha,Alma (2SG.M-soul-PL),2SG.M-soul-PL,attested,mi-sall-ha,paradigm,high
+CHT-MATA1748-0127,mata_1748,p.12,24,Ysall,isall,Alma (3PL-soul),3PL-soul,attested,i-sall,paradigm,high
+CHT-MATA1748-0128,mata_1748,p.12,25,Xap,shap,Armadillo pescado de río,armadillo.fish,attested,shap,word,high
+CHT-MATA1748-0129,mata_1748,p.12,26,Axap,ashap,Armadillo pescado de río (1SG-armadillo.fish),1SG-armadillo.fish,attested,a-shap,paradigm,high
+CHT-MATA1748-0130,mata_1748,p.12,27,Mixap,mishap,Armadillo pescado de río (2SG.M-armadillo.fish),2SG.M-armadillo.fish,attested,mi-shap,paradigm,high
+CHT-MATA1748-0131,mata_1748,p.12,28,Quixap,kishap,Armadillo pescado de río (1PL-armadillo.fish),1PL-armadillo.fish,attested,ki-shap,paradigm,high
+CHT-MATA1748-0132,mata_1748,p.12,29,Mixapha,mishapha,Armadillo pescado de río (2SG.M-armadillo.fish-PL),2SG.M-armadillo.fish-PL,attested,mi-shap-ha,paradigm,high
+CHT-MATA1748-0133,mata_1748,p.12,30,Yxap,ishap,Armadillo pescado de río (3PL-armadillo.fish),3PL-armadillo.fish,attested,i-shap,paradigm,high
+CHT-MATA1748-0134,mata_1748,p.12,31,Sup,sup,Corzo o cervicabra,deer,attested,sup,word,high
+CHT-MATA1748-0135,mata_1748,p.12,32,Asup,asup,Corzo o cervicabra (1SG-deer),1SG-deer,attested,a-sup,paradigm,high
+CHT-MATA1748-0136,mata_1748,p.12,33,Musup,musup,Corzo o cervicabra (2SG.M-deer),2SG.M-deer,attested,mu-sup,paradigm,high
+CHT-MATA1748-0137,mata_1748,p.12,34,Cusup,kusup,Corzo o cervicabra (1PL-deer),1PL-deer,attested,ku-sup,paradigm,high
+CHT-MATA1748-0138,mata_1748,p.12,35,Musupha,musupha,Corzo o cervicabra (2SG.M-deer-PL),2SG.M-deer-PL,attested,mu-sup-ha,paradigm,high
+CHT-MATA1748-0139,mata_1748,p.12,36,Usup,usup,Corzo o cervicabra (3PL-deer),3PL-deer,attested,u-sup,paradigm,high
+CHT-MATA1748-0140,mata_1748,p.12,37,Tacla,takla,Otra especie de armadillo,armadillo,attested,takla,word,high
+CHT-MATA1748-0141,mata_1748,p.12,38,Atacla,atakla,Otra especie de armadillo (1SG-armadillo),1SG-armadillo,attested,a-takla,paradigm,high
+CHT-MATA1748-0142,mata_1748,p.12,39,Mitacla,mitakla,Otra especie de armadillo (2SG.M-armadillo),2SG.M-armadillo,attested,mi-takla,paradigm,high
+CHT-MATA1748-0143,mata_1748,p.12,40,Quitacla,kitakla,Otra especie de armadillo (1PL-armadillo),1PL-armadillo,attested,ki-takla,paradigm,high
+CHT-MATA1748-0144,mata_1748,p.12,41,Mitaclaha,mitaklaha,Otra especie de armadillo (2SG.M-armadillo-PL),2SG.M-armadillo-PL,attested,mi-takla-ha,paradigm,high
+CHT-MATA1748-0145,mata_1748,p.12,42,Ytacla,itakla,Otra especie de armadillo (3PL-armadillo),3PL-armadillo,attested,i-takla,paradigm,high
+CHT-MATA1748-0146,mata_1748,p.12,43,Taca,taka,Cuadril o hueso de la cadera,hip.bone,attested,taka,word,high
+CHT-MATA1748-0147,mata_1748,p.12,44,Ataca,ataka,Cuadril o hueso de la cadera (1SG-hip.bone),1SG-hip.bone,attested,a-taka,paradigm,high
+CHT-MATA1748-0148,mata_1748,p.12,45,Mitaca,mitaka,Cuadril o hueso de la cadera (2SG.M-hip.bone),2SG.M-hip.bone,attested,mi-taka,paradigm,high
+CHT-MATA1748-0149,mata_1748,p.12,46,Quitaca,kitaka,Cuadril o hueso de la cadera (1PL-hip.bone),1PL-hip.bone,attested,ki-taka,paradigm,high
+CHT-MATA1748-0150,mata_1748,p.12,47,Mitacaha,mitakaha,Cuadril o hueso de la cadera (2SG.M-hip.bone-PL),2SG.M-hip.bone-PL,attested,mi-taka-ha,paradigm,high
+CHT-MATA1748-0151,mata_1748,p.12,48,Ytaca,itaka,Cuadril o hueso de la cadera (3PL-hip.bone),3PL-hip.bone,attested,i-taka,paradigm,high
+CHT-MATA1748-0152,mata_1748,p.13,1,Tamxê,tamshe,Batán de tabla sobre que muelen maíz,grinding.board,attested,tamshe,word,high
+CHT-MATA1748-0153,mata_1748,p.13,2,Atamxê,atamshe,Batán de tabla sobre que muelen maíz (1SG-grinding.board),1SG-grinding.board,attested,a-tamshe,paradigm,high
+CHT-MATA1748-0154,mata_1748,p.13,3,Mitamxê,mitamshe,Batán de tabla sobre que muelen maíz (2SG.M-grinding.board),2SG.M-grinding.board,attested,mi-tamshe,paradigm,high
+CHT-MATA1748-0155,mata_1748,p.13,4,Quitamxê,kitamshe,Batán de tabla sobre que muelen maíz (1PL-grinding.board),1PL-grinding.board,attested,ki-tamshe,paradigm,high
+CHT-MATA1748-0156,mata_1748,p.13,5,Mitamxêha,mitamsheha,Batán de tabla sobre que muelen maíz (2SG.M-grinding.board-PL),2SG.M-grinding.board-PL,attested,mi-tamshe-ha,paradigm,high
+CHT-MATA1748-0157,mata_1748,p.13,6,Ytamxê,itamshe,Batán de tabla sobre que muelen maíz (3PL-grinding.board),3PL-grinding.board,attested,i-tamshe,paradigm,high
+CHT-MATA1748-0158,mata_1748,p.13,7,Llep,llep,Lucerna pequeña y rastrojo,lamp,attested,llep,word,high
+CHT-MATA1748-0159,mata_1748,p.13,8,Allep,allep,Lucerna pequeña y rastrojo (1SG-lamp),1SG-lamp,attested,a-llep,paradigm,high
+CHT-MATA1748-0160,mata_1748,p.13,9,Mellep,mellep,Lucerna pequeña y rastrojo (2SG.M-lamp),2SG.M-lamp,attested,me-llep,paradigm,high
+CHT-MATA1748-0161,mata_1748,p.13,10,Quellep,kellep,Lucerna pequeña y rastrojo (1PL-lamp),1PL-lamp,attested,ke-llep,paradigm,high
+CHT-MATA1748-0162,mata_1748,p.13,11,Mellepha,mellepha,Lucerna pequeña y rastrojo (2SG.M-lamp-PL),2SG.M-lamp-PL,attested,me-llep-ha,paradigm,high
+CHT-MATA1748-0163,mata_1748,p.13,12,Ellep,ellep,Lucerna pequeña y rastrojo (3PL-lamp),3PL-lamp,attested,e-llep,paradigm,high
+CHT-MATA1748-0164,mata_1748,p.13,13,Llip,llip,Mono pequeño,small.monkey,attested,llip,word,high
+CHT-MATA1748-0165,mata_1748,p.13,14,Allip,allip,Mono pequeño (1SG-small.monkey),1SG-small.monkey,attested,a-llip,paradigm,high
+CHT-MATA1748-0166,mata_1748,p.13,15,Millip,millip,Mono pequeño (2SG.M-small.monkey),2SG.M-small.monkey,attested,mi-llip,paradigm,high
+CHT-MATA1748-0167,mata_1748,p.13,16,Quillip,killip,Mono pequeño (1PL-small.monkey),1PL-small.monkey,attested,ki-llip,paradigm,high
+CHT-MATA1748-0168,mata_1748,p.13,17,Millipha,millipha,Mono pequeño (2SG.M-small.monkey-PL),2SG.M-small.monkey-PL,attested,mi-llip-ha,paradigm,high
+CHT-MATA1748-0169,mata_1748,p.13,18,Yllip,illip,Mono pequeño (3PL-small.monkey),3PL-small.monkey,attested,i-llip,paradigm,high
+CHT-MATA1748-0170,mata_1748,p.13,19,Llollô,llollo,Cascabel,rattle,attested,llollo,word,high
+CHT-MATA1748-0171,mata_1748,p.13,20,Allollô,allollo,Cascabel (1SG-rattle),1SG-rattle,attested,a-llollo,paradigm,high
+CHT-MATA1748-0172,mata_1748,p.13,21,Millollô,millollo,Cascabel (2SG.M-rattle),2SG.M-rattle,attested,mi-llollo,paradigm,high
+CHT-MATA1748-0173,mata_1748,p.13,22,Quillollô,killollo,Cascabel (1PL-rattle),1PL-rattle,attested,ki-llollo,paradigm,high
+CHT-MATA1748-0174,mata_1748,p.13,23,Millollôha,millolloha,Cascabel (2SG.M-rattle-PL),2SG.M-rattle-PL,attested,mi-llollo-ha,paradigm,high
+CHT-MATA1748-0175,mata_1748,p.13,24,Yllollô,illollo,Cascabel (3PL-rattle),3PL-rattle,attested,i-llollo,paradigm,high
+CHT-MATA1748-0176,mata_1748,p.13,25,Llu,llu,Paují,curassow,attested,llu,word,high
+CHT-MATA1748-0177,mata_1748,p.13,26,Allu,allu,Paují (1SG-curassow),1SG-curassow,attested,a-llu,paradigm,high
+CHT-MATA1748-0178,mata_1748,p.13,27,Mullu,mullu,Paují (2SG.M-curassow),2SG.M-curassow,attested,mu-llu,paradigm,high
+CHT-MATA1748-0179,mata_1748,p.13,28,Cullu,kullu,Paují (1PL-curassow),1PL-curassow,attested,ku-llu,paradigm,high
+CHT-MATA1748-0180,mata_1748,p.13,29,Mulluha,mulluha,Paují (2SG.M-curassow-PL),2SG.M-curassow-PL,attested,mu-llu-ha,paradigm,high
+CHT-MATA1748-0181,mata_1748,p.13,30,Ullu,ullu,Paují (3PL-curassow),3PL-curassow,attested,u-llu,paradigm,high
+CHT-MATA1748-0182,mata_1748,p.13,31,Llaca,llaka,Cosa colorada,red,attested,llaka,word,high
+CHT-MATA1748-0183,mata_1748,p.13,32,Allaca,allaka,Cosa colorada (1SG-red),1SG-red,attested,a-llaka,paradigm,high
+CHT-MATA1748-0184,mata_1748,p.13,33,Millaca,millaka,Cosa colorada (2SG.M-red),2SG.M-red,attested,mi-llaka,paradigm,high
+CHT-MATA1748-0185,mata_1748,p.13,34,Quillaca,killaka,Cosa colorada (1PL-red),1PL-red,attested,ki-llaka,paradigm,high
+CHT-MATA1748-0186,mata_1748,p.13,35,Millacaha,millakaha,Cosa colorada (2SG.M-red-PL),2SG.M-red-PL,attested,mi-llaka-ha,paradigm,high
+CHT-MATA1748-0187,mata_1748,p.13,36,Yllaca,illaka,Cosa colorada (3PL-red),3PL-red,attested,i-llaka,paradigm,high
+CHT-MATA1748-0188,mata_1748,p.13,37,Pacupllêu,pakuplleu,Tumbo y toda especie de granadillas,passionfruit,attested,pakuplleu,word,high
+CHT-MATA1748-0189,mata_1748,p.13,38,Amcupllêu,amkuplleu,Tumbo y toda especie de granadillas (1SG-passionfruit),1SG-passionfruit,attested,a-mkuplleu,paradigm,high
+CHT-MATA1748-0190,mata_1748,p.13,39,Mumcupllêu,mumkuplleu,Tumbo y toda especie de granadillas (2SG.M-passionfruit),2SG.M-passionfruit,attested,mu-mkuplleu,paradigm,high
+CHT-MATA1748-0191,mata_1748,p.13,40,Macupllêu,makuplleu,Tumbo y toda especie de granadillas (3SG-passionfruit),3SG-passionfruit,attested,m-akuplleu,paradigm,high
+CHT-MATA1748-0192,mata_1748,p.13,41,Cumcupllêu,kumkuplleu,Tumbo y toda especie de granadillas (1PL-passionfruit),1PL-passionfruit,attested,ku-mkuplleu,paradigm,high
+CHT-MATA1748-0193,mata_1748,p.13,42,Mumcupllêuha,mumkuplleuha,Tumbo y toda especie de granadillas (2SG.M-passionfruit-PL),2SG.M-passionfruit-PL,attested,mu-mkuplleu-ha,paradigm,high
+CHT-MATA1748-0194,mata_1748,p.13,43,Chumcupllêu,chumkuplleu,Tumbo y toda especie de granadillas (3PL-passionfruit),3PL-passionfruit,attested,chu-mkuplleu,paradigm,high
+CHT-MATA1748-0195,mata_1748,p.14,1,Pangala,pangala,Pava del monte,guan,attested,pangala,word,high
+CHT-MATA1748-0196,mata_1748,p.14,2,Amangala,amangala,Pava del monte (1SG-guan),1SG-guan,attested,a-mangala,paradigm,high
+CHT-MATA1748-0197,mata_1748,p.14,3,Mimangala,mimangala,Pava del monte (2SG.M-guan),2SG.M-guan,attested,mi-mangala,paradigm,high
+CHT-MATA1748-0198,mata_1748,p.14,4,Mangala,mangala,Pava del monte (3SG-guan),3SG-guan,attested,m-angala,paradigm,high
+CHT-MATA1748-0199,mata_1748,p.14,5,Quimangala,kimangala,Pava del monte (1PL-guan),1PL-guan,attested,ki-mangala,paradigm,high
+CHT-MATA1748-0200,mata_1748,p.14,6,Mimangalaha,mimangalaha,Pava del monte (2SG.M-guan-PL),2SG.M-guan-PL,attested,mi-mangala-ha,paradigm,high
+CHT-MATA1748-0201,mata_1748,p.14,7,Chimangala,chimangala,Pava del monte (3PL-guan),3PL-guan,attested,chi-mangala,paradigm,high
+CHT-MATA1748-0202,mata_1748,p.14,8,Puyup,puyup,Puente,bridge,attested,puyup,word,high
+CHT-MATA1748-0203,mata_1748,p.14,9,Amyup,amyup,Puente (1SG-bridge),1SG-bridge,attested,a-myup,paradigm,high
+CHT-MATA1748-0204,mata_1748,p.14,10,Mumyup,mumyup,Puente (2SG.M-bridge),2SG.M-bridge,attested,mu-myup,paradigm,high
+CHT-MATA1748-0205,mata_1748,p.14,11,Muyup,muyup,Puente (3SG-bridge),3SG-bridge,attested,m-uyup,paradigm,high
+CHT-MATA1748-0206,mata_1748,p.14,12,Cumyup,kumyup,Puente (1PL-bridge),1PL-bridge,attested,ku-myup,paradigm,high
+CHT-MATA1748-0207,mata_1748,p.14,13,Mumyupha,mumyupha,Puente (2SG.M-bridge-PL),2SG.M-bridge-PL,attested,mu-myup-ha,paradigm,high
+CHT-MATA1748-0208,mata_1748,p.14,14,Chumyup,chumyup,Puente (3PL-bridge),3PL-bridge,attested,chu-myup,paradigm,high
+CHT-MATA1748-0209,mata_1748,p.14,15,Panâ,pana,Camino,road,attested,pana,word,high
+CHT-MATA1748-0210,mata_1748,p.14,16,Amnâ,amna,Camino (1SG-road),1SG-road,attested,a-mna,paradigm,high
+CHT-MATA1748-0211,mata_1748,p.14,17,Mimnâ,mimna,Camino (2SG.M-road),2SG.M-road,attested,mi-mna,paradigm,high
+CHT-MATA1748-0212,mata_1748,p.14,18,Manâ,mana,Camino (3SG-road),3SG-road,attested,m-ana,paradigm,high
+CHT-MATA1748-0213,mata_1748,p.14,19,Quimna,kimna,Camino (1PL-road),1PL-road,attested,ki-mna,paradigm,high
+CHT-MATA1748-0214,mata_1748,p.14,20,Mimnâha,mimnaha,Camino (2SG.M-road-PL),2SG.M-road-PL,attested,mi-mna-ha,paradigm,high
+CHT-MATA1748-0215,mata_1748,p.14,21,Chimnâ,chimna,Camino (3PL-road),3PL-road,attested,chi-mna,paradigm,high
+CHT-MATA1748-0216,mata_1748,p.14,22,Pa,pa,Padre,father,attested,pa,word,high
+CHT-MATA1748-0217,mata_1748,p.14,23,Apa,apa,Padre (1SG-father),1SG-father,attested,a-pa,paradigm,high
+CHT-MATA1748-0218,mata_1748,p.14,24,Mipa,mipa,Padre (2SG.M-father),2SG.M-father,attested,mi-pa,paradigm,high
+CHT-MATA1748-0219,mata_1748,p.14,25,Nguch,nguch,Padre (3SG.father),3SG.father,attested,nguch,paradigm,high
+CHT-MATA1748-0220,mata_1748,p.14,26,Quipâ,kipa,Padre (1PL-father),1PL-father,attested,ki-pa,paradigm,high
+CHT-MATA1748-0221,mata_1748,p.14,27,Mipahâ,mipaha,Padre (2SG.M-father-PL),2SG.M-father-PL,attested,mi-pa-ha,paradigm,high
+CHT-MATA1748-0222,mata_1748,p.14,28,Chipa,chipa,Padre (3PL-father),3PL-father,attested,chi-pa,paradigm,high
+CHT-MATA1748-0223,mata_1748,p.14,29,Pan,pan,Madre,mother,attested,pan,word,high
+CHT-MATA1748-0224,mata_1748,p.14,30,Apan,apan,Madre (1SG-mother),1SG-mother,attested,a-pan,paradigm,high
+CHT-MATA1748-0225,mata_1748,p.14,31,Mipan,mipan,Madre (2SG.M-mother),2SG.M-mother,attested,mi-pan,paradigm,high
+CHT-MATA1748-0226,mata_1748,p.14,32,Nguech,ngech,Madre (3SG.mother),3SG.mother,attested,ngech,paradigm,high
+CHT-MATA1748-0227,mata_1748,p.14,33,Quipan,kipan,Madre (1PL-mother),1PL-mother,attested,ki-pan,paradigm,high
+CHT-MATA1748-0228,mata_1748,p.14,34,Mipanha,mipanha,Madre (2SG.M-mother-PL),2SG.M-mother-PL,attested,mi-pan-ha,paradigm,high
+CHT-MATA1748-0229,mata_1748,p.14,35,Chipan,chipan,Madre (3PL-mother),3PL-mother,attested,chi-pan,paradigm,high
+CHT-MATA1748-0230,mata_1748,p.14,36,Pul,pul,Hijo,son,attested,pul,word,high
+CHT-MATA1748-0231,mata_1748,p.14,37,Apul,apul,Hijo (1SG-son),1SG-son,attested,a-pul,paradigm,high
+CHT-MATA1748-0232,mata_1748,p.14,38,Mupul,mupul,Hijo (2SG.M-son),2SG.M-son,attested,mu-pul,paradigm,high
+CHT-MATA1748-0233,mata_1748,p.14,39,Mul,mul,Hijo (3SG-son),3SG-son,attested,m-ul,paradigm,high
+CHT-MATA1748-0234,mata_1748,p.14,40,Cupul,kupul,Hijo (1PL-son),1PL-son,attested,ku-pul,paradigm,high
+CHT-MATA1748-0235,mata_1748,p.14,41,Mupulha,mupulha,Hijo (2SG.M-son-PL),2SG.M-son-PL,attested,mu-pul-ha,paradigm,high
+CHT-MATA1748-0236,mata_1748,p.14,42,Chupul,chupul,Hijo (3PL-son),3PL-son,attested,chu-pul,paradigm,high
+CHT-MATA1748-0237,mata_1748,p.15,1,Yap,yap,Animal cuadrúpedo que come lo que siembran en las chacras,mammal,attested,yap,word,high
+CHT-MATA1748-0238,mata_1748,p.15,2,Achzap,atsap,Animal cuadrúpedo que come lo que siembran en las chacras (1SG-mammal),1SG-mammal,attested,a-tsap,paradigm,high
+CHT-MATA1748-0239,mata_1748,p.15,3,Michzap,mitsap,Animal cuadrúpedo que come lo que siembran en las chacras (2SG.M-mammal),2SG.M-mammal,attested,mi-tsap,paradigm,high
+CHT-MATA1748-0240,mata_1748,p.15,4,Chzap,tsap,Animal cuadrúpedo que come lo que siembran en las chacras (3SG.mammal),3SG.mammal,attested,tsap,paradigm,high
+CHT-MATA1748-0241,mata_1748,p.15,5,Quichzap,kitsap,Animal cuadrúpedo que come lo que siembran en las chacras (1PL-mammal),1PL-mammal,attested,ki-tsap,paradigm,high
+CHT-MATA1748-0242,mata_1748,p.15,6,Michzapha,mitsapha,Animal cuadrúpedo que come lo que siembran en las chacras (2SG.M-mammal-PL),2SG.M-mammal-PL,attested,mi-tsap-ha,paradigm,high
+CHT-MATA1748-0243,mata_1748,p.15,7,Ychzap,itsap,Animal cuadrúpedo que come lo que siembran en las chacras (3PL-mammal),3PL-mammal,attested,i-tsap,paradigm,high
+CHT-MATA1748-0244,mata_1748,p.15,8,Yoch,yoch,Cuy,guinea.pig,attested,yoch,word,high
+CHT-MATA1748-0245,mata_1748,p.15,9,Achzoch,atsoch,Cuy (1SG-guinea.pig),1SG-guinea.pig,attested,a-tsoch,paradigm,high
+CHT-MATA1748-0246,mata_1748,p.15,10,Michzoch,mitsoch,Cuy (2SG.M-guinea.pig),2SG.M-guinea.pig,attested,mi-tsoch,paradigm,high
+CHT-MATA1748-0247,mata_1748,p.15,11,Chzoch,tsoch,Cuy (3SG.guinea.pig),3SG.guinea.pig,attested,tsoch,paradigm,high
+CHT-MATA1748-0248,mata_1748,p.15,12,Quichzoch,kitsoch,Cuy (1PL-guinea.pig),1PL-guinea.pig,attested,ki-tsoch,paradigm,high
+CHT-MATA1748-0249,mata_1748,p.15,13,Michzochja,mitsochha,Cuy (2SG.M-guinea.pig-PL),2SG.M-guinea.pig-PL,attested,mi-tsoch-ha,paradigm,high
+CHT-MATA1748-0250,mata_1748,p.15,14,Ychzoch,itsoch,Cuy (3PL-guinea.pig),3PL-guinea.pig,attested,i-tsoch,paradigm,high
+CHT-MATA1748-0251,mata_1748,p.15,15,Yuch,yuch,Racacha,arracacha,attested,yuch,word,high
+CHT-MATA1748-0252,mata_1748,p.15,16,Achzuch,atsuch,Racacha (1SG-arracacha),1SG-arracacha,attested,a-tsuch,paradigm,high
+CHT-MATA1748-0253,mata_1748,p.15,17,Muchzuch,mutsuch,Racacha (2SG.M-arracacha),2SG.M-arracacha,attested,mu-tsuch,paradigm,high
+CHT-MATA1748-0254,mata_1748,p.15,18,Chzuch,tsuch,Racacha (3SG.arracacha),3SG.arracacha,attested,tsuch,paradigm,high
+CHT-MATA1748-0255,mata_1748,p.15,19,Cuchzuch,kutsuch,Racacha (1PL-arracacha),1PL-arracacha,attested,ku-tsuch,paradigm,high
+CHT-MATA1748-0256,mata_1748,p.15,20,Muchzuchja,mutsuchha,Racacha (2SG.M-arracacha-PL),2SG.M-arracacha-PL,attested,mu-tsuch-ha,paradigm,high
+CHT-MATA1748-0257,mata_1748,p.15,21,Uchzuch,utsuch,Racacha (3PL-arracacha),3PL-arracacha,attested,u-tsuch,paradigm,high
+CHT-MATA1748-0258,mata_1748,p.15,22,Yuxam,yusham,Armadillo de tierra,land.armadillo,attested,yusham,word,high
+CHT-MATA1748-0259,mata_1748,p.15,23,Atuxam,atusham,Armadillo de tierra (1SG-land.armadillo),1SG-land.armadillo,attested,a-tusham,paradigm,high
+CHT-MATA1748-0260,mata_1748,p.15,24,Mutuxam,mutusham,Armadillo de tierra (2SG.M-land.armadillo),2SG.M-land.armadillo,attested,mu-tusham,paradigm,high
+CHT-MATA1748-0261,mata_1748,p.15,25,Tuxam,tusham,Armadillo de tierra (3SG.land.armadillo),3SG.land.armadillo,attested,tusham,paradigm,high
+CHT-MATA1748-0262,mata_1748,p.15,26,Cutuxam,kutusham,Armadillo de tierra (1PL-land.armadillo),1PL-land.armadillo,attested,ku-tusham,paradigm,high
+CHT-MATA1748-0263,mata_1748,p.15,27,Mutuxamha,mutushamha,Armadillo de tierra (2SG.M-land.armadillo-PL),2SG.M-land.armadillo-PL,attested,mu-tusham-ha,paradigm,high
+CHT-MATA1748-0264,mata_1748,p.15,28,Utuxam,utusham,Armadillo de tierra (3PL-land.armadillo),3PL-land.armadillo,attested,u-tusham,paradigm,high
+CHT-MATA1748-0265,mata_1748,p.1,1,ngaan,ngaan,aquel me haze,3SG.1SG-do,attested,ng-aan,word,high
+CHT-MATA1748-0266,mata_1748,p.1,2,ngip,ngip,cosa seca,dry.thing,attested,ngip,word,high
+CHT-MATA1748-0267,mata_1748,p.1,3,Milongoque,milongoke,tu lo hizieras,2SG-do-COND,attested,mi-long-oke,word,high
+CHT-MATA1748-0268,mata_1748,p.3,1,Jayu,hayu,"El hombre, ò gente (Nom.)",person,attested,hayu,paradigm,high
+CHT-MATA1748-0269,mata_1748,p.3,2,Jayutup,hayutup,"El hombre, ò gente (Nom. Erg.)",person-ERG,attested,hayu-tup,paradigm,high
+CHT-MATA1748-0270,mata_1748,p.3,3,Jayulou,hayulou,"Del hombre, ò de la gente (Gen.)",person-GEN,attested,hayu-lou,paradigm,high
+CHT-MATA1748-0271,mata_1748,p.3,4,Jayuhe,hayuhe,Para el hombre (Dat.),person-BEN,attested,hayu-he,paradigm,high
+CHT-MATA1748-0272,mata_1748,p.3,5,Jayuge,hayuge,Para el hombre (Dat. var.),person-BEN,attested,hayu-ge,paradigm,high
+CHT-MATA1748-0273,mata_1748,p.3,6,Jayute,hayute,Al hombre / En el hombre (Acc./Loc.),person-LOC,attested,hayu-te,paradigm,high
+CHT-MATA1748-0274,mata_1748,p.3,7,Jayutu,hayutu,Al hombre (Acc. anim.),person-ALL,attested,hayu-tu,paradigm,high
+CHT-MATA1748-0275,mata_1748,p.3,8,Jayuey,hayuei,Ola hombre (Voc. M),person-VOC.M,attested,hayu-ei,paradigm,high
+CHT-MATA1748-0276,mata_1748,p.3,9,Jayupey,hayupei,Ola muger (Voc. F),person-VOC.F,attested,hayu-pei,paradigm,high
+CHT-MATA1748-0277,mata_1748,p.3,10,Nuntep,nuntep,"De varon, ò por obra de varon (Abl.)",man-ABL,attested,nun-tep,paradigm,high
+CHT-MATA1748-0278,mata_1748,p.3,11,Jayupat,hayupat,"Por, ò por amor, ò por causa del hombre",person-INS/CAUS,attested,hayu-pat,paradigm,high
+CHT-MATA1748-0279,mata_1748,p.3,12,Mech pat illocti,mech pat illokti,"Lo apaleò, ò dio con palo",stick INS 3SG.hit-PST,attested,mech pat illok-ti,sentence,high
+CHT-MATA1748-0280,mata_1748,p.3,13,Jayunic,hayunik,Con el hombre (Com.),person-COM,attested,hayu-nik,paradigm,high
+CHT-MATA1748-0281,mata_1748,p.3,14,Xocatlolte,shokatlolte,"En la ribera, ò orilla del rio",river-bank-LOC,attested,shokat-lol-te,word,high
+CHT-MATA1748-0282,mata_1748,p.3,15,Chijalol,chihalol,"Ellos entre si, ò mutuamente",3PL-RECP,attested,chiha-lol,word,high
+CHT-MATA1748-0283,mata_1748,p.4,1,Nunlol,nunlol,Los varones (Nom. Pl.),man-PL,attested,nun-lol,paradigm,high
+CHT-MATA1748-0284,mata_1748,p.4,2,Nunlolloula,nunlolloula,De los varones (Gen. Pl.),man-PL-GEN,attested,nun-lol-loula,paradigm,high
+CHT-MATA1748-0285,mata_1748,p.4,3,Nunlolge,nunlolge,Para los varones (Dat. Pl.),man-PL-BEN,attested,nun-lol-ge,paradigm,high
+CHT-MATA1748-0286,mata_1748,p.4,4,Nunlolte,nunlolte,A los varones / En los varones,man-PL-LOC,attested,nun-lol-te,paradigm,high
+CHT-MATA1748-0287,mata_1748,p.4,5,Ah nun,ah nun,O varon (Voc.),EXCL man,attested,ah nun,phrase,high
+CHT-MATA1748-0288,mata_1748,p.4,6,Nuney,nunei,Ola varones (Voc. M),man-VOC.M,attested,nun-ei,paradigm,high
+CHT-MATA1748-0289,mata_1748,p.4,7,Yllapey,illapei,Ola mugeres (Voc. F),woman-VOC.F,attested,illa-pei,paradigm,high
+CHT-MATA1748-0290,mata_1748,p.4,8,Nunloltep,nunloltep,Por causa de los varones,man-PL-CAUS,attested,nun-lol-tep,paradigm,high
+CHT-MATA1748-0291,mata_1748,p.4,9,Nunlolmanap,nunlolmanap,De los varones (Abl.),man-PL-ABL,attested,nun-lol-manap,paradigm,high
+CHT-MATA1748-0292,mata_1748,p.4,10,Nunlolmec,nunlolmek,Con los varones (Com.),man-PL-COM,attested,nun-lol-mek,paradigm,high
+CHT-MATA1748-0293,mata_1748,p.5,1,Liman ne Jayu Ychip pupom pat ñantumila chetan,liman ne hayu ichip pupom pat ñantumila chetan,Las casas de los Indios de la sierra están cubiertas con paja,highland GEN person 3PL.house straw INS cover-PTCP COP.3PL,attested,liman ne hayu i-chip pupom pat ñantumila chet-an,sentence,medium
+CHT-MATA1748-0294,mata_1748,p.5,2,Mec micolhactan,mek mikolhaktan,Todos vosotros morireis,all 2PL-die-FUT,attested,mek mi-kol-hakt-an,sentence,high
+CHT-MATA1748-0295,mata_1748,p.5,3,nguch pullem,nguch pullem,Padre è hijo,3SG.father CORR,attested,nguch pullem,phrase,high
+CHT-MATA1748-0296,mata_1748,p.5,4,Mul pullem,mul pullem,Hijo y padre,3SG.son CORR,attested,m-ul pullem,phrase,high
+CHT-MATA1748-0297,mata_1748,p.5,5,nguech pullem,ngech pullem,Madre è hija,3SG.mother CORR,attested,ngech pullem,phrase,high
+CHT-MATA1748-0298,mata_1748,p.5,6,ñu pullem,ñu pullem,Hija y madre,daughter CORR,attested,ñu pullem,phrase,high
+CHT-MATA1748-0299,mata_1748,p.5,7,Mulluch pullem,mulluch pullem,Marido y muger,husband CORR,attested,mulluch pullem,phrase,high
+CHT-MATA1748-0300,mata_1748,p.5,8,Anameccam Jayu putamte yton,anamekkam hayu putamte iton,Quantos indios ay en el Pueblo?,how.many-Q person town-LOC 3PL-be,attested,anamek-kam hayu putam-te i-ton,sentence,high
+CHT-MATA1748-0301,mata_1748,p.5,9,Comec chetan,komek chetan,Ay tantos como estos,so.many COP.3PL,attested,komek chet-an,phrase,high
+CHT-MATA1748-0302,mata_1748,p.6,1,Manmin chech chectan,manmin chech chektan,"Igualmente son, ò están blancos",equally white COP.3PL,attested,manmin chech chekt-an,sentence,high
+CHT-MATA1748-0303,mata_1748,p.6,2,Matê chal chectan,mate chal chektan,"Igualmente son, ò están negros",equally black COP.3PL,attested,mate chal chekt-an,sentence,high
+CHT-MATA1748-0304,mata_1748,p.6,3,Manmin chimcollan,manmin chimkollan,Igualmente se aman,equally 3PL-RECP-love,attested,manmin chi-m-koll-an,sentence,high
+CHT-MATA1748-0305,mata_1748,p.6,4,Matê chipchan,mate chipchan,Vienen juntos,together 3PL-come,attested,mate chi-pch-an,sentence,high
+CHT-MATA1748-0306,mata_1748,p.6,5,Matell chipiipan,matell chipiipan,Igualmente trabajan,equally 3PL-work,attested,matell chi-piip-an,sentence,high
+CHT-MATA1748-0307,mata_1748,p.6,6,Mamontell chipahatan,mamontell chipahatan,Vienen bajando juntos,together 3PL-descend,attested,mamontell chi-pahat-an,sentence,high
+CHT-MATA1748-0308,mata_1748,p.6,7,Allec libra cuca pat atzochoc ampi,allek libra kuka pat atsochok ampi,Con diez libras de coca compré mis calzones,ten pound coca INS 1SG-trousers 1SG-buy,attested,allek libra kuka pat a-tsochok a-mpi,sentence,medium
+CHT-MATA1748-0309,mata_1748,p.6,8,Pê,pe,"Cabellos, lanas, ò pelos, y plumas",hair/feather,attested,pe,word,high
+CHT-MATA1748-0310,mata_1748,p.6,9,Apê,ape,Mis cabellos,1SG-hair,attested,a-pe,word,high
+CHT-MATA1748-0311,mata_1748,p.6,10,Ñachê,ñache,Ojos,eye,attested,ñache,word,high
+CHT-MATA1748-0312,mata_1748,p.6,11,Añache,añache,Mis ojos,1SG-eye,attested,a-ñache,word,high
+CHT-MATA1748-0313,mata_1748,p.6,12,Nem,nem,Manos,hand,attested,nem,word,high
+CHT-MATA1748-0314,mata_1748,p.6,13,Anem,anem,Mis manos,1SG-hand,attested,a-nem,word,high
+CHT-MATA1748-0315,mata_1748,p.6,14,anchel pê,anchel pe,Un cabello,one-CLF hair,attested,an-chel pe,phrase,high
+CHT-MATA1748-0316,mata_1748,p.6,15,Anchel anemte,anchel anemte,En una de mis manos,one-CLF 1SG-hand-LOC,attested,an-chel a-nem-te,phrase,high
+CHT-MATA1748-0317,mata_1748,p.7,1,"Luis llaui, Pedrovâ chipte ton","luis llaui, pedrova chipte ton","Luis se fué, pero Pedro en casa está",Luis go-PST Pedro-TOP house-LOC be,attested,luis llaui pedro-wa chip-te ton,sentence,high
+CHT-MATA1748-0318,mata_1748,p.7,2,"Pedro llaui, Luissa chipte ton","pedro llaui, luissa chipte ton","Pedro se fué, pero Luis en casa está",Pedro go-PST Luis-TOP house-LOC be,attested,pedro llaui luis-sa chip-te ton,sentence,high
+CHT-MATA1748-0319,mata_1748,p.7,3,Elefantea atchel mech ñante spilmon nonap ñan,elefantea atchel mech ñante spilmon nonap ñan,El elefante duerme recostado sobre un árbol,elephant-TOP one-CLF tree on lean-PTCP sleep-PTCP be,attested,elefante-a at-chel mech ñan-te spilmon nonap ñan,sentence,medium
+CHT-MATA1748-0320,mata_1748,p.8,1,Mimeñarico vâ,mimeñariko va,Si quieres,2SG-want-COND TOP,attested,mi-meñar-iko wa,phrase,high
+CHT-MATA1748-0321,mata_1748,p.8,2,Mimeñongoque vâ,mimeñongoke va,Si quisieras,2SG-want-IRR TOP,attested,mi-meñong-oke wa,phrase,high
+CHT-MATA1748-0322,mata_1748,p.8,3,Juan tup Pedro llami,wan tup pedro llami,Juan mató a Pedro,Juan ERG Pedro kill-PST,attested,huan tup pedro llam-i,sentence,high
+CHT-MATA1748-0323,mata_1748,p.8,4,Oc alou,ok alou,Mio,1SG 1SG-GEN,attested,ok a-lou,paradigm,high
+CHT-MATA1748-0324,mata_1748,p.8,5,Mimilou,mimilou,Tuyo,2SG-GEN,attested,mi-mi-lou,paradigm,high
+CHT-MATA1748-0325,mata_1748,p.8,6,Sailou,sailou,Suyo,3SG-GEN,attested,sai-lou,paradigm,high
+CHT-MATA1748-0326,mata_1748,p.8,7,Quihaquilou,kihakilou,Nuestro,1PL-GEN,attested,kiha-ki-lou,paradigm,high
+CHT-MATA1748-0327,mata_1748,p.8,8,Mimilouha,mimilouha,Vuestro,2PL-GEN-PL,attested,mi-mi-lou-ha,paradigm,high
+CHT-MATA1748-0328,mata_1748,p.8,9,Chihaloula,chihaloula,Suyo de ellos,3PL-GEN,attested,chiha-loula,paradigm,high
+CHT-MATA1748-0329,mata_1748,p.8,10,Ol ylouhuamco â,ol ilouwamko a,Cuyo es esto?,DEM whose-Q TOP,attested,ol ilou-wam-ko a,sentence,medium
+CHT-MATA1748-0330,mata_1748,p.8,11,Oc alou ngallajan,ok alou ngallahan,"Me lleva lo mio, ò lo que es mio",1SG 1SG-GEN 3SG.1SG-take,attested,ok a-lou ng-allahan,sentence,high
+CHT-MATA1748-0331,mata_1748,p.247,1,Mallà,malla,Cosa cruda,raw.thing,attested,malla,word,high
+CHT-MATA1748-0332,mata_1748,p.247,2,Hín,hin,Cosa verde,green.thing,attested,hin,word,high
+CHT-MATA1748-0333,mata_1748,p.247,3,Patôp,patop,Derecho,straight/right,attested,patop,word,high
+CHT-MATA1748-0334,mata_1748,p.247,4,Amot ngapiptocan,amot ngapiptokan,Aquel me quita mi honra,1SG-honor 3SG.1SG-remove-PRS,attested,a-mot ng-apiptok-an,sentence,high
+CHT-MATA1748-0335,mata_1748,p.248,1,ngapiptoquen,ngapiptoken,Me la quitó,3SG.1SG-remove-PST,attested,ng-apiptok-en,word,high
+CHT-MATA1748-0336,mata_1748,p.248,2,Ctchge ngaon,ktchge ngaon,Me levantó falso testimonio,falsehood-BEN 3SG.1SG-do,attested,ktch-ge ng-aon,phrase,medium
+CHT-MATA1748-0337,mata_1748,p.248,3,Angan,angan,Yo estoy,1SG-be,attested,a-ngan,word,high
+CHT-MATA1748-0338,mata_1748,p.248,4,Angten,angten,"Yo le sustento, ò mantengo",1SG-sustain,attested,a-ngten,word,high
+CHT-MATA1748-0339,mata_1748,p.249,1,Apizoncho,apisoncho,Pueblo cholón (topónimo),toponym: Apizoncho,attested,apisoncho,word,high
+CHT-MATA1748-0340,mata_1748,p.249,2,Xuñante,shuñante,Pueblo cholón (topónimo),toponym: Xuñante,attested,shuñan-te,word,high
+CHT-MATA1748-0341,mata_1748,p.249,3,Utchinaman,utchinaman,Pueblo cholón (topónimo),toponym: Utchinaman,attested,utchinaman,word,high
+CHT-MATA1748-0342,mata_1748,p.249,4,Chalamuy,chalamui,Pueblo cholón (topónimo),toponym: Chalamuy,attested,chalamui,word,high
+CHT-MATA1748-0343,mata_1748,p.249,5,Chillancuy,chillankui,Pueblo cholón (topónimo),toponym: Chillancuy,attested,chillankui,word,high
+CHT-MATA1748-0344,mata_1748,p.249,6,Xenguimal,shengimal,Pueblo cholón (topónimo),toponym: Xenguimal,attested,shengimal,word,high
+CHT-MATA1748-0345,mata_1748,p.249,7,Jallipñatch,hallipñatch,Pueblo cholón (topónimo),toponym: Jallipñatch,attested,hallipñatch,word,medium
+CHT-MATA1748-0346,mata_1748,p.249,8,Ytziuat,itsiuat,Pueblo cholón (topónimo),toponym: Ytziuat,attested,itsiuat,word,medium
+CHT-MATA1748-0347,mata_1748,p.249,9,Zalcot,salkot,Pueblo cholón (topónimo),toponym: Zalcot,attested,sal-kot,word,high
+CHT-MATA1748-0348,mata_1748,p.249,10,Jopeytè,hopeyte,Pueblo cholón (topónimo),toponym: Jopeyte,attested,hopei-te,word,high
+CHT-MATA1748-0349,mata_1748,p.22,1,Oc nic,ok nik,Conmigo,1SG COM,attested,ok nik,paradigm,high
+CHT-MATA1748-0350,mata_1748,p.22,2,Minic,minik,Contigo,2SG-COM,attested,mi-nik,paradigm,high
+CHT-MATA1748-0351,mata_1748,p.22,3,Sanic,sanik,Con él,3SG-COM,attested,sa-nik,paradigm,high
+CHT-MATA1748-0352,mata_1748,p.22,4,Quihanic,kihanik,Con nosotros,1PL-COM,attested,kiha-nik,paradigm,high
+CHT-MATA1748-0353,mata_1748,p.22,5,Quinec,kinek,Con nosotros (var.),1PL-COM,attested,ki-nek,paradigm,high
+CHT-MATA1748-0354,mata_1748,p.22,6,Minahanic,minahanik,Con vosotros,2PL-COM,attested,minaha-nik,paradigm,high
+CHT-MATA1748-0355,mata_1748,p.22,7,Minecja,minekha,Con vosotros (var.),2PL-COM-PL,attested,mi-nek-ha,paradigm,high
+CHT-MATA1748-0356,mata_1748,p.22,8,Ynec,inek,Con ellos,3PL-COM,attested,i-nek,paradigm,high
+CHT-MATA1748-0357,mata_1748,p.22,9,Atû,atu,A mí,1SG-ALL,attested,a-tu,paradigm,high
+CHT-MATA1748-0358,mata_1748,p.22,10,Mutu,mutu,A ti,2SG-ALL,attested,mu-tu,paradigm,high
+CHT-MATA1748-0359,mata_1748,p.22,11,Satu,satu,A él,3SG-ALL,attested,sa-tu,paradigm,high
+CHT-MATA1748-0360,mata_1748,p.22,12,Cutû,kutu,A nosotros,1PL-ALL,attested,ku-tu,paradigm,high
+CHT-MATA1748-0361,mata_1748,p.22,13,Mutûha,mutuha,A vosotros,2PL-ALL-PL,attested,mu-tu-ha,paradigm,high
+CHT-MATA1748-0362,mata_1748,p.22,14,Utû,utu,A ellos,3PL-ALL,attested,u-tu,paradigm,high
+CHT-MATA1748-0363,mata_1748,p.22,15,Dios tupat michicnocqui,dios tupat michiknokki,Teme a Dios,God ABL 2SG-fear-IMP,attested,dios tupat mi-chiknok-ki,sentence,high
+CHT-MATA1748-0364,mata_1748,p.22,16,Tupat majac mionoqui,tupat mahak mionoki,Guárdate de él,ABL carefully 2SG-guard-IMP,attested,tupat mahak mi-ono-ki,sentence,high
+CHT-MATA1748-0365,mata_1748,p.23,1,Nunjayu,nunhayu,Hombre (varón),male-person,attested,nun-hayu,word,high
+CHT-MATA1748-0366,mata_1748,p.23,2,Jayunun,hayunun,"Hombre (varón, var.)",person-male,attested,hayu-nun,word,high
+CHT-MATA1748-0367,mata_1748,p.23,3,Ylajayu,ilahayu,Mujer,female-person,attested,ila-hayu,word,high
+CHT-MATA1748-0368,mata_1748,p.23,4,Nun pullup,nun pullup,Muchacho o muchachos,male youth,attested,nun pullup,phrase,high
+CHT-MATA1748-0369,mata_1748,p.23,5,Yla pullup,ila pullup,Muchacha o muchachas,female youth,attested,ila pullup,phrase,high
+CHT-MATA1748-0370,mata_1748,p.23,6,Cuchi nun,kuchi nun,Puerco (macho),pig male,attested,kuchi nun,phrase,high
+CHT-MATA1748-0371,mata_1748,p.23,7,Cuchi yla,kuchi ila,Puerca (hembra),pig female,attested,kuchi ila,phrase,high
+CHT-MATA1748-0372,mata_1748,p.23,8,Atallpa nun,atallpa nun,Gallo,chicken male,attested,atallpa nun,phrase,high
+CHT-MATA1748-0373,mata_1748,p.23,9,Atallpa yla,atallpa ila,Gallina,chicken female,attested,atallpa ila,phrase,high
+CHT-MATA1748-0374,mata_1748,p.23,10,Papayunun,papayunun,El papayo macho,papaya-male,attested,papayu-nun,word,high
+CHT-MATA1748-0375,mata_1748,p.23,11,Papayuila,papayuila,El papayo hembra,papaya-female,attested,papayu-ila,word,high
+CHT-MATA1748-0376,mata_1748,p.23,12,Ulluquiou nunô,ullukiou nuno,El perdigón (macho),partridge male-M,attested,ullukiou nun-o,phrase,high
+CHT-MATA1748-0377,mata_1748,p.23,13,Ulluquiou ilaco,ullukiou ilako,La perdiz (hembra),partridge female-F,attested,ullukiou ila-ko,phrase,high
+CHT-MATA1748-0378,mata_1748,p.26,1,Acôtte,akotte,Yo sea,1SG-be-FUT/IMP,attested,a-kot-te,paradigm,high
+CHT-MATA1748-0379,mata_1748,p.26,2,Micôtte,mikotte,Tú seas,2SG.M-be-FUT/IMP,attested,mi-kot-te,paradigm,high
+CHT-MATA1748-0380,mata_1748,p.26,3,Acottoque,akottoke,Yo fuera,1SG-be-OPT,attested,a-kot-toke,paradigm,high
+CHT-MATA1748-0381,mata_1748,p.26,4,Acotteque,akotteke,Yo fuera (var.),1SG-be-OPT,attested,a-kot-teke,paradigm,high
+CHT-MATA1748-0382,mata_1748,p.26,5,Agolengoque,agolengoke,Yo le amara,1SG-love-OPT,attested,a-goleng-oke,paradigm,high
+CHT-MATA1748-0383,mata_1748,p.26,6,Agolecteque,agolekteke,Yo le amara (var.),1SG-love-OPT,attested,a-golek-teke,paradigm,high
+CHT-MATA1748-0384,mata_1748,p.26,7,Asinahjoque,asinahhoke,Yo le oyera,1SG-hear-OPT,attested,a-sinah-hoke,paradigm,high
+CHT-MATA1748-0385,mata_1748,p.26,8,Asinahteque,asinahteke,Yo le oyera (var.),1SG-hear-OPT,attested,a-sinah-teke,paradigm,high
+CHT-MATA1748-0386,mata_1748,p.26,9,Atachoque,atachoke,Yo lo viera,1SG-see-OPT,attested,a-tach-oke,paradigm,high
+CHT-MATA1748-0387,mata_1748,p.26,10,Atasteque,atasteke,Yo lo viera (var.),1SG-see-OPT,attested,a-tas-teke,paradigm,high
+CHT-MATA1748-0388,mata_1748,p.27,1,Pactan,paktan,"Ser, haber, estar, tener (impers.)",COP.IMPERS,attested,pakt-an,word,high
+CHT-MATA1748-0389,mata_1748,p.27,2,Checho nic actan,checho nik aktan,Tengo plata,silver COM 1SG-be,attested,checho nik a-kt-an,sentence,high
+CHT-MATA1748-0390,mata_1748,p.27,3,Inchanam mimot nic mectan,inchanam mimot nik mektan,¿Qué nombre tienes o cómo te llamas?,what-Q 2SG-name COM 2SG-be,attested,inchan-am mi-mot nik me-kt-an,sentence,high
+CHT-MATA1748-0391,mata_1748,p.27,4,Pedro namot nic actan,pedro namot nik aktan,Llámome Pedro,Pedro 1SG.name COM 1SG-be,attested,pedro namot nik a-kt-an,sentence,high
+CHT-MATA1748-0392,mata_1748,p.27,5,Apactan,apaktan,Tener (personal),1SG-have,attested,a-pakt-an,word,high
+CHT-MATA1748-0393,mata_1748,p.28,1,Heey apactan,heei apaktan,Sí tengo,yes 1SG-have,attested,heei a-pakt-an,phrase,high
+CHT-MATA1748-0394,mata_1748,p.28,2,Ma apactan,ma apaktan,No tengo,NEG 1SG-have,attested,ma a-pakt-an,phrase,high
+CHT-MATA1748-0395,mata_1748,p.28,3,Menel macotanle,menel makotanle,¿Tienes yuca?,2SG-EP-manioc 2SG-have-Q,attested,me-n-el ma-kot-an-le,sentence,high
+CHT-MATA1748-0396,mata_1748,p.28,4,Aton,aton,Tengo,1SG-have,attested,a-ton,paradigm,high
+CHT-MATA1748-0397,mata_1748,p.28,5,Maton,maton,Tienes,2SG-have,attested,ma-ton,paradigm,high
+CHT-MATA1748-0398,mata_1748,p.28,6,Taton,taton,Tiene,3SG-have,attested,ta-ton,paradigm,high
+CHT-MATA1748-0399,mata_1748,p.28,7,Caton,katon,Tenemos,1PL-have,attested,ka-ton,paradigm,high
+CHT-MATA1748-0400,mata_1748,p.28,8,"Checho chiu, puillquitz chiu pit actan","checho chiu, puillkits chiu pit aktan",No tengo plata ni oro,silver PRIV gold PRIV ADD 1SG-be,attested,checho chiu puillkits chiu pit a-kt-an,sentence,high
+CHT-MATA1748-0401,mata_1748,p.29,1,Actan,aktan,Yo soy,1SG-be-PRS,attested,a-kt-an,paradigm,high
+CHT-MATA1748-0402,mata_1748,p.29,2,Mectan,mektan,Tú eres (hombre),2SG.M-be-PRS,attested,me-kt-an,paradigm,high
+CHT-MATA1748-0403,mata_1748,p.29,3,Pectan,pektan,Tú eres (mujer),2SG.F-be-PRS,attested,pe-kt-an,paradigm,high
+CHT-MATA1748-0404,mata_1748,p.29,4,Cotan,kotan,Aquel es,3SG.be-PRS,attested,kot-an,paradigm,high
+CHT-MATA1748-0405,mata_1748,p.29,5,Quectan,kektan,Nosotros somos,1PL-be-PRS,attested,ke-kt-an,paradigm,high
+CHT-MATA1748-0406,mata_1748,p.29,6,Mectihan,mektihan,Vosotros sois,2PL-be-PL-PRS,attested,me-kt-ih-an,paradigm,high
+CHT-MATA1748-0407,mata_1748,p.29,7,Chectan,chektan,Aquellos son,3PL-be-PRS,attested,che-kt-an,paradigm,high
+CHT-MATA1748-0408,mata_1748,p.29,8,Acti,akti,"Yo era, fui, he sido",1SG-be-PST,attested,a-kt-i,paradigm,high
+CHT-MATA1748-0409,mata_1748,p.29,9,Acten,akten,"Yo era, fui (var.)",1SG-be-PST,attested,a-kt-en,paradigm,high
+CHT-MATA1748-0410,mata_1748,p.29,10,Mecti,mekti,"Tú eras, fuiste",2SG.M-be-PST,attested,me-kt-i,paradigm,high
+CHT-MATA1748-0411,mata_1748,p.29,11,Mecten,mekten,"Tú eras, fuiste (var.)",2SG.M-be-PST,attested,me-kt-en,paradigm,high
+CHT-MATA1748-0412,mata_1748,p.29,12,Coti,koti,"Aquel era, fue",3SG.be-PST,attested,kot-i,paradigm,high
+CHT-MATA1748-0413,mata_1748,p.29,13,Coten,koten,"Aquel era, fue (var.)",3SG.be-PST,attested,kot-en,paradigm,high
+CHT-MATA1748-0414,mata_1748,p.29,14,Quecti,kekti,"Nosotros éramos, fuimos",1PL-be-PST,attested,ke-kt-i,paradigm,high
+CHT-MATA1748-0415,mata_1748,p.29,15,Quecten,kekten,Nosotros éramos (var.),1PL-be-PST,attested,ke-kt-en,paradigm,high
+CHT-MATA1748-0416,mata_1748,p.29,16,Mectiha,mektiha,"Vosotros erais, fuisteis",2PL-be-PL,attested,me-kt-iha,paradigm,high
+CHT-MATA1748-0417,mata_1748,p.29,17,Checti,chekti,"Aquellos eran, fueron",3PL-be-PST,attested,che-kt-i,paradigm,high
+CHT-MATA1748-0418,mata_1748,p.29,18,Checten,chekten,Aquellos eran (var.),3PL-be-PST,attested,che-kt-en,paradigm,high
+CHT-MATA1748-0419,mata_1748,p.29,19,Actiyê,aktiye,Yo había sido,1SG-be-PLUP,attested,a-kt-iye,paradigm,high
+CHT-MATA1748-0420,mata_1748,p.29,20,Actiate,aktiate,Yo había sido (var.),1SG-be-PLUP,attested,a-kt-iate,paradigm,high
+CHT-MATA1748-0421,mata_1748,p.29,21,Mectiyê,mektiye,Tú habías sido (hombre),2SG.M-be-PLUP,attested,me-kt-iye,paradigm,high
+CHT-MATA1748-0422,mata_1748,p.29,22,Pectiyê,pektiye,Tú habías sido (mujer),2SG.F-be-PLUP,attested,pe-kt-iye,paradigm,high
+CHT-MATA1748-0423,mata_1748,p.29,23,Cotiyê,kotiye,Aquel había sido,3SG.be-PLUP,attested,kot-iye,paradigm,high
+CHT-MATA1748-0424,mata_1748,p.29,24,Cotiate,kotiate,Aquel había sido (var.),3SG.be-PLUP,attested,kot-iate,paradigm,high
+CHT-MATA1748-0425,mata_1748,p.30,1,Quectiyê,kektiye,Nosotros habíamos sido,1PL-be-PLUP,attested,ke-kt-iye,paradigm,high
+CHT-MATA1748-0426,mata_1748,p.30,2,Quectiate,kektiate,Nosotros habíamos sido (var.),1PL-be-PLUP,attested,ke-kt-iate,paradigm,high
+CHT-MATA1748-0427,mata_1748,p.30,3,Mectihaque,mektihake,Vosotros habíais sido,2PL-be-PL-PLUP,attested,me-kt-ihake,paradigm,high
+CHT-MATA1748-0428,mata_1748,p.30,4,Chectiyê,chektiye,Aquellos habían sido,3PL-be-PLUP,attested,che-kt-iye,paradigm,high
+CHT-MATA1748-0429,mata_1748,p.30,5,Chectiate,chektiate,Aquellos habían sido (var.),3PL-be-PLUP,attested,che-kt-iate,paradigm,high
+CHT-MATA1748-0430,mata_1748,p.30,6,Acottan,akottan,Yo seré,1SG-be-FUT,attested,a-kot-tan,paradigm,high
+CHT-MATA1748-0431,mata_1748,p.30,7,Micottan,mikottan,Tú serás (hombre),2SG.M-be-FUT,attested,mi-kot-tan,paradigm,high
+CHT-MATA1748-0432,mata_1748,p.30,8,Picottan,pikottan,Tú serás (mujer),2SG.F-be-FUT,attested,pi-kot-tan,paradigm,high
+CHT-MATA1748-0433,mata_1748,p.30,9,Cottan,kottan,Aquel será,3SG.be-FUT,attested,kot-tan,paradigm,high
+CHT-MATA1748-0434,mata_1748,p.30,10,Quicottan,kikottan,Nosotros seremos,1PL-be-FUT,attested,ki-kot-tan,paradigm,high
+CHT-MATA1748-0435,mata_1748,p.30,11,Micothactan,mikothaktan,Vosotros seréis,2PL-be-PL-FUT,attested,mi-kot-haktan,paradigm,high
+CHT-MATA1748-0436,mata_1748,p.30,12,Chicottan,chikottan,Aquellos serán,3PL-be-FUT,attested,chi-kot-tan,paradigm,high
+CHT-MATA1748-0437,mata_1748,p.31,1,Micotti,mikotti,Sé tú,2SG.M-be-IMP,attested,mi-kot-ti,paradigm,high
+CHT-MATA1748-0438,mata_1748,p.31,2,Cothe,kothe,Sea aquel,3SG.be-IMP,attested,kot-he,paradigm,high
+CHT-MATA1748-0439,mata_1748,p.31,3,Quicotte,kikotte,Seamos nosotros,1PL-be-IMP,attested,ki-kot-te,paradigm,high
+CHT-MATA1748-0440,mata_1748,p.31,4,Micothac,mikothak,Sed vosotros,2PL-be-PL.IMP,attested,mi-kot-hak,paradigm,high
+CHT-MATA1748-0441,mata_1748,p.31,5,Micothacqui,mikothakki,Sed vosotros (var.),2PL-be-PL-IMP,attested,mi-kot-hakki,paradigm,high
+CHT-MATA1748-0442,mata_1748,p.31,6,Chicothe,chikothe,Sean aquellos,3PL-be-IMP,attested,chi-kot-he,paradigm,high
+CHT-MATA1748-0443,mata_1748,p.31,7,Incham acotte,incham akotte,¿Qué será de mí?,what-Q 1SG-be-FUT,attested,incham a-kot-te,sentence,high
+CHT-MATA1748-0444,mata_1748,p.31,8,Cotte,kotte,Aquel será,3SG.be-FUT,attested,kot-te,paradigm,high
+CHT-MATA1748-0445,mata_1748,p.31,9,Micothacte,mikothakte,Vosotros seréis (var.),2PL-be-PL-FUT,attested,mi-kot-hakte,paradigm,high
+CHT-MATA1748-0446,mata_1748,p.31,10,Chicotte,chikotte,Aquellos serán (var.),3PL-be-FUT,attested,chi-kot-te,paradigm,high
+CHT-MATA1748-0447,mata_1748,p.34,1,Micottoque,mikottoke,"Tú seas, fueras, serías",2SG.M-be-OPT,attested,mi-kot-toke,paradigm,high
+CHT-MATA1748-0448,mata_1748,p.34,2,Micotteque,mikotteke,Tú fueras (var.),2SG.M-be-OPT,attested,mi-kot-teke,paradigm,high
+CHT-MATA1748-0449,mata_1748,p.34,3,Cottoque,kottoke,"Aquel fuera, sería",3SG.be-OPT,attested,kot-toke,paradigm,high
+CHT-MATA1748-0450,mata_1748,p.34,4,Cotteque,kotteke,Aquel fuera (var.),3SG.be-OPT,attested,kot-teke,paradigm,high
+CHT-MATA1748-0451,mata_1748,p.34,5,Quicottoque,kikottoke,Nosotros fuéramos,1PL-be-OPT,attested,ki-kot-toke,paradigm,high
+CHT-MATA1748-0452,mata_1748,p.34,6,Quicotteque,kikotteke,Nosotros fuéramos (var.),1PL-be-OPT,attested,ki-kot-teke,paradigm,high
+CHT-MATA1748-0453,mata_1748,p.34,7,Micothangoque,mikothangoke,Vosotros fuerais,2PL-be-PL-OPT,attested,mi-kot-hangoke,paradigm,high
+CHT-MATA1748-0454,mata_1748,p.34,8,Micothacteque,mikothakteke,Vosotros fuerais (var.),2PL-be-PL-OPT,attested,mi-kot-hakteke,paradigm,high
+CHT-MATA1748-0455,mata_1748,p.34,9,Chicottoque,chikottoke,Aquellos fueran,3PL-be-OPT,attested,chi-kot-toke,paradigm,high
+CHT-MATA1748-0456,mata_1748,p.34,10,Chicotteque,chikotteke,Aquellos fueran (var.),3PL-be-OPT,attested,chi-kot-teke,paradigm,high
+CHT-MATA1748-0457,mata_1748,p.34,11,"Pallou micottoque va, ampeñoteque","pallou mikottoke wa, ampeñoteke","Si fueras bueno, yo te quisiera",good 2SG-be-OPT COND 1SG-2SG-love-OPT,attested,pallou mi-kot-toke wa a-mpeño-teke,sentence,high
+CHT-MATA1748-0458,mata_1748,p.34,12,"Juan pallou cottoque va, mulpit pallou cotteque","wan pallou kottoke wa, mulpit pallou kotteke","Si Juan fuera bueno, su hijo también lo fuera",Juan good be-OPT COND 3SG.son-ADD good be-OPT,attested,huan pallou kot-toke wa mul-pit pallou kot-teke,sentence,high
+CHT-MATA1748-0459,mata_1748,p.35,1,Pallou moc acottecot,pallou mok akottekot,Ojalá yo haya sido bueno,good OPT 1SG-be-OPT.PST,attested,pallou mok a-kot-tekot,sentence,high
+CHT-MATA1748-0460,mata_1748,p.35,2,Pallou moc micottecot,pallou mok mikottekot,Ojalá tú hayas sido bueno,good OPT 2SG-be-OPT.PST,attested,pallou mok mi-kot-tekot,sentence,high
+CHT-MATA1748-0461,mata_1748,p.44,1,Cotenap,kotenap,"Habiendo sido, en siendo",be-PTCP,attested,kot-enap,paradigm,high
+CHT-MATA1748-0462,mata_1748,p.44,2,Acotlamhe,akotlamhe,A ser (supino),1SG-be-PURP,attested,a-kot-lamhe,paradigm,high
+CHT-MATA1748-0463,mata_1748,p.44,3,Acottehe,akottehe,A ser (supino var.),1SG-be-PURP,attested,a-kot-tehe,paradigm,high
+CHT-MATA1748-0464,mata_1748,p.44,4,Alcalde acottehe alluan,alkalde akottehe alluan,Voy a ser Alcalde,mayor 1SG-be-PURP 1SG-go-PRS,attested,alkalde a-kot-tehe a-llu-an,sentence,high
+CHT-MATA1748-0465,mata_1748,p.44,5,Acotto,akotto,Digno de ser (1SG),1SG-be-GER,attested,a-kot-to,paradigm,high
+CHT-MATA1748-0466,mata_1748,p.44,6,Micotto,mikotto,Digno de ser (2SG),2SG-be-GER,attested,mi-kot-to,paradigm,high
+CHT-MATA1748-0467,mata_1748,p.44,7,Cotto,kotto,Digno de ser (3SG),3SG.be-GER,attested,kot-to,paradigm,high
+CHT-MATA1748-0468,mata_1748,p.44,8,Quicotto,kikotto,Digno de ser (1PL),1PL-be-GER,attested,ki-kot-to,paradigm,high
+CHT-MATA1748-0469,mata_1748,p.44,9,Chicotto,chikotto,Digno de ser (3PL),3PL-be-GER,attested,chi-kot-to,paradigm,high
+CHT-MATA1748-0470,mata_1748,p.44,10,Pallou quicotto cotan,pallou kikotto kotan,Tenemos obligación de ser buenos,good 1PL-be-GER COP,attested,pallou ki-kot-to kot-an,sentence,high
+CHT-MATA1748-0471,mata_1748,p.45,1,Acotto actan,akotto aktan,Yo puedo ser,1SG-be-GER 1SG-COP,attested,a-kot-to a-kt-an,phrase,high
+CHT-MATA1748-0472,mata_1748,p.45,2,Micotto mectan,mikotto mektan,Tú puedes ser,2SG-be-GER 2SG-COP,attested,mi-kot-to me-kt-an,phrase,high
+CHT-MATA1748-0473,mata_1748,p.45,3,Acotpan,akotpan,Yo no soy,1SG-be-NEG-PRS,attested,a-kot-pan,paradigm,high
+CHT-MATA1748-0474,mata_1748,p.45,4,Acotpanco,akotpanko,Yo no soy (var.),1SG-be-NEG-IND,attested,a-kot-panko,paradigm,high
+CHT-MATA1748-0475,mata_1748,p.45,5,Acti pitzo,akti pitso,Yo no era,1SG-be-PST NEG,attested,a-kt-i pitso,phrase,high
+CHT-MATA1748-0476,mata_1748,p.45,6,Acti pitzo actan,akti pitso aktan,Yo no habré sido,1SG-be-PST NEG 1SG-be,attested,a-kt-i pitso a-kt-an,phrase,high
+CHT-MATA1748-0477,mata_1748,p.48,1,Mengan,mengan,Tú estás,2SG-be.at,attested,me-ngan,paradigm,high
+CHT-MATA1748-0478,mata_1748,p.48,2,Quengan,kengan,Nosotros estamos,1PL-be.at,attested,ke-ngan,paradigm,high
+CHT-MATA1748-0479,mata_1748,p.48,3,Menguihan,mengihan,Vosotros estáis,2PL-be.at-PL,attested,me-ng-ihan,paradigm,high
+CHT-MATA1748-0480,mata_1748,p.48,4,Yton,iton,Aquellos están,3PL-be.at,attested,i-ton,paradigm,high
+CHT-MATA1748-0481,mata_1748,p.48,5,Angui,angi,"Yo estaba, estuve",1SG-be.at-PST,attested,a-ng-i,paradigm,high
+CHT-MATA1748-0482,mata_1748,p.48,6,Mengui,mengi,"Tú estabas, estuviste",2SG-be.at-PST,attested,me-ng-i,paradigm,high
+CHT-MATA1748-0483,mata_1748,p.48,7,Tongui,tongi,"Aquel estaba, estuvo",3SG.be.at-PST,attested,tong-i,paradigm,high
+CHT-MATA1748-0484,mata_1748,p.48,8,Quengui,kengi,Nosotros estábamos,1PL-be.at-PST,attested,ke-ng-i,paradigm,high
+CHT-MATA1748-0485,mata_1748,p.48,9,Menguiha,mengiha,Vosotros estabais,2PL-be.at-PL,attested,me-ng-iha,paradigm,high
+CHT-MATA1748-0486,mata_1748,p.48,10,Ytongui,itongi,Aquellos estaban,3PL-be.at-PST,attested,i-tong-i,paradigm,high
+CHT-MATA1748-0487,mata_1748,p.48,11,Anguiye,angiye,Yo había estado,1SG-be.at-PLUP,attested,a-ng-iye,paradigm,high
+CHT-MATA1748-0488,mata_1748,p.48,12,Menguiye,mengiye,Tú habías estado,2SG-be.at-PLUP,attested,me-ng-iye,paradigm,high
+CHT-MATA1748-0489,mata_1748,p.48,13,Tonguiye,tongiye,Aquel había estado,3SG.be.at-PLUP,attested,tong-iye,paradigm,high
+CHT-MATA1748-0490,mata_1748,p.48,14,Quenguiye,kengiye,Nosotros habíamos estado,1PL-be.at-PLUP,attested,ke-ng-iye,paradigm,high
+CHT-MATA1748-0491,mata_1748,p.48,15,Menguihaque,mengihake,Vosotros habíais estado,2PL-be.at-PL-PLUP,attested,me-ng-ihake,paradigm,high
+CHT-MATA1748-0492,mata_1748,p.48,16,Ytonguiye,itongiye,Aquellos habían estado,3PL-be.at-PLUP,attested,i-tong-iye,paradigm,high
+CHT-MATA1748-0493,mata_1748,p.49,1,Atontan,atontan,Yo estaré,1SG-be.at-FUT,attested,a-ton-tan,paradigm,high
+CHT-MATA1748-0494,mata_1748,p.49,2,Mitontan,mitontan,Tú estarás,2SG-be.at-FUT,attested,mi-ton-tan,paradigm,high
+CHT-MATA1748-0495,mata_1748,p.49,3,Tontan,tontan,Aquel estará,3SG.be.at-FUT,attested,ton-tan,paradigm,high
+CHT-MATA1748-0496,mata_1748,p.49,4,Quitontan,kitontan,Nosotros estaremos,1PL-be.at-FUT,attested,ki-ton-tan,paradigm,high
+CHT-MATA1748-0497,mata_1748,p.49,5,Mitonhactan,mitonhaktan,Vosotros estaréis,2PL-be.at-PL-FUT,attested,mi-ton-haktan,paradigm,high
+CHT-MATA1748-0498,mata_1748,p.49,6,Ytontan,itontan,Aquellos estarán,3PL-be.at-FUT,attested,i-ton-tan,paradigm,high
+CHT-MATA1748-0499,mata_1748,p.49,7,Mitonqui,mitonki,Está tú,2SG-be.at-IMP,attested,mi-ton-ki,paradigm,high
+CHT-MATA1748-0500,mata_1748,p.49,8,Tonhe,tonhe,Esté aquel,3SG.be.at-IMP,attested,ton-he,paradigm,high
+CHT-MATA1748-0501,mata_1748,p.49,9,Quitonte,kitonte,Estemos nosotros,1PL-be.at-IMP,attested,ki-ton-te,paradigm,high
+CHT-MATA1748-0502,mata_1748,p.49,10,Mitonhacqui,mitonhakki,Estad vosotros,2PL-be.at-PL-IMP,attested,mi-ton-hakki,paradigm,high
+CHT-MATA1748-0503,mata_1748,p.49,11,Ytonhe,itonhe,Estén aquellos,3PL-be.at-IMP,attested,i-ton-he,paradigm,high
+CHT-MATA1748-0504,mata_1748,p.49,12,Atongoque,atongoke,"Yo estuviera, estaría",1SG-be.at-OPT,attested,a-tong-oke,paradigm,high
+CHT-MATA1748-0505,mata_1748,p.49,13,Atonteque,atonteke,Yo estuviera (var.),1SG-be.at-OPT,attested,a-ton-teke,paradigm,high
+CHT-MATA1748-0506,mata_1748,p.49,14,Mitongoque,mitongoke,Tú estuvieras,2SG-be.at-OPT,attested,mi-tong-oke,paradigm,high
+CHT-MATA1748-0507,mata_1748,p.49,15,Mitonteque,mitonteke,Tú estuvieras (var.),2SG-be.at-OPT,attested,mi-ton-teke,paradigm,high
+CHT-MATA1748-0508,mata_1748,p.49,16,Tongoque,tongoke,Aquel estuviera,3SG.be.at-OPT,attested,tong-oke,paradigm,high
+CHT-MATA1748-0509,mata_1748,p.49,17,Tonteque,tonteke,Aquel estuviera (var.),3SG.be.at-OPT,attested,ton-teke,paradigm,high
+CHT-MATA1748-0510,mata_1748,p.49,18,Quitongoque,kitongoke,Nosotros estuviéramos,1PL-be.at-OPT,attested,ki-tong-oke,paradigm,high
+CHT-MATA1748-0511,mata_1748,p.49,19,Quitonteque,kitonteke,Nosotros estuviéramos (var.),1PL-be.at-OPT,attested,ki-ton-teke,paradigm,high
+CHT-MATA1748-0512,mata_1748,p.49,20,Mitonhangoque,mitonhangoke,Vosotros estuvierais,2PL-be.at-PL-OPT,attested,mi-ton-hangoke,paradigm,high
+CHT-MATA1748-0513,mata_1748,p.49,21,Mitonhacteque,mitonhakteke,Vosotros estuvierais (var.),2PL-be.at-PL-OPT,attested,mi-ton-hakteke,paradigm,high
+CHT-MATA1748-0514,mata_1748,p.49,22,Ytongoque,itongoke,Aquellos estuvieran,3PL-be.at-OPT,attested,i-tong-oke,paradigm,high
+CHT-MATA1748-0515,mata_1748,p.49,23,Ytonteque,itonteke,Aquellos estuvieran (var.),3PL-be.at-OPT,attested,i-ton-teke,paradigm,high
+CHT-MATA1748-0516,mata_1748,p.49,24,Atonhu,atonhu,Estando yo,1SG-be.at-SUBJ,attested,a-ton-hu,paradigm,high
+CHT-MATA1748-0517,mata_1748,p.49,25,Anguech,angech,Estando yo (var.),1SG-be.at-SUBJ,attested,a-ng-ech,paradigm,high
+CHT-MATA1748-0518,mata_1748,p.49,26,Mitonhu,mitonhu,Estando tú,2SG-be.at-SUBJ,attested,mi-ton-hu,paradigm,high
+CHT-MATA1748-0519,mata_1748,p.49,27,Menguech,mengech,Estando tú (var.),2SG-be.at-SUBJ,attested,me-ng-ech,paradigm,high
+CHT-MATA1748-0520,mata_1748,p.49,28,Tonhu,tonhu,Estando aquel,3SG.be.at-SUBJ,attested,ton-hu,paradigm,high
+CHT-MATA1748-0521,mata_1748,p.49,29,Quitonhu,kitonhu,Estando nosotros,1PL-be.at-SUBJ,attested,ki-ton-hu,paradigm,high
+CHT-MATA1748-0522,mata_1748,p.49,30,Mitonhach,mitonhach,Estando vosotros,2PL-be.at-PL.SUBJ,attested,mi-ton-hach,paradigm,high
+CHT-MATA1748-0523,mata_1748,p.54,1,Atonchen,atonchen,Yo estoy vagueando,1SG-wander-PRS,attested,a-tonch-en,paradigm,high
+CHT-MATA1748-0524,mata_1748,p.54,2,Mitonchen,mitonchen,Tú estás vagueando,2SG-wander-PRS,attested,mi-tonch-en,paradigm,high
+CHT-MATA1748-0525,mata_1748,p.54,3,Tonchen,tonchen,Aquel está vagueando,3SG.wander-PRS,attested,tonch-en,paradigm,high
+CHT-MATA1748-0526,mata_1748,p.54,4,Quitonchen,kitonchen,Nosotros estamos vagueando,1PL-wander-PRS,attested,ki-tonch-en,paradigm,high
+CHT-MATA1748-0527,mata_1748,p.54,5,Mitoncheyhan,mitoncheyhan,Vosotros estáis vagueando,2PL-wander-PL-PRS,attested,mi-tonch-eihan,paradigm,high
+CHT-MATA1748-0528,mata_1748,p.54,6,Ytonchen,itonchen,Aquellos están vagueando,3PL-wander-PRS,attested,i-tonch-en,paradigm,high
+CHT-MATA1748-0529,mata_1748,p.54,7,Atonchey,atonchei,Yo vagueé,1SG-wander-PST,attested,a-tonch-ei,paradigm,high
+CHT-MATA1748-0530,mata_1748,p.54,8,Atoncheyê,atoncheye,Yo había vagueado,1SG-wander-PLUP,attested,a-tonch-eiye,paradigm,high
+CHT-MATA1748-0531,mata_1748,p.54,9,Atonchestan,atonchestan,Yo vaguearé,1SG-wander-FUT,attested,a-tonch-estan,paradigm,high
+CHT-MATA1748-0532,mata_1748,p.54,10,Mitonchestan,mitonchestan,Tú vaguearás,2SG-wander-FUT,attested,mi-tonch-estan,paradigm,high
+CHT-MATA1748-0533,mata_1748,p.54,11,Tonchestan,tonchestan,Aquel vagueará,3SG.wander-FUT,attested,tonch-estan,paradigm,high
+CHT-MATA1748-0534,mata_1748,p.54,12,Quitonchestan,kitonchestan,Nosotros vaguearemos,1PL-wander-FUT,attested,ki-tonch-estan,paradigm,high
+CHT-MATA1748-0535,mata_1748,p.54,13,Ytonchestan,itonchestan,Aquellos vaguearán,3PL-wander-FUT,attested,i-tonch-estan,paradigm,high
+CHT-MATA1748-0536,mata_1748,p.54,14,Tonches,tonches,Vaguea tú,2SG.wander-IMP,attested,tonch-es,paradigm,high
+CHT-MATA1748-0537,mata_1748,p.54,15,Mitonchesi,mitonchesi,Vaguea tú (var.),2SG-wander-IMP,attested,mi-tonch-esi,paradigm,high
+CHT-MATA1748-0538,mata_1748,p.54,16,Atonchesoque,atonchesoke,Yo vagueara,1SG-wander-OPT,attested,a-tonch-esoke,paradigm,high
+CHT-MATA1748-0539,mata_1748,p.54,17,Tonchesteque,tonchesteke,Aquel vagueara,3SG.wander-OPT,attested,tonch-esteke,paradigm,high
+CHT-MATA1748-0540,mata_1748,p.54,18,Atoncheshu,atoncheshu,Vagueando yo,1SG-wander-SUBJ,attested,a-tonch-eshu,paradigm,high
+CHT-MATA1748-0541,mata_1748,p.54,19,Atonchestech,atonchestech,Vagueando yo (var.),1SG-wander-SUBJ,attested,a-tonch-estech,paradigm,high
+CHT-MATA1748-0542,mata_1748,p.54,20,Atoncheste,atoncheste,Vaguear yo (inf.),1SG-wander-INF,attested,a-tonch-este,paradigm,high
+CHT-MATA1748-0543,mata_1748,p.54,21,Atoncheslamhe,atoncheslamhe,A vaguear (ger.),1SG-wander-PURP,attested,a-tonch-eslamhe,paradigm,high
+CHT-MATA1748-0544,mata_1748,p.54,22,Atonlian,atonlian,Yo me siento,1SG-sit-PRS,attested,a-tonli-an,paradigm,high
+CHT-MATA1748-0545,mata_1748,p.54,23,Mitonlian,mitonlian,Tú te sientas,2SG-sit-PRS,attested,mi-tonli-an,paradigm,high
+CHT-MATA1748-0546,mata_1748,p.54,24,Tonlian,tonlian,Aquel se sienta,3SG.sit-PRS,attested,tonli-an,paradigm,high
+CHT-MATA1748-0547,mata_1748,p.54,25,Quitonlian,kitonlian,Nosotros nos sentamos,1PL-sit-PRS,attested,ki-tonli-an,paradigm,high
+CHT-MATA1748-0548,mata_1748,p.54,26,Mitonliihan,mitonliihan,Vosotros os sentáis,2PL-sit-PL-PRS,attested,mi-tonli-ihan,paradigm,high
+CHT-MATA1748-0549,mata_1748,p.54,27,Ytonlian,itonlian,Aquellos se sientan,3PL-sit-PRS,attested,i-tonli-an,paradigm,high
+CHT-MATA1748-0550,mata_1748,p.54,28,Atonlii,atonlii,Yo me senté,1SG-sit-PST,attested,a-tonli-i,paradigm,high
+CHT-MATA1748-0551,mata_1748,p.54,29,Atonlien,atonlien,Yo me senté (var.),1SG-sit-PST,attested,a-tonli-en,paradigm,high
+CHT-MATA1748-0552,mata_1748,p.54,30,Atonliiye,atonliiye,Yo me había sentado,1SG-sit-PLUP,attested,a-tonli-iye,paradigm,high
+CHT-MATA1748-0553,mata_1748,p.54,31,Atonlectan,atonlektan,Yo me sentaré,1SG-sit-FUT,attested,a-tonlek-tan,paradigm,high
+CHT-MATA1748-0554,mata_1748,p.55,1,Tonlec,tonlek,Siéntate tú,2SG.sit-IMP,attested,tonlek,paradigm,high
+CHT-MATA1748-0555,mata_1748,p.55,2,Mitonlecqui,mitonlekki,Siéntate tú (var.),2SG-sit-IMP,attested,mi-tonlek-ki,paradigm,high
+CHT-MATA1748-0556,mata_1748,p.55,3,Atonlengoque,atonlengoke,Yo me sentara,1SG-sit-OPT,attested,a-tonleng-oke,paradigm,high
+CHT-MATA1748-0557,mata_1748,p.55,4,Atonlecteque,atonlekteke,Yo me sentara (var.),1SG-sit-OPT,attested,a-tonlek-teke,paradigm,high
+CHT-MATA1748-0558,mata_1748,p.55,5,Atonlech,atonlech,Sentándome yo,1SG-sit-SUBJ,attested,a-tonl-ech,paradigm,high
+CHT-MATA1748-0559,mata_1748,p.55,6,Atonlectech,atonlektech,Sentándome yo (var.),1SG-sit-SUBJ,attested,a-tonlek-tech,paradigm,high
+CHT-MATA1748-0560,mata_1748,p.55,7,Atonlecte,atonlekte,Sentarme yo (inf.),1SG-sit-INF,attested,a-tonlek-te,paradigm,high
+CHT-MATA1748-0561,mata_1748,p.55,8,Mitonlecte,mitonlekte,Sentarte tú (inf.),2SG-sit-INF,attested,mi-tonlek-te,paradigm,high
+CHT-MATA1748-0562,mata_1748,p.55,9,Atonlelamhe,atonlelamhe,A sentarme (ger.),1SG-sit-PURP,attested,a-tonle-lamhe,paradigm,high
+CHT-MATA1748-0563,mata_1748,p.55,10,Atonlectehe,atonlektehe,A sentarme (ger. var.),1SG-sit-PURP,attested,a-tonlek-tehe,paradigm,high
+CHT-MATA1748-0564,mata_1748,p.55,11,Tonlenap,tonlenap,Habiéndose sentado,sit-PTCP,attested,tonl-enap,paradigm,high
+CHT-MATA1748-0565,mata_1748,p.55,12,Atonlengo actan,atonlengo aktan,Puedo sentarme,1SG-sit-GER 1SG-COP,attested,a-tonlengo a-kt-an,phrase,high
+CHT-MATA1748-0566,mata_1748,p.57,1,Agollan,agollan,Yo le amo,1SG-love-PRS,attested,a-goll-an,paradigm,high
+CHT-MATA1748-0567,mata_1748,p.57,2,Migollan,migollan,Tú le amas,2SG-love-PRS,attested,mi-goll-an,paradigm,high
+CHT-MATA1748-0568,mata_1748,p.57,3,Ygollan,igollan,Aquel le ama,3SG-love-PRS,attested,i-goll-an,paradigm,high
+CHT-MATA1748-0569,mata_1748,p.57,4,Quigollan,kigollan,Nosotros le amamos,1PL-love-PRS,attested,ki-goll-an,paradigm,high
+CHT-MATA1748-0570,mata_1748,p.57,5,Migollihan,migollihan,Vosotros le amáis,2PL-love-PL-PRS,attested,mi-goll-ihan,paradigm,high
+CHT-MATA1748-0571,mata_1748,p.57,6,Gollilan,gollilan,Aquellos le aman,3PL.love-PL-PRS,attested,golli-lan,paradigm,high
+CHT-MATA1748-0572,mata_1748,p.57,7,Agolli,agolli,"Yo amaba, amé, he amado",1SG-love-PST,attested,a-goll-i,paradigm,high
+CHT-MATA1748-0573,mata_1748,p.57,8,Agollen,agollen,"Yo amaba, amé (var.)",1SG-love-PST,attested,a-goll-en,paradigm,high
+CHT-MATA1748-0574,mata_1748,p.57,9,Migolli,migolli,"Tú amabas, amaste",2SG-love-PST,attested,mi-goll-i,paradigm,high
+CHT-MATA1748-0575,mata_1748,p.57,10,Migollen,migollen,Tú amabas (var.),2SG-love-PST,attested,mi-goll-en,paradigm,high
+CHT-MATA1748-0576,mata_1748,p.57,11,Ygolli,igolli,"Aquel amaba, amó",3SG-love-PST,attested,i-goll-i,paradigm,high
+CHT-MATA1748-0577,mata_1748,p.57,12,Ygollen,igollen,Aquel amaba (var.),3SG-love-PST,attested,i-goll-en,paradigm,high
+CHT-MATA1748-0578,mata_1748,p.57,13,Quigolli,kigolli,Nosotros amábamos,1PL-love-PST,attested,ki-goll-i,paradigm,high
+CHT-MATA1748-0579,mata_1748,p.57,14,Quigollen,kigollen,Nosotros amábamos (var.),1PL-love-PST,attested,ki-goll-en,paradigm,high
+CHT-MATA1748-0580,mata_1748,p.57,15,Migolliha,migolliha,Vosotros amabais,2PL-love-PL,attested,mi-goll-iha,paradigm,high
+CHT-MATA1748-0581,mata_1748,p.57,16,Gollila,gollila,Aquellos amaban,3PL.love-PL,attested,golli-la,paradigm,high
+CHT-MATA1748-0582,mata_1748,p.57,17,Agolliye,agolliye,Yo había amado,1SG-love-PLUP,attested,a-goll-iye,paradigm,high
+CHT-MATA1748-0583,mata_1748,p.57,18,Migolliye,migolliye,Tú habías amado,2SG-love-PLUP,attested,mi-goll-iye,paradigm,high
+CHT-MATA1748-0584,mata_1748,p.57,19,Ygolliye,igolliye,Aquel había amado,3SG-love-PLUP,attested,i-goll-iye,paradigm,high
+CHT-MATA1748-0585,mata_1748,p.57,20,Quigolliye,kigolliye,Nosotros habíamos amado,1PL-love-PLUP,attested,ki-goll-iye,paradigm,high
+CHT-MATA1748-0586,mata_1748,p.57,21,Migollihaque,migollihake,Vosotros habíais amado,2PL-love-PL-PLUP,attested,mi-goll-ihake,paradigm,high
+CHT-MATA1748-0587,mata_1748,p.57,22,Gollilaque,gollilake,Aquellos habían amado,3PL.love-PL-PLUP,attested,golli-lake,paradigm,high
+CHT-MATA1748-0588,mata_1748,p.57,23,Agolectan,agolektan,Yo le amaré,1SG-love-FUT,attested,a-golek-tan,paradigm,high
+CHT-MATA1748-0589,mata_1748,p.57,24,Migolectan,migolektan,Tú le amarás,2SG-love-FUT,attested,mi-golek-tan,paradigm,high
+CHT-MATA1748-0590,mata_1748,p.57,25,Ygolectan,igolektan,Aquel le amará,3SG-love-FUT,attested,i-golek-tan,paradigm,high
+CHT-MATA1748-0591,mata_1748,p.57,26,Quigolectan,kigolektan,Nosotros le amaremos,1PL-love-FUT,attested,ki-golek-tan,paradigm,high
+CHT-MATA1748-0592,mata_1748,p.57,27,Migolehactan,migolehaktan,Vosotros le amaréis,2PL-love-PL-FUT,attested,mi-gole-haktan,paradigm,high
+CHT-MATA1748-0593,mata_1748,p.57,28,Golelactan,golelaktan,Aquellos le amarán,3PL.love-PL-FUT,attested,golel-aktan,paradigm,high
+CHT-MATA1748-0594,mata_1748,p.57,29,Golec,golek,Ámale tú,2SG.love-IMP,attested,golek,paradigm,high
+CHT-MATA1748-0595,mata_1748,p.57,30,Migolequi,migoleki,Ámale tú (var.),2SG-love-IMP,attested,mi-gole-ki,paradigm,high
+CHT-MATA1748-0596,mata_1748,p.57,31,Ygoleche,igoleche,Ámele aquel,3SG-love-IMP,attested,i-golek-he,paradigm,high
+CHT-MATA1748-0597,mata_1748,p.57,32,Quigolecte,kigolekte,Amémosle nosotros,1PL-love-IMP,attested,ki-golek-te,paradigm,high
+CHT-MATA1748-0598,mata_1748,p.57,33,Migolehaqui,migolehaki,Amadle vosotros,2PL-love-PL-IMP,attested,mi-gole-haki,paradigm,high
+CHT-MATA1748-0599,mata_1748,p.57,34,Golelache,golelache,Ámenle aquellos,3PL.love-PL-IMP,attested,golel-akhe,paradigm,high
+CHT-MATA1748-0600,mata_1748,p.58,1,Amcolecte,amkolekte,Yo te amaré (transición 1->2),1SG.2SG-love-FUT,attested,a-m-kolek-te,paradigm,high
+CHT-MATA1748-0601,mata_1748,p.58,2,Ycolecte,ikolekte,Él te amará (transición 3->2),3SG.2SG-love-FUT,attested,i-kolek-te,paradigm,high
+CHT-MATA1748-0602,mata_1748,p.58,3,Ngacolecte,ngakolekte,Él me amará (transición 3->1),3SG.1SG-love-FUT,attested,ng-a-kolek-te,paradigm,high
+CHT-MATA1748-0603,mata_1748,p.58,4,Agoleche,agoleche,Mas que yo le ame,1SG-love-PERM,attested,a-golek-he,paradigm,high
+CHT-MATA1748-0604,mata_1748,p.58,5,Migoleche,migoleche,Mas que tú le ames,2SG-love-PERM,attested,mi-golek-he,paradigm,high
+CHT-MATA1748-0605,mata_1748,p.58,6,Quigoleche,kigoleche,Mas que nosotros le amemos,1PL-love-PERM,attested,ki-golek-he,paradigm,high
+CHT-MATA1748-0606,mata_1748,p.58,7,Migolehache,migolehache,Mas que vosotros le améis,2PL-love-PL-PERM,attested,mi-gole-hakhe,paradigm,high
+CHT-MATA1748-0607,mata_1748,p.58,8,Migolecnic,migoleknik,No le ames (prohibitivo),2SG-love-PROH,attested,mi-golek-nik,paradigm,high
+CHT-MATA1748-0608,mata_1748,p.59,1,Migolengoque,migolengoke,Tú amaras,2SG-love-OPT,attested,mi-goleng-oke,paradigm,high
+CHT-MATA1748-0609,mata_1748,p.59,2,Migolecteque,migolekteke,Tú amaras (var.),2SG-love-OPT,attested,mi-golek-teke,paradigm,high
+CHT-MATA1748-0610,mata_1748,p.59,3,Ygolengoque,igolengoke,Aquel amara,3SG-love-OPT,attested,i-goleng-oke,paradigm,high
+CHT-MATA1748-0611,mata_1748,p.59,4,Ygolecteque,igolekteke,Aquel amara (var.),3SG-love-OPT,attested,i-golek-teke,paradigm,high
+CHT-MATA1748-0612,mata_1748,p.59,5,Quigolengoque,kigolengoke,Nosotros amáramos,1PL-love-OPT,attested,ki-goleng-oke,paradigm,high
+CHT-MATA1748-0613,mata_1748,p.59,6,Quigolecteque,kigolekteke,Nosotros amáramos (var.),1PL-love-OPT,attested,ki-golek-teke,paradigm,high
+CHT-MATA1748-0614,mata_1748,p.59,7,Migolehangoque,migolehangoke,Vosotros amarais,2PL-love-PL-OPT,attested,mi-gole-hangoke,paradigm,high
+CHT-MATA1748-0615,mata_1748,p.59,8,Migolehacteque,migolehakteke,Vosotros amarais (var.),2PL-love-PL-OPT,attested,mi-gole-hakteke,paradigm,high
+CHT-MATA1748-0616,mata_1748,p.59,9,Golelangoque,golelangoke,Aquellos amaran,3PL.love-PL-OPT,attested,golel-angoke,paradigm,high
+CHT-MATA1748-0617,mata_1748,p.59,10,Golelacteque,golelakteke,Aquellos amaran (var.),3PL.love-PL-OPT,attested,golel-akteke,paradigm,high
+CHT-MATA1748-0618,mata_1748,p.59,11,Dios moc agolectecot,dios mok agolektekot,Ojalá yo haya amado a Dios,God OPT 1SG-love-OPT.PST,attested,dios mok a-golek-tekot,sentence,high
+CHT-MATA1748-0619,mata_1748,p.59,12,Dios moc migolectecot,dios mok migolektekot,Ojalá tú hayas amado a Dios,God OPT 2SG-love-OPT.PST,attested,dios mok mi-golek-tekot,sentence,high
+CHT-MATA1748-0620,mata_1748,p.70,1,Ameñolam,ameñolam,Haber de querer yo,1SG-want-FUT.INF,attested,a-meño-lam,paradigm,high
+CHT-MATA1748-0621,mata_1748,p.70,2,Ameñanco,ameñanko,El que quiere (participio),1SG-want-PTCP,attested,a-meñan-ko,paradigm,high
+CHT-MATA1748-0622,mata_1748,p.70,3,Ameñolamhe,ameñolamhe,A querer yo (gerundio),1SG-want-PURP,attested,a-meño-lamhe,paradigm,high
+CHT-MATA1748-0623,mata_1748,p.70,4,Ameñoctehe,ameñoktehe,A querer yo (ger. var.),1SG-want-PURP,attested,a-meñok-tehe,paradigm,high
+CHT-MATA1748-0624,mata_1748,p.70,5,Meñonap,meñonap,Habiendo querido,want-PTCP,attested,meñon-ap,paradigm,high
+CHT-MATA1748-0625,mata_1748,p.70,6,Quimeñolamhe,kimeñolamhe,A querer nosotros (supino),1PL-want-PURP,attested,ki-meño-lamhe,paradigm,high
+CHT-MATA1748-0626,mata_1748,p.70,7,Quimeñoctehe,kimeñoktehe,A querer nosotros (sup. var.),1PL-want-PURP,attested,ki-meñok-tehe,paradigm,high
+CHT-MATA1748-0627,mata_1748,p.70,8,Agolecan,agolekan,Hacer que ame (causativo),1SG-love-CAUS-PRS,attested,a-gole-kan,word,high
+CHT-MATA1748-0628,mata_1748,p.71,1,Ameñocan,ameñokan,Yo hago que lo quiera,1SG-want-CAUS-PRS,attested,a-meño-kan,paradigm,high
+CHT-MATA1748-0629,mata_1748,p.71,2,Mimeñocan,mimeñokan,Tú haces que lo quiera,2SG-want-CAUS-PRS,attested,mi-meño-kan,paradigm,high
+CHT-MATA1748-0630,mata_1748,p.71,3,Ymeñocan,imeñokan,Aquel hace que lo quiera,3SG-want-CAUS-PRS,attested,i-meño-kan,paradigm,high
+CHT-MATA1748-0631,mata_1748,p.71,4,Quimeñocan,kimeñokan,Nosotros hacemos que lo quiera,1PL-want-CAUS-PRS,attested,ki-meño-kan,paradigm,high
+CHT-MATA1748-0632,mata_1748,p.71,5,Mimeñocayhan,mimeñokayhan,Vosotros hacéis que lo quiera,2PL-want-CAUS-PL-PRS,attested,mi-meño-kaihan,paradigm,high
+CHT-MATA1748-0633,mata_1748,p.71,6,Meñocaylan,meñokaylan,Aquellos hacen que lo quiera,3PL.want-CAUS-PL-PRS,attested,meño-kailan,paradigm,high
+CHT-MATA1748-0634,mata_1748,p.71,7,Ameñocay,ameñokai,Yo hice que lo quisiera,1SG-want-CAUS-PST,attested,a-meño-kai,paradigm,high
+CHT-MATA1748-0635,mata_1748,p.71,8,Mimeñocay,mimeñokai,Tú hiciste que lo quisiera,2SG-want-CAUS-PST,attested,mi-meño-kai,paradigm,high
+CHT-MATA1748-0636,mata_1748,p.71,9,Ymeñocay,imeñokai,Aquel hizo que lo quisiera,3SG-want-CAUS-PST,attested,i-meño-kai,paradigm,high
+CHT-MATA1748-0637,mata_1748,p.71,10,Quimeñocay,kimeñokai,Nosotros hicimos que lo quisiera,1PL-want-CAUS-PST,attested,ki-meño-kai,paradigm,high
+CHT-MATA1748-0638,mata_1748,p.71,11,Mimeñocayha,mimeñokayha,Vosotros hicisteis que lo quisiera,2PL-want-CAUS-PL,attested,mi-meño-kaiha,paradigm,high
+CHT-MATA1748-0639,mata_1748,p.71,12,Meñocayla,meñokayla,Aquellos hicieron que lo quisiera,3PL.want-CAUS-PL,attested,meño-kaila,paradigm,high
+CHT-MATA1748-0640,mata_1748,p.71,13,Ameñocayye,ameñokayye,Yo había hecho que lo quisiera,1SG-want-CAUS-PLUP,attested,a-meño-kaiye,paradigm,high
+CHT-MATA1748-0641,mata_1748,p.71,14,Mimeñocayye,mimeñokayye,Tú habías hecho que lo quisiera,2SG-want-CAUS-PLUP,attested,mi-meño-kaiye,paradigm,high
+CHT-MATA1748-0642,mata_1748,p.71,15,Ymeñocayye,imeñokayye,Aquel había hecho que lo quisiera,3SG-want-CAUS-PLUP,attested,i-meño-kaiye,paradigm,high
+CHT-MATA1748-0643,mata_1748,p.71,16,Quimeñocayye,kimeñokayye,Nosotros habíamos hecho que lo quisiera,1PL-want-CAUS-PLUP,attested,ki-meño-kaiye,paradigm,high
+CHT-MATA1748-0644,mata_1748,p.71,17,Mimeñocayhaque,mimeñokayhake,Vosotros habíais hecho que lo quisiera,2PL-want-CAUS-PL-PLUP,attested,mi-meño-kaihake,paradigm,high
+CHT-MATA1748-0645,mata_1748,p.71,18,Meñocaylaque,meñokaylake,Aquellos habían hecho que lo quisiera,3PL.want-CAUS-PL-PLUP,attested,meño-kailake,paradigm,high
+CHT-MATA1748-0646,mata_1748,p.71,19,Ameñocastan,ameñokastan,Yo haré que lo quiera,1SG-want-CAUS-FUT,attested,a-meño-kastan,paradigm,high
+CHT-MATA1748-0647,mata_1748,p.71,20,Mimeñocastan,mimeñokastan,Tú harás que lo quiera,2SG-want-CAUS-FUT,attested,mi-meño-kastan,paradigm,high
+CHT-MATA1748-0648,mata_1748,p.71,21,Ymeñocastan,imeñokastan,Aquel hará que lo quiera,3SG-want-CAUS-FUT,attested,i-meño-kastan,paradigm,high
+CHT-MATA1748-0649,mata_1748,p.71,22,Quimeñocastan,kimeñokastan,Nosotros haremos que lo quiera,1PL-want-CAUS-FUT,attested,ki-meño-kastan,paradigm,high
+CHT-MATA1748-0650,mata_1748,p.71,23,Mimeñocashactan,mimeñokashaktan,Vosotros haréis que lo quiera,2PL-want-CAUS-PL-FUT,attested,mi-meño-kashaktan,paradigm,high
+CHT-MATA1748-0651,mata_1748,p.71,24,Meñocalastan,meñokalastan,Aquellos harán que lo quiera,3PL.want-CAUS-PL-FUT,attested,meño-kalastan,paradigm,high
+CHT-MATA1748-0652,mata_1748,p.71,25,Meñocas,meñokas,Haz que lo quiera,2SG.want-CAUS-IMP,attested,meño-kas,paradigm,high
+CHT-MATA1748-0653,mata_1748,p.71,26,Mimeñocasi,mimeñokasi,Haz tú que lo quiera,2SG-want-CAUS-IMP,attested,mi-meño-kasi,paradigm,high
+CHT-MATA1748-0654,mata_1748,p.71,27,Meñocashe,meñokashe,Haga aquel que lo quiera,3SG.want-CAUS-IMP,attested,meño-kashe,paradigm,high
+CHT-MATA1748-0655,mata_1748,p.71,28,Ameñocassoque,ameñokassoke,Yo hiciera que lo quisiera,1SG-want-CAUS-OPT,attested,a-meño-kassoke,paradigm,high
+CHT-MATA1748-0656,mata_1748,p.71,29,Ameñocasteque,ameñokasteke,Yo hiciera que lo quisiera (var.),1SG-want-CAUS-OPT,attested,a-meño-kasteke,paradigm,high
+CHT-MATA1748-0657,mata_1748,p.71,30,Coliye quinjavon,koliye kinhawon,Resucitó después de muerto,die-PLUP 3SG-revive,attested,kol-iye kinhavon,sentence,high
+CHT-MATA1748-0658,mata_1748,p.71,31,Casaran quiyê coli,kasaran kiye koli,Murió después de casado,marry-PTCP after die-PST,attested,kasaran kiye kol-i,sentence,high
