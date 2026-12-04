@@ -1,0 +1,38 @@
+{
+  "title": "Cholón / Seeptsá NLP Legacy (cht / chol1284): Traceable Historical Database, Versioned Orthography, Gold Morphological Segmentation, and Non-Circular OOD Tokenization Baselines",
+  "upload_type": "dataset",
+  "description": "Reproducible computational linguistics database (733 visually verified units across 259 unique stems from Pedro de la Mata 1748 [1772], Martínez Compañón c. 1790, and Tessmann 1930), versioned historical orthography normalizer (v1.0.0), 638 gold morphological segmentations (175 stems), stem-grouped 5-fold cross-validation (mean ± SD), and non-circular Out-of-Domain (OOD) tokenization benchmark (MBA & fertility) for Cholón / Seeptsá (ISO 639-3: cht, Glottocode: chol1284).",
+  "creators": [
+    {
+      "name": "Contreras, Maria",
+      "affiliation": "Disentangle Lab",
+      "orcid": "0009-0003-0749-4971"
+    }
+  ],
+  "keywords": [
+    "Cholón",
+    "Seeptsá",
+    "Hibito-Cholon",
+    "Endangered languages",
+    "Computational linguistics",
+    "Low-resource NLP",
+    "Morphological segmentation",
+    "Tokenization",
+    "Historical linguistics",
+    "Hugging Face Datasets"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://huggingface.co/datasets/makitty/cholon-nlp-legacy",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/Disentangle-Lab/cholon-nlp-legacy",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
