@@ -45,3 +45,19 @@ python -m src.evaluation.tokenization_baselines
 python -m src.dataset.build_hf_dataset
 pytest
 ```
+
+## Citation
+
+```bibtex
+@dataset{contreras_2026_cholon_nlp_legacy,
+  author    = {Contreras, Maria},
+  title     = {Cholón / Seeptsá NLP Legacy (cht / chol1284)},
+  year      = {2026},
+  version   = {v0.3.0},
+  publisher = {Hugging Face},
+  doi       = {10.57967/hf/12214},
+  url       = {https://doi.org/10.57967/hf/12214}
+}
+```
+
+DOI: [10.57967/hf/12214](https://doi.org/10.57967/hf/12214) · Dataset: [Hugging Face](https://huggingface.co/datasets/makitty/cholon-nlp-legacy) · Paper: [arXiv:2606.23943](https://arxiv.org/abs/2606.23943). See also [`CITATION.cff`](CITATION.cff).
